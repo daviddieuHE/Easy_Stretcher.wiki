@@ -1,13 +1,13 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe L04 - Projet Easy Stretcher
 
 ## Membres du groupe
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+DIEU David | daviddieuHE | [Lien US] | [Lien US] 
+GODEFROID Mehdi | HE201931 | [Lien US] | [Lien US] 
+LACROIX Harold | HE202028 | [Lien US] | [Lien US] 
+MOYEN Firmin | [pseudo] | [Lien US] | [Lien US] 
 
 
 ## Description du projet
