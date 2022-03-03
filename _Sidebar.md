@@ -1,6 +1,6 @@
 # Table des matières
 
-1. [Accueil](https://github.com/EphecLLN/Dev-Web-2022/wiki)
+1. [Accueil](https://github.com/daviddieuHE/Easy_Stretcher)
    - [Infos du groupe](https://github.com/EphecLLN/Dev-Web-2022/wiki)
    - [Organisation du groupe](https://github.com/EphecLLN/Dev-Web-2022/wiki#organisation-du-groupe)
    - [Outils utilisés](https://github.com/EphecLLN/Dev-Web-2022/wiki#outils-utilisés)
