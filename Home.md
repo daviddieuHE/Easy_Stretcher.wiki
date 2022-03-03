@@ -7,7 +7,7 @@ Nom | Pseudo Github | US décrite | US implémentée
 DIEU David | daviddieuHE | [Lien US] | [Lien US] 
 GODEFROID Mehdi | HE201931 | [Lien US] | [Lien US] 
 LACROIX Harold | HE202028 | [Lien US] | [Lien US] 
-MOYEN Firmin | [pseudo] | [Lien US] | [Lien US] 
+MOYEN Firmin | HE201856 | [Lien US] | [Lien US] 
 
 
 ## Description du projet
