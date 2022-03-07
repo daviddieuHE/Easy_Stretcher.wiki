@@ -25,6 +25,9 @@ Une telle application peut également communiquer d'avantage d'informations sur 
 
 5. Contraintes
 
+L'ergonomie doit être poussée a son paroxysme car chaque minutes compte dans un hôpital et l'infirmer doit déjà se concentrer sur des taches plus importante que l'appel d'un patient.
+L'interface brancardier doit être adapté à un mobile car ils sont très souvent en déplacement dans l'hopital. 
+
 # Contacts avec le client
 
 1. Organisation des interactions
