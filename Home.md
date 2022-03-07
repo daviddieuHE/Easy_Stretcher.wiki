@@ -16,9 +16,8 @@ MOYEN Firmin | HE201856 | [Lien US] | [Lien US]
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
-* ... 
+* Backend : SQL Lite, Node JS
+* Frontend : React JS 
 
 ## Site du projet
 
