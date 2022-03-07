@@ -17,6 +17,7 @@ Un infirmier souhaitant faire passer un examen à un patient interne à l'hôpit
 La communication par telephone ayant ses limites (incapacité de décrocher, mauvais signal, grande quantité d'information précise à communiquer à l'oral), un échange d'information via une plateforme web voit ici son intérêt. 
 
 4. Objectif / valeur ajoutée du projet pour le client
+
 Faciliter la communication entre l'infirmier et le brancardier en utilisant une plateforme pour mettre en relation la demande de transfer d'un patient avec la prise en charge par le brancardage.
 L'efficacité d'échange de données via un portail web pour l'infirmer et un interface mobile pour le brancardier augmente l'ergonomie d'un point de vue d'échange d'information et rend donc le travail plus facile pour tous d'eux.
 Fini les coups de téléphone qui grésilles dans les ascenseurs, l'épellation de nom de famille composés à 20 caractère  et la frustration d'arrêter une tache importante pour répondre a un appel.
