@@ -25,7 +25,7 @@ Pour palier à cela un systeme de gestion de demande de brancardage en ligne a �
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
+|   14/01/2022           |      proposition du concept et discussion sur les besoins                 |                    |
 |              |                       |                    |
 |              |                       |                    |
 
