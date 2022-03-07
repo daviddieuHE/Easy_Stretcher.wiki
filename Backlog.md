@@ -12,31 +12,17 @@
 
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
-1. [En tant que infirmier d’un service de l’hôpital,
-Je souhaite voir la liste des patients hospitalités en attente d'un examen
-Dans d'organiser mon temps de travail](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US01)
+1. [US01](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US01)
 
-2. En tant que infirmier d’un service de l’hôpital,
-Je souhaite voir la liste des patients hospitalisé appelés pour un examen
-Dans le but de visualiser le travail en cours
+2. [US02](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US02)
 
-3. En tant que infirmier d’un service de l’hôpital,
-Je souhaite voir depuis combien de temps un patient est dans la liste des patients appelés pour un examen
-Dans le but d’organiser mon temps de travail
+3. [US03](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US03)
 
-4. En tant que infirmier d’un service de l’hôpital,
-Je souhaite voir si un brancardier à accepté la demande de brancardage 
-Dans le but d’organiser mon temps de travail
+4. [US04](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US04)
 
-5. En tant que infirmier d’un service de l’hôpital,
-Je souhaite rappeler un brancardier une fois que le patient à fini son examen
-Dans le but que le brancardier les amène dans sa chambre
+5. [US05](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US05)
 
-6. En tant que infirmier d’un service de l’hôpital,
-Je souhaite avoir des informations sur le patient depuis la liste de travaille (cf. US01)
-Dans le but de veiller à l’identitovigilance 
+6. [US06](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US06)
 
-7. En tant que infirmier d’un service de l’hôpital,
-Je souhaite voir le niveau d’occupation du service de brancardage
-Dans le but d’estimer le temps d’attente avant l’arrivée ou le retour d’un patient
+7. [US07](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US07)
 
