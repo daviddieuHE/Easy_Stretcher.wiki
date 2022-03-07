@@ -12,7 +12,7 @@ MOYEN Firmin | HE201856 | [Lien US] | [Lien US]
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes]
+Automatiser la gestion du brancardage via une plateforme en ligne 
 
 ## Technologies choisies
 
