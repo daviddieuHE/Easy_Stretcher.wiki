@@ -12,7 +12,7 @@ MOYEN Firmin | HE201856 | [Lien US] | [Lien US]
 
 ## Description du projet
 
-Automatiser la gestion du brancardage via une plateforme en ligne 
+Automatiser la gestion du brancardage via un site internet interne à un hopital mettant en relation des infirmiers demandeurs de patients à amener dans leur servie et des brancardiers en attente de déplacement.
 
 ## Technologies choisies
 
@@ -27,14 +27,14 @@ Automatiser la gestion du brancardage via une plateforme en ligne
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
-* [Gestionnaire de temps](https://url_to_fill)
-* [Vidéo de présentation du projet final](https://url_to_fill)
-* ... 
+* [Gestionnaire de tâches](https://github.com/daviddieuHE/Easy_Stretcher/projects/1)
+* [Gestionnaire de temps](https://app.clockify.me/projects/6220bb1420234b7257ec57b5/edit#status)
+* [Vidéo de présentation du projet final (lien à changer)](https://www.youtube.com/watch?v=cvh0nX08nRw)
+
 
 # Organisation du groupe
 
-[Présentation de la manière dont votre groupe s'organise : réunions, communications, ...]
+Nous nous réunissons deux fois par semaine, le lundi lors des cours de dev3 que nous mettons à profit pour faire le point sur l'avancée et planifier le travail, et le mercredi après midi pour exécuter le travail planifié.
 
 
 # Outils utilisés
@@ -45,8 +45,8 @@ Automatiser la gestion du brancardage via une plateforme en ligne
 
 ## Gestionnaire de tâches
 
-[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]
+Le gestionnaire de tache actuellement utilisé est Github project, cela nous permet de réduire le nombre d'endroit d'échanger en centralisant un maximum sur github. 
 
 ## Autres outils
 
-[Quels autres outils ont été utilisés?  Pourquoi?]
+Nous utilisons Messenger pour la planification de réunion supplémentaire et Discord pour la centralisation de fichier ainsi que pour des réunions en distantiel.
