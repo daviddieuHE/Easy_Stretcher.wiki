@@ -2,6 +2,10 @@
 
 1. Contexte
 
+Un infirmier du service d'imagerie médicale doit faire passer un examen à un patient interne à l'hopital se trouvant dans le service de soins intensifs. Le patient ne sachant pas se déplacé tout seul, un brancardier est nécéssaire afin de faire transiter le patient d'un endroit à l'autre. 
+De manière traditionnelle, l'infirmier appel le brancardier en lui demandant d'aller chercher le patient et en lui communiquant les information par téléphone. Cette manière bien que fonctionnelle s'avère atteindre ses limites quand le brancardier ne peut pas décrocher son téléphone instantanément ou quand les données patients à communiquer sont complexes (ex : nom de famille particulier ou numéro de patient trop long).
+Pour palier à cela un systeme de gestion de demande de brancardage en ligne a été imaginé.
+
 2. Présentation du client et de son domaine d'activité
 
 3. Description du besoin
