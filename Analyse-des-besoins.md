@@ -27,7 +27,7 @@
 
 
 
-# [Backlog](https://github.com/EphecLLN/Dev-Web-2022/wiki/Backlog)
+# [Backlog](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Backlog)
 
 # Conception de l'UI
 
