@@ -32,9 +32,9 @@ L'interface brancardier doit être adapté à un mobile car ils sont très souve
 
 1. Organisation des interactions
 
-2. Compte-rendu des contacts avec le client
+2. [Compte-rendu du premier contact client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Compte-rendu-N%C2%B01)
 
-3. Compte-rendu des contacts avec le client
+3. [Compte-rendu du deuxième contact client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Compte-rendu-N%C2%B02)
 
 
 | Date         | Eléments discutés     | Feedback du client |
