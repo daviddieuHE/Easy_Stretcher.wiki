@@ -13,8 +13,8 @@
 [Pour les US persos : Indiquer le nom de l'étudiant responsable]
 
 1. [En tant que infirmier d’un service de l’hôpital,
-Je souhaite appeler un patient de la liste des patients hospitalisé
-Dans le but qu’un brancardier les amène dans mon service](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US01)
+Je souhaite voir la liste des patients hospitalités en attente d'un examen
+Dans d'organiser mon temps de travail](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US01)
 
 2. En tant que infirmier d’un service de l’hôpital,
 Je souhaite voir la liste des patients hospitalisé appelés pour un examen
