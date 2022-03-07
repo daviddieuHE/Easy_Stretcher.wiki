@@ -2,13 +2,13 @@
 
 1. Contexte
 
-Un infirmier du service d'imagerie médicale doit faire passer un examen à un patient interne à l'hopital se trouvant dans le service de soins intensifs. Le patient ne sachant pas se déplacé tout seul, un brancardier est nécéssaire afin de faire transiter le patient d'un endroit à l'autre. 
+Un infirmier du service d'imagerie médicale doit faire passer un examen à un patient interne à l'hôpital se trouvant dans le service de soins intensifs. Le patient ne sachant pas se déplacé tout seul, un brancardier est nécéssaire afin de faire transiter le patient d'un endroit à l'autre. 
 De manière traditionnelle, l'infirmier appel le brancardier en lui demandant d'aller chercher le patient et en lui communiquant les information par téléphone. Cette manière bien que fonctionnelle s'avère atteindre ses limites quand le brancardier ne peut pas décrocher son téléphone instantanément ou quand les données patients à communiquer sont complexes (ex : nom de famille particulier ou numéro de patient trop long).
-Pour palier à cela un systeme de gestion de demande de brancardage en ligne a été imaginé.
+Pour palier à cela un système de gestion de demande de brancardage en ligne a été imaginé.
 
 2. Présentation du client et de son domaine d'activité
 
-Le client est employé d'un hopital, il s'agit d'un infirmier travaillant dans un service d'imagerie médicale.
+Le client est employé d'un hôpital, il s'agit d'un infirmier travaillant dans un service d'imagerie médicale.
 L'application a aussi pour vocation d'être utilisé par les brancardiers travaillant dans ce même hôpital.
 
 3. Description du besoin
@@ -17,6 +17,10 @@ Un infirmier souhaitant faire passer un examen à un patient interne à l'hôpit
 La communication par telephone ayant ses limites (incapacité de décrocher, mauvais signal, grande quantité d'information précise à communiquer à l'oral), un échange d'information via une plateforme web voit ici son intérêt. 
 
 4. Objectif / valeur ajoutée du projet pour le client
+Faciliter la communication entre l'infirmier et le brancardier en utilisant une plateforme pour mettre en relation la demande de transfer d'un patient avec la prise en charge par le brancardage.
+L'efficacité d'échange de données via un portail web pour l'infirmer et un interface mobile pour le brancardier augmente l'ergonomie d'un point de vue d'échange d'information et rend donc le travail plus facile pour tous d'eux.
+Fini les coups de téléphone qui grésilles dans les ascenseurs, l'épellation de nom de famille composés à 20 caractère  et la frustration d'arrêter une tache importante pour répondre a un appel.
+Une telle application peut également communiquer d'avantage d'informations sur le transfer du patient comme l'heure à laquelle il a été appelé, son état de transit, et même si il est occupé dans un autre service et donc en incapacité d'être déplace.
 
 5. Contraintes
 
