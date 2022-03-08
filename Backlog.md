@@ -8,7 +8,7 @@
 
 # User Stories
 
-### Primaires
+## Primaires
 
 US01. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** voir la liste des patients interne en attente d’un examen dans mon service **Dans le but** de d’organiser mon temps de travail](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US01)
 
@@ -28,3 +28,4 @@ US08. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** 
 
 US09. [**En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en cours d’examen dans service **Dans le but** évaluer ma quantité de travail et d’anticiper son retour en chambre](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US09)
 
+## Secondaires
