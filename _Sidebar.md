@@ -1,6 +1,6 @@
 # Table des matières
 
-1. [Accueil](https://github.com/daviddieuHE/Easy_Stretcher/wiki)
+1. [Accueil](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Accueil)
    - [Infos du groupe](https://github.com/daviddieuHE/Easy_Stretcher/wiki)
    - [Organisation du groupe](https://github.com/daviddieuHE/Easy_Stretcher/wiki#organisation-du-groupe)
    - [Outils utilisés](https://github.com/daviddieuHE/Easy_Stretcher/wiki#outils-utilisés)
