@@ -2,8 +2,8 @@
 
 1. [Accueil](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Accueil)
    - [Infos du groupe](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Acceuil#membres-du-groupe)
-   - [Organisation du groupe](https://github.com/daviddieuHE/Easy_Stretcher/wiki#organisation-du-groupe)
-   - [Outils utilisés](https://github.com/daviddieuHE/Easy_Stretcher/wiki#outils-utilisés)
+   - [Organisation du groupe](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Accueil#organisation-du-groupe)
+   - [Outils utilisés](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Acceuil#outils-utilisés)
 2. [Analyse des besoins](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Analyse-des-besoins)
    - [Description](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Analyse-des-besoins#description-générale-du-projet)
    - [Contacts client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Analyse-des-besoins#contacts-avec-le-client)
