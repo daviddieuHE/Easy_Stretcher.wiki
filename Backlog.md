@@ -29,3 +29,11 @@ US08. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** 
 US09. [**En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en cours d’examen dans service **Dans le but** évaluer ma quantité de travail et d’anticiper son retour en chambre](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US09)
 
 ## Secondaires
+
+US10. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** spécifier sous quelle modalité de transport je souhaite que le patient soit amener **Dans le but** de pouvoir réaliser son examen](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US10)
+
+US11. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** spécifier des indications pour le patient nécéssaire à l'examen **Dans le but** que le brancardier s'assure qu'elles soient respectées avant de m'amener le patient](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US11)
+
+US12. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** écrire un commentaire qui sera ajouté au dossier du patient **Dans le but** d'avertir quiconque d'une information (ex: patient violent)](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US12)
+
+US13. [**En tant que** brancardier d’un hôpital **Je souhaite** écrire un commentaire qui sera ajouté au dossier du patient **Dans le but** d'avertir quiconque d'une information (ex: patient violent)](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US13)
