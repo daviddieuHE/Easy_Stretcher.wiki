@@ -4,10 +4,10 @@
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-DIEU David | daviddieuHE | [Lien US] | [Lien US] 
-GODEFROID Mehdi | HE201931 | [Lien US] | [Lien US] 
-LACROIX Harold | HE202028 | [Lien US] | [Lien US] 
-MOYEN Firmin | HE201856 | [Lien US] | [Lien US] 
+DIEU David | daviddieuHE | [US10](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US10) | [Lien US] 
+GODEFROID Mehdi | HE201931 | [US11](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US11)| [Lien US] 
+LACROIX Harold | HE202028 | [US12](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US12) | [Lien US] 
+MOYEN Firmin | HE201856 | [US13](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US13) | [Lien US] 
 
 
 ## Description du projet
