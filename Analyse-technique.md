@@ -6,7 +6,7 @@ L'utilisateur interagit à partir d'une interface produite avec ReactJS. Les req
 
 # Backend
 
-Technologie choisie : NodeJS
+Technologie choisie : NodeJS avec Express
 
 1. Justification du choix 
 
