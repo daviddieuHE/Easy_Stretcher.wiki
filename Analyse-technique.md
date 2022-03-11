@@ -15,7 +15,30 @@ Nous nous sommes tournés vers NodeJS parce que :
 * _It has an event-based model._
 * _It has a non-blocking I/O._ <br>
 <a href = "https://neoteric.eu/blog/node-js-vs-python/#:~:text=Python%20vs%20Node.&text=The%20faster%20it%20is%20executed,fastest%20server%2Dside%20solutions%20around.">Source</a>
+<a href = "https://www.educba.com/node-js-vs-go/">Source</a>
 
+# Base de données
+
+Technologie choisie : MySQL
+
+Pourquoi ?
+
+* Supporte les types natifs du JSON (comparé à du MariaDB)
+* Est suffisant en terme de taille de données pour notre projet (comparé à du MariaDB)
+<a href = "https://www.educba.com/mariadb-vs-mysql/?source=leftnav">Source</a>
+
+* Utilise le SQL (standardization) (comparé à du NoSQL)
+* Modèle de table (comparé à du NoSQL)
+<a href = "https://www.educba.com/mysql-vs-nosql/?source=leftnav">Source</a>
+
+* Gratuit (comparé à Oracle)
+* Peut être modifié afin d'être adapté à un environnement de développement quelconque (comparé à Oracle)
+<a href = "https://www.educba.com/mysql-vs-oracle/?source=leftnav">Source</a>
+
+*
+# Frontend
+
+Pour la te
 
 [Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
 
