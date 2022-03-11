@@ -13,7 +13,7 @@ Technologie choisie : NodeJS
 Nous nous sommes tournés vers NodeJS parce que :
 * _It can be easily broken down into microservices._
 * _It has an event-based model._
-* _It has a non-blocking I/O._
+* _It has a non-blocking I/O._ <br>
 <a href = "https://neoteric.eu/blog/node-js-vs-python/#:~:text=Python%20vs%20Node.&text=The%20faster%20it%20is%20executed,fastest%20server%2Dside%20solutions%20around.">Source</a>
 
 
