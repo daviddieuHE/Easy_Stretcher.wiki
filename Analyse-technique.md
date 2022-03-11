@@ -6,10 +6,9 @@ L'utilisateur interagit à partir d'une interface produite avec ReactJS. Les req
 
 # Backend
 
-Technologie choisie : NodeJS avec Express
+**NodeJS avec Express**
 
-Pourquoi ?
-
+1. Justification du choix 
 * Syntaxe similaire à d'autres langages (C, C++, C#, D) (comparé à du Django)
 * Plus facilement modulable (comparé à du Django)
 * Moins complexe à mettre en place et en fonctionnalités dans le cadre de ce projet (comparé à du Django)
@@ -23,11 +22,29 @@ Pourquoi ?
 * Gestion des requêtes de manière asynchrone et sous forme d'événements plus facile à mettre en place
 <a href = "https://www.educba.com/node-js-vs-php-performance/?source=leftnav">Source</a>
 
+2. Organisation du code
+
+[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+
+3. Diagramme de classes UML
+
+[Diagramme de classes] 
+[Explication textuelle du diagramme de classes]
+
+4. Fonctionnement
+
+[Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
+
+# API
+
+[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
+
+[Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
+
 # Base de données
+**MySQL**
 
-Technologie choisie : MySQL
-
-Pourquoi ?
+1. Justification du choix 
 
 * Supporte les types natifs du JSON (comparé à du MariaDB)
 * Est suffisant en terme de taille de données pour notre projet (comparé à du MariaDB)
@@ -49,11 +66,17 @@ Pourquoi ?
 * Plus ancien, donc plus de documentation (comparé à du MongoDB)
 <a href = "https://www.educba.com/mysql-vs-mongodb/?source=leftnav">Source</a>
 
-# Frontend
+2. Diagrammes
 
-Technologie choisie : ReactJS
+[Schémas EA / Relationnel de la DB]
+[Texte expliquant les diagrammes et justifiant les choix de conception]
 
-Pourquoi ?
+
+# Frontend 
+
+**React JS**
+
+1. Justification du choix du framework JS
 
 * Utilisation du JS Open-Source (comparé à Angular)
 * Utilise le format JSX (comparé à Angular)
@@ -67,41 +90,6 @@ Pourquoi ?
 * Utilise le format JSX (comparé à du Vue.JS)
 * Développé par FaceBook et une communauté => plus de doc et de correction de bugs
 <a href = "https://www.educba.com/vue-js-vs-react-js/?source=leftnav">Source</a>
-
-2. Organisation du code
-
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
-
-3. Diagramme de classes UML
-
-[Diagramme de classes] 
-[Explication textuelle du diagramme de classes]
-
-4. Fonctionnement
-
-[Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
-
-# API
-
-[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
-
-[Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
-
-# Base de données : [Technologie choisie]
-
-1. Justification du choix 
-
-2. Diagrammes
-
-[Schémas EA / Relationnel de la DB]
-[Texte expliquant les diagrammes et justifiant les choix de conception]
-
-
-# Frontend 
-
-**[Technologie(s) choisie(s)]**
-
-1. Justification du choix du framework JS
 
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
