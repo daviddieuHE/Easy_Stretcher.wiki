@@ -6,9 +6,16 @@ L'utilisateur interagit à partir d'une interface produite avec ReactJS. Les req
 
 # Backend
 
-**[Technologie choisie]**
+Technologie choisie : NodeJS
 
 1. Justification du choix 
+
+Nous nous sommes tournés vers NodeJS parce que :
+_* It can be easily broken down into microservices._
+_* It has an event-based model._
+_* It has a non-blocking I/O._
+<a href = "https://neoteric.eu/blog/node-js-vs-python/#:~:text=Python%20vs%20Node.&text=The%20faster%20it%20is%20executed,fastest%20server%2Dside%20solutions%20around.">
+
 
 [Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
 
