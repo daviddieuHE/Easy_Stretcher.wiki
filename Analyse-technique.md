@@ -8,14 +8,20 @@ L'utilisateur interagit à partir d'une interface produite avec ReactJS. Les req
 
 Technologie choisie : NodeJS avec Express
 
-1. Justification du choix 
+Pourquoi ?
 
-Nous nous sommes tournés vers NodeJS parce que :
-* _It can be easily broken down into microservices._
-* _It has an event-based model._
-* _It has a non-blocking I/O._ <br>
-<a href = "https://neoteric.eu/blog/node-js-vs-python/#:~:text=Python%20vs%20Node.&text=The%20faster%20it%20is%20executed,fastest%20server%2Dside%20solutions%20around.">Source</a>
-<a href = "https://www.educba.com/node-js-vs-go/">Source</a>
+* Syntaxe similaire à d'autres langages (C, C++, C#, D) (comparé à du Django)
+* Plus facilement modulable (comparé à du Django)
+* Moins complexe à mettre en place et en fonctionnalités dans le cadre de ce projet (comparé à du Django)
+<a href = "https://www.educba.com/django-vs-node-js/?source=leftnav">Source</a>
+
+* Cross-plateformes => portabilité(comparé à ASP.NET)
+<a href = "https://www.educba.com/node-js-vs-asp-net/?source=leftnav">Source</a>
+
+* CallBack (comparé à du PHP)
+* Gestion des erreurs (comparé à du PHP)
+* Gestion des requêtes de manière asynchrone et sous forme d'événements plus facile à mettre en place
+<a href = "https://www.educba.com/node-js-vs-php-performance/?source=leftnav">Source</a>
 
 # Base de données
 
@@ -35,18 +41,32 @@ Pourquoi ?
 * Peut être modifié afin d'être adapté à un environnement de développement quelconque (comparé à Oracle)
 <a href = "https://www.educba.com/mysql-vs-oracle/?source=leftnav">Source</a>
 
-*
+* Supporte plus de type de données => optimisation (comparé à du SQLite)
+* Supporte plusieurs connexions simultanées (comparé à du SQLite)
+<a href = "https://www.educba.com/mysql-vs-sqlite/?source=leftnav">Source</a>
+
+* Utilise le SQL (standardization) (comparé à du MongoDB)
+* Plus ancien, donc plus de documentation (comparé à du MongoDB)
+<a href = "https://www.educba.com/mysql-vs-mongodb/?source=leftnav">Source</a>
+
 # Frontend
 
-Pour la te
+Technologie choisie : ReactJS
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+Pourquoi ?
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+* Utilisation du JS Open-Source (comparé à Angular)
+* Utilise le format JSX (comparé à Angular)
+<a href = "https://www.educba.com/reactjs-vs-angularjs/?source=leftnav">Source</a>
+
+* Développement Web (comparé à du React Native)
+* Utilisation des tags HTML (comparé à du React Native)
+* Utilisation de DOM (vu que tags HTML) (comparé à du React Native)
+<a href = "https://www.educba.com/react-native-vs-react/?source=leftnav">Source</a>
+
+* Utilise le format JSX (comparé à du Vue.JS)
+* Développé par FaceBook et une communauté => plus de doc et de correction de bugs
+<a href = "https://www.educba.com/vue-js-vs-react-js/?source=leftnav">Source</a>
 
 2. Organisation du code
 
