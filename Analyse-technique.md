@@ -33,7 +33,7 @@ L'utilisateur interagit à partir d'une interface produite avec ReactJS. Les req
 
 4. Fonctionnement
 
-[Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
+Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l'information demandée. Toutes les réponses à ces requêtes seront sous format JSON.
 
 # API
 
