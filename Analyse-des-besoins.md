@@ -56,5 +56,5 @@ L'interface brancardier doit être adapté à un mobile car ils sont très souve
 2. Design 
 
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
-[maquette V0]
+[maquette V0]![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Desktop%20-%201.png?raw=true)
 
