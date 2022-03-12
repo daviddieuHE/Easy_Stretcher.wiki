@@ -24,7 +24,7 @@ L'utilisateur interagit à partir d'une interface produite avec ReactJS. Les req
 
 2. Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+![ORGA](https://i.postimg.cc/bNGqFK81/orga.png)
 
 3. Diagramme de classes UML
 
