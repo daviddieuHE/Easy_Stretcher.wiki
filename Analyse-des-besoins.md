@@ -55,6 +55,17 @@ L'interface brancardier doit être adapté à un mobile car ils sont très souve
 
 2. Design 
 
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
-[maquette V0]![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Desktop%20-%201.png?raw=true)
+**Contraintes/choix du client**
+* l'interface infirmier doit être ergonomique sur un ordinateur 
+* l'interface brancardier doit être ergonomique sur un appareil mobile car ils sont constamment en déplacement
+* le choix de la police et des couleur est arbitraire car le but premier est pratique
+
+**maquettes du site**
+* idée globale du concept coté infirmier![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Desktop%20-%201.png?raw=true)
+* étape 1 : demander un patient ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Desktop%20-%202.png)
+* étape 2: la case patient est déplacée dans la colonne "demandé", son statut est en attente de prise en charge par le brancardier ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Desktop%20-%203.png)
+* étape 3: le brancardier est notifié qu'une demande de transport est demandée et peut l'accepter pour avertir l'infirmier de la prise en charge (forme de 3 ways handshake) ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/iPhone%2013%20mini%20-%201.png)
+* étape 4 : le statut du patient change coté infirmié, il est notifié que le brancardier à bien prit en charge sa demande ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Desktop%20-%204.png)
+* étape 5 : le patient est arrivé chez l'infirmier, une fois terminé avec le patient l'infirmier peut clicker sur "retour" afin qu'un brancardier prenne en charge le patient pour le ramener dans sa chambre. ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Desktop%20-%205.png)
+
 
