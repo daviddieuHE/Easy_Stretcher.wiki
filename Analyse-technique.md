@@ -50,7 +50,7 @@ Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l
 * Est suffisant en terme de taille de données pour notre projet (comparé à du MariaDB)
 <a href = "https://www.educba.com/mariadb-vs-mysql/?source=leftnav">Source</a>
 
-* Utilise le SQL (standardization) (comparé à du NoSQL)
+* Utilise le SQL (standardisation) (comparé à du NoSQL)
 * Modèle de table (comparé à du NoSQL)
 <a href = "https://www.educba.com/mysql-vs-nosql/?source=leftnav">Source</a>
 
@@ -58,11 +58,11 @@ Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l
 * Peut être modifié afin d'être adapté à un environnement de développement quelconque (comparé à Oracle)
 <a href = "https://www.educba.com/mysql-vs-oracle/?source=leftnav">Source</a>
 
-* Supporte plus de type de données => optimisation (comparé à du SQLite)
+* Supporte plus de types de données => optimisation (comparé à du SQLite)
 * Supporte plusieurs connexions simultanées (comparé à du SQLite)
 <a href = "https://www.educba.com/mysql-vs-sqlite/?source=leftnav">Source</a>
 
-* Utilise le SQL (standardization) (comparé à du MongoDB)
+* Utilise le SQL (standardisation) (comparé à du MongoDB)
 * Plus ancien, donc plus de documentation (comparé à du MongoDB)
 <a href = "https://www.educba.com/mysql-vs-mongodb/?source=leftnav">Source</a>
 
@@ -91,7 +91,7 @@ Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l
 * Développé par FaceBook et une communauté => plus de doc et de correction de bugs
 <a href = "https://www.educba.com/vue-js-vs-react-js/?source=leftnav">Source</a>
 
-2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
+2. Justification du choix pour la mise en œuvre du CSS (Framework?)
 
 3. Organisation du code
 
