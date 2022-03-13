@@ -12,7 +12,7 @@ MOYEN Firmin | HE201856 | [US03](https://github.com/daviddieuHE/Easy_Stretcher/w
 
 ## Description du projet
 
-Automatiser la gestion du brancardage via un site internet interne à un hopital mettant en relation des infirmiers demandeurs de patients à amener dans leur servie et des brancardiers en attente de déplacement.
+Automatiser la gestion du brancardage via un site internet interne à un hôpital mettant en relation des infirmiers demandeurs de patients à amener dans leur service et des brancardiers en attente de déplacement.
 
 ## Technologies choisies
 
@@ -45,8 +45,8 @@ Nous nous réunissons deux fois par semaine, le lundi lors des cours de dev3 que
 
 ## Gestionnaire de tâches
 
-Le gestionnaire de tache actuellement utilisé est Github project, cela nous permet de réduire le nombre d'endroit d'échanger en centralisant un maximum sur github. 
+Le gestionnaire de tache actuellement utilisé est Github project, cela nous permet de réduire le nombre d'endroit d'échange en centralisant un maximum sur github. 
 
 ## Autres outils
 
-Nous utilisons Messenger pour la planification de réunion supplémentaire et Discord pour la centralisation de fichier ainsi que pour des réunions en distantiel.
+Nous utilisons Messenger pour la planification de réunions supplémentaires et Discord pour la centralisation de fichiers ainsi que pour des réunions en distancielle.
