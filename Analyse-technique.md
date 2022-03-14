@@ -41,7 +41,7 @@ Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l
 
 L'API fonctionne de la manière suivante : 
 
-Les réponses aux requêtes de l'utilisateur par le serveur seront renvoyées sous format JSON et contiendront toujours les informations suivantes
+Les réponses aux requêtes de l'utilisateur par le serveur seront renvoyées sous format JSON et contiendront toujours les informations suivantes :
 
 * Un id (pour organiser les requêtes vers la base de données
 * Date de naissance
