@@ -37,7 +37,7 @@ Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l
 
 # API
 
-![API](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture%20d’écran%20(189).png?raw=true)
+![API](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture%20d’écran%20(190).png?raw=true)
 
 L'API fonctionne de la manière suivante : 
 
