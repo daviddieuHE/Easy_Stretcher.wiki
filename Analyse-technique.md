@@ -48,6 +48,7 @@ Les réponses aux requêtes de l'utilisateur par le serveur seront renvoyées so
 * Nom
 * Prénom
 * Numéro de patient
+* Localisation du patient
 
 # Base de données
 **MySQL**
