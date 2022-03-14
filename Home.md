@@ -41,7 +41,7 @@ Nous nous réunissons deux fois par semaine, le lundi lors des cours de dev3 que
 
 ## Git 
 
-[Explication de la manière dont vous utilisez l'outil Git : Workflow, clients utilisés, bilan, ...]
+Nous utilisons l'outil Github Desktop sur un serveur distant accessible par chaque membre du groupe.
 
 ## Gestionnaire de tâches
 
@@ -49,4 +49,9 @@ Le gestionnaire de tache actuellement utilisé est Github project, cela nous per
 
 ## Autres outils
 
-Nous utilisons Messenger pour la planification de réunions supplémentaires et Discord pour la centralisation de fichiers ainsi que pour des réunions en distancielle.
+### communication 
+* messenger : planification des réunions
+* discord : réunions en distantiel
+
+### visuels  
+* figma : réalisation de la maquette et des visuels
