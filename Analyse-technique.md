@@ -37,9 +37,8 @@ Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l
 
 # API
 
-[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
+![API](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture%20d’écran%20(188).png?raw=true)
 
-[Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
 # Base de données
 **MySQL**
