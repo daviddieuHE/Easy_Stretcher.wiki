@@ -1,10 +1,9 @@
 # Liste des utilisateurs
 
-* Administrateur : [Explication du métier]
+* Utilisateur infirmier : 
 
-* Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateur brancardier : 
 
-* Utilisateur : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
 # User Stories
 
