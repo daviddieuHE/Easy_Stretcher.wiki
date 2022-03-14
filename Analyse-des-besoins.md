@@ -61,11 +61,17 @@ L'interface brancardier doit être adaptée à un mobile car ils sont très souv
 * le choix de la police et des couleur est arbitraire car le but premier est pratique
 
 **maquettes du site**
-* idée globale du concept coté infirmier![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Desktop%20-%201.png?raw=true)
-* étape 1 : demander un patient ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Desktop%20-%202.png)
-* étape 2: la case patient est déplacée dans la colonne "demandé", son statut est en attente de prise en charge par le brancardier ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Desktop%20-%203.png)
-* étape 3: le brancardier est notifié qu'une demande de transport est demandée et peut l'accepter pour avertir l'infirmier de la prise en charge (forme de 3 ways handshake) ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/iPhone%2013%20mini%20-%201.png)
-* étape 4 : le statut du patient change coté infirmié, il est notifié que le brancardier à bien prit en charge sa demande ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Desktop%20-%204.png)
-* étape 5 : le patient est arrivé chez l'infirmier, une fois terminé avec le patient l'infirmier peut clicker sur "retour" afin qu'un brancardier prenne en charge le patient pour le ramener dans sa chambre. ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Desktop%20-%205.png)
-
-
+* étape 0 : idée globale du concept ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/slide%200.png)
+* étape 1 : La liste des patients étant en attente d'un examen (donc pas encore demandé pour déplacement) est visible coté infirmier comme brancardier ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/slide%201.png)
+* étape 2: l'infirmier click sur "demandé" pour avertir le brancardier qu'il veut que ce patient soit prit en charge ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/slide%201%20click.png)
+* étape 3 ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/slide%202.png)
+* étape 4  ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/slide%202%20click.png)
+* étape 5 ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/slide%203.png)
+* étape 6 ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/slide%203%20click.png)
+* étape 7 ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/slide%204.png)
+* étape 8 ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/slide%204%20click.png)
+* étape 9 ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/slide%205.png)
+* étape 10 ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/slide%205%20click.png)
+* étape 11 ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/slide%206.png)
+* étape 12 ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/slide%206%20click.png)
+* étape 13 ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/slide%207.png)
