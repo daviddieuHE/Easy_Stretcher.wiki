@@ -104,7 +104,7 @@ Les réponses aux requêtes de l'utilisateur par le serveur seront renvoyées so
 
 3. Organisation du code
 
-![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/structure%20du%20code.png)
+![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/structure%20du%20code.png =533x765)
 4. Apparence
 
 
