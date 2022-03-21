@@ -1,6 +1,9 @@
 # Qualité du code
 
-[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
+* CamelCase pour la déclaration de variable
+* PascalCase pour la déclaration de fonction
+* respect de l'indentation
+* nom des variables et des classes explicites et en anglais
 
 # Bilan global de la réalisation
 
