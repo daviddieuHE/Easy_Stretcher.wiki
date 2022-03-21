@@ -107,7 +107,13 @@ Les réponses aux requêtes de l'utilisateur par le serveur seront renvoyées so
 ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/structure%20du%20code.png)
 4. Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+
+![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture.PNG)
+
+![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture2.PNG)
+
+*Les boutons 'Demander' amènent le patient correspondant dans la section 'Patients Demandés'.
+
 
 5.  Fonctionnement
 
