@@ -104,8 +104,7 @@ Les réponses aux requêtes de l'utilisateur par le serveur seront renvoyées so
 
 3. Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
-
+![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/structure%20du%20code.png)
 4. Apparence
 
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
