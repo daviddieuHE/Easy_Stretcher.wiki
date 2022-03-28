@@ -4,12 +4,18 @@
 * PascalCase pour la déclaration de fonction
 * respect de l'indentation
 * nom des variables et des classes explicites et en anglais
+* rédaction de commentaire pour chaque fonction
 
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
 
-[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
+#### 1 - afficher la liste des patients
+Sur base de la US01. Premières requête get à la DB
+
+### 2 - bouton demander
+Sert à faire changer le patient de section.
+
 
 ## Historique de conception
 
@@ -17,16 +23,30 @@
 
 ## Bugs résiduels / dette technique
 
-[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
+* Demande de changement dans la DB (requête POST) non fonctionnelle au niveau de l'API.
 
 # Bilan des implémentations individuelles d'US
 
-## Bilan [nom étud. 1]
+## Bilan [DIEU David 1]
 
 [Lien vers la description de l'US implémentée]
 
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
-## Bilan [nom étud. 2]
+## Bilan [GODEFROID Mehdi 2]
 
-... 
+[Lien vers la description de l'US implémentée]
+
+[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+
+## Bilan [LACROIX Harold 3]
+
+[Lien vers la description de l'US implémentée]
+
+[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+
+## Bilan [MOYEN Firmin 4]
+
+[Lien vers la description de l'US implémentée]
+
+[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
