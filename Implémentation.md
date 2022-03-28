@@ -41,7 +41,7 @@ Sert à faire changer le patient de section.
 
 ## Bilan [LACROIX Harold 3]
 
-[Lien vers la description de l'US implémentée]
+US01. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** voir la liste des patients interne en attente d’un examen dans mon service **Dans le but** de d’organiser mon temps de travail](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US01)
 
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
