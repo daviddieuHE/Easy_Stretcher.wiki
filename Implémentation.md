@@ -27,25 +27,25 @@ Sert à faire changer le patient de section.
 
 # Bilan des implémentations individuelles d'US
 
-## Bilan DIEU David 1
+## Bilan 1 DIEU David
 
-[Lien vers la description de l'US implémentée]
+US03. [**En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en attente d'un examen peu importe le service **Dans le but** d'évaluer ma quantité de travail](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US03)
 
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
-## Bilan GODEFROID Mehdi 2
+## Bilan 2 GODEFROID Mehdi
 
 US02. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** demander à un brancardier d'aller chercher un patient **Dans le but** qu'il soit amené dans mon service pour lui faire passer un examen](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US02)
 
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
-## Bilan LACROIX Harold 3
+## Bilan 3 LACROIX Harold
 
 US01. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** voir la liste des patients interne en attente d’un examen dans mon service **Dans le but** de d’organiser mon temps de travail](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US01)
 
 [Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
-## Bilan MOYEN Firmin 4
+## Bilan 4 MOYEN Firmin
 
 [Lien vers la description de l'US implémentée]
 
