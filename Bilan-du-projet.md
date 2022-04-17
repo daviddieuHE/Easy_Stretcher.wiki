@@ -21,15 +21,15 @@
 
 [Tableau à adapter à votre projet sur base de vos timesheets]
 
-| Type de tâche | Etudiant 1 | Etudiant 2 | ...| 
-|---------------|------------|------------|----|
-| Apprentissage |      25h   | 35 h       |    |
-| Rédaction US  |      15h   | 10 h       |    |
-| Implem US     |      50h   | 20 h       |    |
-| Tâche techn.  |      3h    | 30 h       |    |
-| Wiki          |      10h   | 5h         |    |
-| ...           |      ...   | ...        |    |
-| **Total**     |   **125h** |**130h**    |    |
+| Type de tâche | DIEU David | GODEFROID Mehdi | LACROIX Harold | MOYEN Firmin |
+|---------------|------------|-----------------|----------------|--------------|
+| Apprentissage |      25h   | 35 h            |   20h          | 2h           |
+| Rédaction US  |      15h   | 10 h            |    29h         | 2h           |
+| Implem US     |      50h   | 20 h            |    29h         | 2h           |
+| Tâche techn.  |      3h    | 30 h            |    29h         | 2h           |
+| Wiki          |      10h   | 5h              |    28h         | 2h           |
+| Coaching      |      12h   | 12h             |    12h         | 12h          |
+| **Total**     |   **125h** |**130h**         |**190h**        | **100**      |
 
 [+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
