@@ -10,10 +10,28 @@
 
 # Collaboration
 
-[Quelles conclusions tirez-vous de cette collaboration au niveau des interactions, des outils, du temps?  Que changeriez vous une prochaine fois pour améliorer ça? Proposez des pistes/mesures **concrètes**. ]
+Le ReactJs étant un language non-vu au cours, les compétences des différents membres du groupe est directement liée à la motivation intrinsèque de chacun à l'apprentissage de la programmation ce qui déséquilibre les compétences de chacun et donc l'implication dans le projet.
+
+Bien que la programmation soit une compétence s'apprenant en grande partie en autonomie, l'utilisation d'un language vu au cours ou des séances de formations collectives pourraient faire face à ces inégalités.
+
+
 ## Bilan de l'organisation du groupe
 
+Afin de gagner en efficacité et de paliers aux différents points forts et faible de chacun, nous avons choisi de se donner la responsabilité de chacun à une partie du projet.
+
+Un responsable de section se voit attribuer un champs d'action et est libre de guider l'exécution dans son sens et de soliciter les autres membres du groupe pour l'aider dans sa quêtes en leurs attribuant des taches.
+
+**Responsable administratif** _DIEU David_
+
+**Responsable technique** _GODEFROID Mehdi_
+
+**Responsable programmation**  _LACROIX Harold_
+
+**Responsable testing et assurance qualité** _MOYEN Firmin_
+
 ## Bilan de l'utilisation de Git
+
+Un serveur distant a été configuré afin d'héberger la base de donnée SQL accessible depuis n'importe où ainsi qu'un GIT Desktop permettant des commits régulier à quiconque se log sur sa session accessible depuis VNC Viewer.
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
