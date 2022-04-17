@@ -23,16 +23,17 @@
 
 | Type de tâche | DIEU David | GODEFROID Mehdi | LACROIX Harold | MOYEN Firmin |
 |---------------|------------|-----------------|----------------|--------------|
-| Apprentissage |      25h   | 35 h            |   20h          | 2h           |
-| Rédaction US  |      15h   | 10 h            |    29h         | 2h           |
-| Implem US     |      50h   | 20 h            |    29h         | 2h           |
-| Tâche techn.  |      3h    | 30 h            |    29h         | 2h           |
-| Wiki          |      10h   | 5h              |    28h         | 2h           |
+| Apprentissage |      20h   | 10h             |    20h         | 25h          |
+| Rédaction US  |      20h   | 4 h             |    4h          | 2h           |
+| Implem US     |      6h    | 20 h            |    30h         | 2h           |
+| Tâche techn.  |      3h    | 15 h            |    20h         | 2h           |
+| Wiki          |      21h   | 2h              |    2h          | 2h           |
 | Coaching      |      12h   | 12h             |    12h         | 12h          |
-| **Total**     |   **125h** |**130h**         |**190h**        | **100**      |
+| **Total**     |   **82h**  |**63h**          |**88h**         | **45h**      |
 
-[+ analyse réflexive : Avez-vous respecté le temps alloué?  Cela vous a t'il permis de réaliser l'entièreté du projet? Le travail a-t'il été équilibré entre vous?  ]
 
+Le temps planifié pour la mise en place du site à clairement été sous-estimé de part la nouveauté pour l'équipe et complexité de sites en ReactJs. En effet, l'apprentissage de ce language ainsi que la mise en place du point de vue technique représentes  à elles seules 115h pour le groupe . 
+Certains membres ayant moins d'affinités ou de facilités avec le language de programmation utilisé, il y a clairement eu des inégalités dans la répartition du travail de ce point de vue là.
 
 # Bilans individuels
 
