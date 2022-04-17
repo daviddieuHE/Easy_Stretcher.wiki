@@ -12,15 +12,15 @@ L'utilisateur interagit à partir d'une interface produite avec ReactJS. Les req
 * Syntaxe similaire à d'autres langages (C, C++, C#, D) (comparé à du Django)
 * Plus facilement modulable (comparé à du Django)
 * Moins complexe à mettre en place et en fonctionnalités dans le cadre de ce projet (comparé à du Django)
-<a href = "https://www.educba.com/django-vs-node-js/?source=leftnav">Source</a>
+<a href = "https://www.educba.com/django-vs-node-js/?source=leftnav">1</a>
 
 * Cross-plateformes => portabilité(comparé à ASP.NET)
-<a href = "https://www.educba.com/node-js-vs-asp-net/?source=leftnav">Source</a>
+<a href = "https://www.educba.com/node-js-vs-asp-net/?source=leftnav">2</a>
 
 * CallBack (comparé à du PHP)
 * Gestion des erreurs (comparé à du PHP)
 * Gestion des requêtes de manière asynchrone et sous forme d'événements plus facile à mettre en place
-<a href = "https://www.educba.com/node-js-vs-php-performance/?source=leftnav">Source</a>
+<a href = "https://www.educba.com/node-js-vs-php-performance/?source=leftnav">3</a>
 
 2. Organisation du code
 
