@@ -35,9 +35,10 @@ Un serveur distant a été configuré afin d'héberger la base de donnée SQL ac
 
 ## Bilan de l'utilisation du gestionnaire de tâches
 
-# Temps consacré au projet 
+Le gestionnaire de tâches Github Project à été utilisé bien que de nombreuses tâches ai été dédiés et attribuées à l'oral lors de réunions ainsi que via la conversation messenger.
+Ayant prit conscience de cette lacune lors de la rédaction de cette section du wiki, nous utiliseront d'avantage cette fonctionnalité afin de centraliser les dernières taches à effectuer pour finaliser ce projet.
 
-[Tableau à adapter à votre projet sur base de vos timesheets]
+# Temps consacré au projet 
 
 | Type de tâche | DIEU David | GODEFROID Mehdi | LACROIX Harold | MOYEN Firmin |
 |---------------|------------|-----------------|----------------|--------------|
@@ -50,7 +51,8 @@ Un serveur distant a été configuré afin d'héberger la base de donnée SQL ac
 | **Total**     |   **82h**  |**63h**          |**88h**         | **45h**      |
 
 
-Le temps planifié pour la mise en place du site à clairement été sous-estimé de part la nouveauté pour l'équipe et complexité de sites en ReactJs. En effet, l'apprentissage de ce language ainsi que la mise en place du point de vue technique représentes  à elles seules 115h pour le groupe . 
+Le temps planifié pour la mise en place du site à clairement été sous-estimé de part la nouveauté pour l'équipe et complexité de sites en ReactJs. En effet, l'apprentissage de ce language ainsi que la mise en place du point de vue technique représentes  à elles seules 115h pour le groupe. 
+
 Certains membres ayant moins d'affinités ou de facilités avec le language de programmation utilisé, il y a clairement eu des inégalités dans la répartition du travail de ce point de vue là.
 
 # Bilans individuels
