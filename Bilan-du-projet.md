@@ -26,7 +26,7 @@ Un responsable de section se voit attribuer un champs d'action et est libre de g
 
 **Taches principales (70%) :** 
 * Rédaction du wiki
-* Échange avec les professeurs
+* Rédaction des US
 * Préparation des coaching
 * Planification des séances de travail 
 * Réunions avec le client
@@ -36,14 +36,36 @@ Un responsable de section se voit attribuer un champs d'action et est libre de g
 * Support à la programmation
 
 ### **Responsable technique** _GODEFROID Mehdi_
-**Taches principales (70%) :**
+**Taches principales (80%) :**
 * Préparation de l'environnement de programmation
 * Maintenance du serveur distant
 * Rédaction de l'API
 
+**Tache secondaire (20%) :**
+* Rédaction du wiki 
+* Rédaction US Perso 
+
+
 ### **Responsable programmation**  _LACROIX Harold_
+**Taches principales (70%) :**
+* Programmation front-end
+
+**Tache secondaire (30%) :**
+* Rédaction API
+* Rédaction US Perso 
+
+
 
 ### **Responsable testing et assurance qualité** _MOYEN Firmin_
+
+**Taches principales (90%) :**
+
+* Testing
+* Respect des deadlines
+
+**Tache secondaire (10%) :**
+* Rédaction US Perso 
+
 
 ## Bilan de l'utilisation de Git
  
