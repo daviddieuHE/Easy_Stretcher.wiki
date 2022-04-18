@@ -14,6 +14,7 @@ Le ReactJs étant un language non-vu au cours, les compétences des différents 
 
 Bien que la programmation soit une compétence s'apprenant en grande partie en autonomie, l'utilisation d'un language vu au cours ou des séances de formations collectives pourraient faire face à ces inégalités.
 
+En d'autres termes, les différents membres du groupes n'ont pas tous les mêmes compétences Réact et n'ont pas tous les memes facilités à apprendre en autonomie, ce qui crée des différences de compétences qui se reflète directement sur le travail.
 
 ## Bilan de l'organisation du groupe
 
@@ -21,16 +22,31 @@ Afin de gagner en efficacité et de paliers aux différents points forts et faib
 
 Un responsable de section se voit attribuer un champs d'action et est libre de guider l'exécution dans son sens et de soliciter les autres membres du groupe pour l'aider dans sa quêtes en leurs attribuant des taches.
 
-**Responsable administratif** _DIEU David_
+### **Responsable administratif** _DIEU David_
 
-**Responsable technique** _GODEFROID Mehdi_
+**Taches principales (70%) :** 
+* Rédaction du wiki
+* Échange avec les professeurs
+* Préparation des coaching
+* Planification des séances de travail 
+* Réunions avec le client
 
-**Responsable programmation**  _LACROIX Harold_
+**Tache secondaire (30%) :**
+* Programmation front-end
+* Support à la programmation
 
-**Responsable testing et assurance qualité** _MOYEN Firmin_
+### **Responsable technique** _GODEFROID Mehdi_
+**Taches principales (70%) :**
+* Préparation de l'environnement de programmation
+* Maintenance du serveur distant
+* Rédaction de l'API
+
+### **Responsable programmation**  _LACROIX Harold_
+
+### **Responsable testing et assurance qualité** _MOYEN Firmin_
 
 ## Bilan de l'utilisation de Git
-
+ 
 Un serveur distant a été configuré afin d'héberger la base de donnée SQL accessible depuis n'importe où ainsi qu'un GIT Desktop permettant des commits régulier à quiconque se log sur sa session accessible depuis VNC Viewer.
 
 ## Bilan de l'utilisation du gestionnaire de tâches
