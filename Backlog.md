@@ -36,3 +36,7 @@ US11. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** 
 US12. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** écrire un commentaire qui sera ajouté au dossier du patient **Dans le but** d'avertir quiconque d'une information (ex: patient violent)](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US12)
 
 US13. [**En tant que** brancardier d’un hôpital **Je souhaite** écrire un commentaire qui sera ajouté au dossier du patient **Dans le but** d'avertir quiconque d'une information (ex: patient violent)](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US13)
+
+US14. [**En tant qu** 'infirmier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US14)
+
+US15. [**En tant que** brancardier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients)](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US15)
