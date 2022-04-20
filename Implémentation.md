@@ -10,11 +10,16 @@
 
 ## Historique des fonctionnalités
 
-#### 1 - afficher la liste des patients
-Sur base de la US01. Premières requête get à la DB
+#### 1 - afficher la liste des patients, US01.
+* Premières requête à la DB
+* fondation du front end
 
 ### 2 - bouton demander
 Sert à faire changer le patient de section.
+
+### 3 - changement de colonne en fonction du statut
+
+### 4 - bouton retour en fin de cycle
 
 
 ## Historique de conception
