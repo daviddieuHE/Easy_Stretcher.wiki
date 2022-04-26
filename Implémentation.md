@@ -10,7 +10,7 @@
 
 ## Historique des fonctionnalités
 
-### totalement implémentée
+### User stories totalement implémentée
 
 US01. 
 
@@ -18,11 +18,23 @@ US02.
 
 US03.
 
-US
+US05.
 
-### partiellement implémentée
+US07.
 
-### à implémenter
+US08.
+
+US14.
+
+US15.
+
+### User stories partiellement implémentée
+
+US04. il manque une notif sonore
+
+US06. il manque le timer
+
+### User stories à implémenter
 
 ## Historique de conception
 
