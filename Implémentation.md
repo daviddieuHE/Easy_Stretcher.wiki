@@ -10,17 +10,19 @@
 
 ## Historique des fonctionnalités
 
-#### 1 - afficher la liste des patients, US01.
-* Premières requête à la DB
-* fondation du front end
+### totalement implémentée
 
-### 2 - bouton demander
-Sert à faire changer le patient de section.
+US01. 
 
-### 3 - changement de colonne en fonction du statut
+US02.
 
-### 4 - bouton retour en fin de cycle
+US03.
 
+US
+
+### partiellement implémentée
+
+### à implémenter
 
 ## Historique de conception
 
