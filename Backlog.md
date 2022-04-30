@@ -13,7 +13,7 @@ US01. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** 
 
 US02. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** demander à un brancardier d'aller chercher un patient **Dans le but** qu'il soit amené dans mon service pour lui faire passer un examen](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US02)
 
-US03. [**En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en attente d'un examen peu importe le service **Dans le but** d'évaluer ma quantité de travail](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US03)
+US03. [**En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en attente d'un examen **Dans le but** d'évaluer ma quantité de travail](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US03)
 
 US04. [**En tant que** brancardier d’un hôpital **Je souhaite** être notifié quand un infirmier demande qu'un patient lui soit amené **Dans le but** d'aller chercher le patient pour l'emmener à l'infirmier](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US04)
 
