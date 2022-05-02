@@ -37,9 +37,16 @@ Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l
 
 # API
 
-URL (API Patients): [https://easystretcher.herokuapp.com/api/patients/Lundi](https://easystretcher.herokuapp.com/api/patients/Lundi)
+## API Patients
+
+Cette partie de l'API sert à récupérer la liste des patients du jour.
+
+Fonctionnement : 
+* Une requête GET est envoyée au endpoint suivant : [https://easystretcher.herokuapp.com/api/patients/Lundi](https://easystretcher.herokuapp.com/api/patients/Lundi)
+* Le header de la réponse (200/304 -> OK) est renvoyée
+* La réponse en elle-même contient la liste du jour (lundi, mardi, mercredi etc) sous forme d'un tableau d'objets JSON
+* Exemple : 
 <br>
-Résponse header : 
 ```
 Request URL: https://easystretcher.herokuapp.com/api/patients/Lundi
 Request Method: GET
@@ -72,7 +79,6 @@ Sec-Fetch-Mode: cors
 Sec-Fetch-Site: same-origin
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/100.0.4896.127 Safari/537.36
 ```
-Réponse JSON : 
 ```
 [
     {
