@@ -36,12 +36,18 @@ L'interface brancardier doit être adaptée à un mobile car ils sont très souv
 
 3. [Compte-rendu du deuxième contact client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Compte-rendu-N%C2%B02)
 
+4. [Compte-rendu du deuxième contact client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Compte-rendu-N%C2%B02)
+
+4. [Compte-rendu du deuxième contact client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Compte-rendu-N%C2%B02)
+
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
 |   11/01/2022           |      proposition du concept et discussion sur les besoins                 |       projet intéressant, réel gain en temps et ergonomie tant pour l'infirmier que le brancardier              |
 |     21/02/2022         |   partage des premières US et des maquettes V0                   |     le plus important est la liste des patients contenant les informations principales à savoir nom, prénom, date de naissance, numéro de patient et sexe.               |
 |         09/03/2022     |   partage de la maquette finale du MVP                    |  client satisfait de la maquette                  |
+|         25/04/2022     |   Démo du projet                    |  client satisfait coté infirmier, demande une notification sonore coté brancardier                  |
+|         28/04/2022     |   Démo de la notification brancardier                   |  client satisfait               |
 
 
 
