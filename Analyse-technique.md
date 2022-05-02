@@ -76,7 +76,7 @@ User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 Réponse JSON : 
 <br>
 ```javascript
-TEST
+{ "some": "json" }
 ```
 
 # Base de données
