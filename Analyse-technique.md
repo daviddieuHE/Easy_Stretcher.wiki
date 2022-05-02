@@ -38,7 +38,7 @@ Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l
 # API
 
 URL (API Patients): [https://easystretcher.herokuapp.com/api/patients/Lundi](https://easystretcher.herokuapp.com/api/patients/Lundi)
-</br>
+<br>
 Résponse header : 
 ```
 Request URL: https://easystretcher.herokuapp.com/api/patients/Lundi
