@@ -42,7 +42,7 @@ Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l
 Cette partie de l'API sert à récupérer la liste des patients du jour.
 
 Fonctionnement : 
-* Une requête GET est envoyée au endpoint suivant : [https://easystretcher.herokuapp.com/api/patients/Lundi](https://easystretcher.herokuapp.com/api/patients/Lundi)
+* Une requête GET est envoyée au endpoint suivant : https://easystretcher.herokuapp.com/api/patients/Lundi
 * Le header de la réponse (200/304 -> OK) est renvoyée
 * La réponse en elle-même contient la liste du jour (lundi, mardi, mercredi etc) sous forme d'un tableau d'objets JSON
 * Exemple : 
@@ -108,7 +108,7 @@ User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 Cette partie de l'API sert à se connecter à l'interface permettant d'avoir accès aux patients (liste, changement status etc).
 
 Fonctionnement : 
-* Une requête POST est envoyée au endpoint suivant : [https://easystretcher.herokuapp.com/api/login](https://easystretcher.herokuapp.com/api/login)(https://easystretcher.herokuapp.com/api/patients/Lundi)
+* Une requête POST est envoyée au endpoint suivant : https://easystretcher.herokuapp.com/api/login
 * Le header de la réponse (200/304 -> OK) est renvoyée
 * La réponse en elle-même contient le token de la session du brancardier/infirmier connecté.
 * Exemple : 
@@ -156,7 +156,7 @@ eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoxfQ.La1ifpJMnmo89NBNSfDzm5xqQRRx7PfV2oTNCpgybZw
 Cette partie de l'API sert à changer le status d'un patient dans la base de données.
 
 Fonctionnement : 
-* Une requête POST est envoyée au endpoint suivant :[https://easystretcher.herokuapp.com/api/requestPatient/](https://easystretcher.herokuapp.com/api/requestPatient/)(https://easystretcher.herokuapp.com/api/patients/Lundi)
+* Une requête POST est envoyée au endpoint suivant :https://easystretcher.herokuapp.com/api/requestPatient
 * Le header de la réponse (200/304 -> OK) est renvoyée
 * La réponse en elle-même contient un 'OK' pour confirmer le changement de status
 * Exemple : 
