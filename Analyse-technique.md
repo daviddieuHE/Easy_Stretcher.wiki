@@ -103,8 +103,15 @@ User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 ]
 ```
 
-URL Login : [https://easystretcher.herokuapp.com/api/login](https://easystretcher.herokuapp.com/api/login)
-<br>
+## API du login des brancardiers/infirmiers
+
+Cette partie de l'API sert à se connecter à l'interface permettant d'avoir accès aux patients (liste, changement status etc).
+
+Fonctionnement : 
+* Une requête POST est envoyée au endpoint suivant : [https://easystretcher.herokuapp.com/api/login](https://easystretcher.herokuapp.com/api/login)(https://easystretcher.herokuapp.com/api/patients/Lundi)
+* Le header de la réponse (200/304 -> OK) est renvoyée
+* La réponse en elle-même contient le token de la session du brancardier/infirmier connecté.
+* Exemple : 
 Résponse header : 
 ```
 Request URL: https://easystretcher.herokuapp.com/api/login
