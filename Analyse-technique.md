@@ -24,7 +24,7 @@ L'utilisateur interagit à partir d'une interface produite avec ReactJS. Les req
 
 2. Organisation du code
 
-![ORGA](https://i.postimg.cc/bNGqFK81/orga.png)
+![ORGA](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture%20d%E2%80%99e%CC%81cran%202022-05-02%20a%CC%80%2014.19.00.png?raw=true)
 
 3. Diagramme de classes UML
 
@@ -104,11 +104,11 @@ Les réponses aux requêtes de l'utilisateur par le serveur seront renvoyées so
 
 3. Organisation du code
 
-![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/structure%20du%20code.png)
+![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture%20d%E2%80%99e%CC%81cran%202022-05-02%20a%CC%80%2014.19.32.png)
 4. Apparence
 
 
-![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture.PNG)
+![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/279303179_3022278794750993_8250835536658313333_n.png)
 
 ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture2.PNG)
 
