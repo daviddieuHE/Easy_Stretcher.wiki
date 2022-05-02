@@ -38,6 +38,7 @@ Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l
 # API
 
 URL (API Patients): [https://easystretcher.herokuapp.com/api/patients/Lundi](https://easystretcher.herokuapp.com/api/patients/Lundi)
+</br>
 Résponse header : 
 ```
 Request URL: https://easystretcher.herokuapp.com/api/patients/Lundi
@@ -71,7 +72,7 @@ Sec-Fetch-Mode: cors
 Sec-Fetch-Site: same-origin
 User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/100.0.4896.127 Safari/537.36
 ```
-
+</br>
 Réponse JSON : 
 ```
 [
