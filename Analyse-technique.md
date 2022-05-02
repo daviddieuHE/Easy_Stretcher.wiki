@@ -38,18 +38,63 @@ Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l
 # API
 
 URL (API Patients): [https://easystretcher.herokuapp.com/api/patients/Lundi](https://easystretcher.herokuapp.com/api/patients/Lundi)
-![API](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture%20d%E2%80%99e%CC%81cran%202022-05-02%20a%CC%80%2014.26.33.png)
+Résponse header : 
+```
+Request URL: https://easystretcher.herokuapp.com/api/patients/Lundi
+Request Method: GET
+Status Code: 304 OK
+Remote Address: 54.78.134.111:443
+Referrer Policy: strict-origin-when-cross-origin
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content, Accept, Content-Type, Authorization
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, PATCH, OPTIONS
+Access-Control-Allow-Origin: *
+Connection: keep-alive
+Content-Length: 0
+Date: Mon, 02 May 2022 12:33:01 GMT
+Etag: W/"351-x7yJ7fk7JSL2onHyMTmkEKS1QI8"
+Server: Cowboy
+Via: 1.1 vegur
+X-Powered-By: Express
+Accept: application/json, text/plain, */*
+Accept-Encoding: gzip, deflate, br
+Accept-Language: fr-BE,fr-FR;q=0.9,fr;q=0.8,en-US;q=0.7,en;q=0.6
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoxfQ.La1ifpJMnmo89NBNSfDzm5xqQRRx7PfV2oTNCpgybZw
+Connection: keep-alive
+Host: easystretcher.herokuapp.com
+If-None-Match: W/"351-x7yJ7fk7JSL2onHyMTmkEKS1QI8"
+Referer: https://easystretcher.herokuapp.com/
+sec-ch-ua: " Not A;Brand";v="99", "Chromium";v="100", "Google Chrome";v="100"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: same-origin
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/100.0.4896.127 Safari/537.36
+```
 
-L'API fonctionne de la manière suivante : 
-
-Les réponses aux requêtes de l'utilisateur par le serveur seront renvoyées sous format JSON et contiendront toujours les informations suivantes :
-
-* Un id (pour organiser les requêtes vers la base de données
-* Date de naissance
-* Nom
-* Prénom
-* Numéro de patient
-* Localisation du patient
+Réponse JSON : 
+```
+[
+    {
+        "id_patient":20220001,
+        "nom":"Van Keer",
+        "prenom":"Kristina",
+        "status":0,
+        "last_changed_status":1651491041000,
+        "bed":1,"chambre":"G001"
+        ,"date_naiss":"1967-01-12T00:00:00.000Z"
+    },
+    {
+        "id_patient":20220002,
+        "nom":"Dupont",
+        "prenom":"Michelle",
+        "status":0,
+        "last_changed_status":1651489904000,
+        "bed":0,
+        "chambre":"J001",
+        "date_naiss":"1937-11-21T00:00:00.000Z"}
+]
+```
 
 # Base de données
 **MySQL**
