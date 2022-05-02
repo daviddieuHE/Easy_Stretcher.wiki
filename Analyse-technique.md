@@ -46,7 +46,7 @@ Fonctionnement :
 * Le header de la réponse (200/304 -> OK) est renvoyée
 * La réponse en elle-même contient la liste du jour (lundi, mardi, mercredi etc) sous forme d'un tableau d'objets JSON
 * Exemple : 
-<br>
+
 ```
 Request URL: https://easystretcher.herokuapp.com/api/patients/Lundi
 Request Method: GET
