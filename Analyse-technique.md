@@ -92,7 +92,8 @@ Réponse JSON :
         "last_changed_status":1651489904000,
         "bed":0,
         "chambre":"J001",
-        "date_naiss":"1937-11-21T00:00:00.000Z"}
+        "date_naiss":"1937-11-21T00:00:00.000Z"
+    }
 ]
 ```
 # Base de données
