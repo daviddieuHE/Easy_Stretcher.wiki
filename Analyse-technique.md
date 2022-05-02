@@ -151,8 +151,15 @@ Réponse JSON (un token de connection) :
 ```
 eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoxfQ.La1ifpJMnmo89NBNSfDzm5xqQRRx7PfV2oTNCpgybZw
 ```
-URL (API pour changer le status du patient): [https://easystretcher.herokuapp.com/api/requestPatient/](https://easystretcher.herokuapp.com/api/requestPatient/)
-<br>
+## API changement status
+
+Cette partie de l'API sert à changer le status d'un patient dans la base de données.
+
+Fonctionnement : 
+* Une requête POST est envoyée au endpoint suivant :[https://easystretcher.herokuapp.com/api/requestPatient/](https://easystretcher.herokuapp.com/api/requestPatient/)(https://easystretcher.herokuapp.com/api/patients/Lundi)
+* Le header de la réponse (200/304 -> OK) est renvoyée
+* La réponse en elle-même contient un 'OK' pour confirmer le changement de status
+* Exemple : 
 Résponse header : 
 ```
 Request URL: https://easystretcher.herokuapp.com/api/requestPatient/20220001/true
