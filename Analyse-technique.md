@@ -37,6 +37,7 @@ Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l
 
 # API
 
+URL (API Patients): [https://easystretcher.herokuapp.com/api/patients/Lundi](https://easystretcher.herokuapp.com/api/patients/Lundi)
 ![API](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture%20d%E2%80%99e%CC%81cran%202022-05-02%20a%CC%80%2014.26.33.png)
 
 L'API fonctionne de la manière suivante : 
