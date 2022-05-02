@@ -21,7 +21,7 @@ Automatiser la gestion du brancardage via un site internet interne à un hôpita
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://easystretcher.herokuapp.com/)
 
 
 
