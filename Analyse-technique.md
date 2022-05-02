@@ -75,9 +75,27 @@ User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
 <br>
 Réponse JSON : 
 <br>
-```javascript
-{ "some": "json" }
-```
+
+[
+    {
+        "id_patient":20220001,
+        "nom":"Van Keer",
+        "prenom":"Kristina",
+        "status":0,
+        "last_changed_status":1651491041000,
+        "bed":1,"chambre":"G001"
+        ,"date_naiss":"1967-01-12T00:00:00.000Z"
+    },
+    {
+        "id_patient":20220002,
+        "nom":"Dupont",
+        "prenom":"Michelle",
+        "status":0,
+        "last_changed_status":1651489904000,
+        "bed":0,
+        "chambre":"J001",
+        "date_naiss":"1937-11-21T00:00:00.000Z"}
+]
 
 # Base de données
 **MySQL**
