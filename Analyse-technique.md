@@ -207,8 +207,11 @@ OK
 
 2. Diagrammes
 
-![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture%20d%E2%80%99e%CC%81cran%202022-05-02%20a%CC%80%2015.12.17.png) 
-blablabla
+![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture%20d%E2%80%99e%CC%81cran%202022-05-02%20a%CC%80%2015.18.32.png) 
+
+tb_patients : contient les informations propre a chaque patient.
+
+tb_login : contient les information de login brancardier et infirmier.
 
 
 # Frontend 
