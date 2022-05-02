@@ -138,7 +138,48 @@ Réponse JSON (un token de connection) :
 ```
 eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoxfQ.La1ifpJMnmo89NBNSfDzm5xqQRRx7PfV2oTNCpgybZw
 ```
-
+URL (API pour changer le status du patient): [https://easystretcher.herokuapp.com/api/requestPatient/](https://easystretcher.herokuapp.com/api/requestPatient/)
+<br>
+Résponse header : 
+```
+Request URL: https://easystretcher.herokuapp.com/api/requestPatient/20220001/true
+Request Method: POST
+Status Code: 200 OK
+Remote Address: 54.228.42.199:443
+Referrer Policy: strict-origin-when-cross-origin
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content, Accept, Content-Type, Authorization
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, PATCH, OPTIONS
+Access-Control-Allow-Origin: *
+Connection: keep-alive
+Content-Length: 2
+Content-Type: text/html; charset=utf-8
+Date: Mon, 02 May 2022 12:55:13 GMT
+Etag: W/"2-nOO9QiTIwXgNtWtBJezz8kv3SLc"
+Server: Cowboy
+Via: 1.1 vegur
+X-Powered-By: Express
+Accept: application/json, text/plain, */*
+Accept-Encoding: gzip, deflate, br
+Accept-Language: fr-BE,fr-FR;q=0.9,fr;q=0.8,en-US;q=0.7,en;q=0.6
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjowfQ.y8b7k9nCOsHOQiFhSN04wsqIDss-jQoljFPyFZ3DarU
+Connection: keep-alive
+Content-Length: 2
+Content-Type: application/json
+Host: easystretcher.herokuapp.com
+Origin: https://easystretcher.herokuapp.com
+Referer: https://easystretcher.herokuapp.com/
+sec-ch-ua: " Not A;Brand";v="99", "Chromium";v="100", "Google Chrome";v="100"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: same-origin
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/100.0.4896.127 Safari/537.36
+```
+Réponse JSON (renvoie ok car bien connecté avec un token) : 
+```
+OK
+```
 # Base de données
 **MySQL**
 
