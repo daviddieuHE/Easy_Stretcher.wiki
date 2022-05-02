@@ -110,7 +110,7 @@ Les réponses aux requêtes de l'utilisateur par le serveur seront renvoyées so
 
 ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/279303179_3022278794750993_8250835536658313333_n.png)
 
-![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture2.PNG)
+![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture%20d%E2%80%99e%CC%81cran%202022-05-02%20a%CC%80%2014.29.00.png)
 
 *Les boutons 'Demander' amènent le patient correspondant dans la section 'Patients Demandés'.
 
