@@ -96,6 +96,49 @@ Réponse JSON :
     }
 ]
 ```
+
+URL Login : [https://easystretcher.herokuapp.com/api/login](https://easystretcher.herokuapp.com/api/login)
+<br>
+Résponse header : 
+```
+Request URL: https://easystretcher.herokuapp.com/api/login
+Request Method: POST
+Status Code: 200 OK
+Remote Address: 54.228.42.199:443
+Referrer Policy: strict-origin-when-cross-origin
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content, Accept, Content-Type, Authorization
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, PATCH, OPTIONS
+Access-Control-Allow-Origin: *
+Connection: keep-alive
+Content-Length: 79
+Content-Type: text/html; charset=utf-8
+Date: Mon, 02 May 2022 12:52:28 GMT
+Etag: W/"4f-3RU61ZB+ReTkRsATB8aleerSYQw"
+Server: Cowboy
+Via: 1.1 vegur
+X-Powered-By: Express
+Accept: application/json, text/plain, */*
+Accept-Encoding: gzip, deflate, br
+Accept-Language: fr-BE,fr-FR;q=0.9,fr;q=0.8,en-US;q=0.7,en;q=0.6
+Connection: keep-alive
+Content-Length: 53
+Content-Type: application/json
+Host: easystretcher.herokuapp.com
+Origin: https://easystretcher.herokuapp.com
+Referer: https://easystretcher.herokuapp.com/
+sec-ch-ua: " Not A;Brand";v="99", "Chromium";v="100", "Google Chrome";v="100"
+sec-ch-ua-mobile: ?0
+sec-ch-ua-platform: "Windows"
+Sec-Fetch-Dest: empty
+Sec-Fetch-Mode: cors
+Sec-Fetch-Site: same-origin
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/100.0.4896.127 Safari/537.36
+```
+Réponse JSON (un token de connection) : 
+```
+eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoxfQ.La1ifpJMnmo89NBNSfDzm5xqQRRx7PfV2oTNCpgybZw
+```
+
 # Base de données
 **MySQL**
 
