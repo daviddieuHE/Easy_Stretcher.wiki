@@ -89,10 +89,14 @@ Même explication que pour la US05 sus-mentionnée.
 
 Date : 23 février 2022
 
+Pour cette user story, nous avons trouver une méthode très simple afin de générer une nouvelle case transport pour le brancardier quand le patient est chez l'infirmier. Il nous suffit d'attribuer un numéro au statut de prise en charge par l'infirmier et d'afficher les patient étant soit en demande de transport, soit chez l'infirmier, dans la liste de travail du brancardier.
+
 
 ### 12. US10. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** spécifier sous quelle modalité de transport je souhaite que le patient soit amener **Dans le but** de pouvoir réaliser son examen.
 
 Date : 23 février 2022
+
+Nous avons implémenté cette feature en dernier car elle ne fait pas partie du MVP. Il n'a pas été très compliqué de l'implémenter ca nous avions déjà tous les outils en main pour la réaliser a ce stade du développement. Cette feature possède sa propre requête à l'API.
 
 
 ## Historique de conception
