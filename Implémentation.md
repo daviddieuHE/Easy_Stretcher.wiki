@@ -20,21 +20,27 @@
 
 ## Historique des fonctionnalités
 
-### User stories totalement implémentée
+### 1. US01. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** voir la liste des patients interne en attente d’un examen dans mon service **Dans le but** de d’organiser mon temps de travail.
 
-* **#1 :** US01. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** voir la liste des patients interne en attente d’un examen dans mon service **Dans le but** de d’organiser mon temps de travail.
+Date : 23 février 2022
 
-Cette user story fût la premiere implémentée au projet, car elle est le fondement du site sur lequel viennent se greffer la majorité des US suivante coté infirmier. 
+Cette user story fût la premiere implémentée au projet car elle est le fondement du site sur lequel viennent se greffer la majorité des US suivante coté infirmier. 
 
-* **#2 :** US02. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** demander à un brancardier d'aller chercher un patient **Dans le but** qu'il soit amené dans mon service pour lui faire passer un examen.
+### 2. US02. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** demander à un brancardier d'aller chercher un patient **Dans le but** qu'il soit amené dans mon service pour lui faire passer un examen.
+
+Date : 23 février 2022
 
 Etant la fonctionnalité primaire de l'application, nous avons décidé d'en faire la première fonctionnalité venant se greffer a la US01 afin de pouvoir commencer nos premières requêtes à la DB. 
 
-* **#3 :** US06. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** être notifié que le patient que j’ai demandé va bien être amené dans mon service et depuis combien de temps le brancardier à accepter la demande **Dans le but** d'organiser mon temps de travail.
+### 3. US06. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** être notifié que le patient que j’ai demandé va bien être amené dans mon service et depuis combien de temps le brancardier à accepter la demande **Dans le but** d'organiser mon temps de travail.
 
-* **#4 :** US07. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** notifier que le patient est bien arrivé dans mon service **Dans le but** d'assurer le suivi du patient.
+Date : 23 février 2022
 
-* **#5 :** US08. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** demander à un brancardier de venir chercher un patient dans mon service **Dans le but** qu'il soit ramené dans sa chambre.
+Nous avons continué à implémenter l'interface infirmier de manière a travailler la structure du code ainsi que poser les bases du MVP le plus tot possible. A ce stade du développement, l'interface brancardier n'existe pas encore et est simulé par des changements de données manuels dans la base de donnée. En d'autres termes, au lieu d'approuver la demande coté brancardier pour en notifier l'infirmier, nous changeons manuellement le status du patient dans la base de donnée pour vérifié que l'infirmier traite bien cette informations et l'affiche sur sa page.
+
+### 4. US07. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** notifier que le patient est bien arrivé dans mon service **Dans le but** d'assurer le suivi du patient.
+
+### 5. US08. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** demander à un brancardier de venir chercher un patient dans mon service **Dans le but** qu'il soit ramené dans sa chambre.
 
 
 
