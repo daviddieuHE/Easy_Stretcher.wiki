@@ -38,37 +38,53 @@ Date : 23 février 2022
 
 Nous avons continué à implémenter l'interface infirmier de manière a travailler la structure du code ainsi que poser les bases du MVP le plus tot possible. A ce stade du développement, l'interface brancardier n'existe pas encore et est simulé par des changements de données manuels dans la base de donnée. En d'autres termes, au lieu d'approuver la demande coté brancardier pour en notifier l'infirmier, nous changeons manuellement le status du patient dans la base de donnée pour vérifié que l'infirmier traite bien cette informations et l'affiche sur sa page.
 
-### 4. US07. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** notifier que le patient est bien arrivé dans mon service **Dans le but** d'assurer le suivi du patient.
 
-### 5. US08. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** demander à un brancardier de venir chercher un patient dans mon service **Dans le but** qu'il soit ramené dans sa chambre.
+### 4. US08. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** demander à un brancardier de venir chercher un patient dans mon service **Dans le but** qu'il soit ramené dans sa chambre.
 
-### 6. US14. **En tant qu** 'infirmier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients
+Date : 23 février 2022
 
-### 7. US15. **En tant que** brancardier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients).
+De la même manière que dans la US02, le but est ici d'étoffer l'interface infirmier afin de le rendre utilisable le plus tot possible. Cette US repose sur les mêmes principes que la US02 en termes de code et de requête à savoir un POST qui modifie le statut du patient dans la DB afin d'être affiché à l'endroit prévus à cet effet. 
 
-### 8. US03. **En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en attente d'un examen **Dans le but** d'évaluer ma quantité de travail.
 
-### 9. US04. **En tant que** brancardier d’un hôpital **Je souhaite** être notifié quand un infirmier demande qu'un patient lui soit amené **Dans le but** d'aller chercher le patient pour l'emmener à l'infirmier.
 
-### 10. US05. **En tant que** brancardier d’un hôpital **Je souhaite** approuver une demande de brancardage **Dans le but** de notifier l'infirmier que le patient qu'il a demandé va bien lui être amené.
+### 5. US14. **En tant qu** 'infirmier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients
+
+Date : 23 février 2022
+
+
+### 6. US15. **En tant que** brancardier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients).
+
+Date : 23 février 2022
+
+
+### 7. US03. **En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en attente d'un examen **Dans le but** d'évaluer ma quantité de travail.
+
+Date : 23 février 2022
+
+
+### 8. US04. **En tant que** brancardier d’un hôpital **Je souhaite** être notifié quand un infirmier demande qu'un patient lui soit amené **Dans le but** d'aller chercher le patient pour l'emmener à l'infirmier.
+
+Date : 23 février 2022
+
+
+### 9. US05. **En tant que** brancardier d’un hôpital **Je souhaite** approuver une demande de brancardage **Dans le but** de notifier l'infirmier que le patient qu'il a demandé va bien lui être amené.
+
+Date : 23 février 2022
+
+### 10. US07. **En tant que** brancardier d’un service d’un hôpital **Je souhaite** notifier que le patient est bien arrivé dans le service **Dans le but** d'assurer le suivi du patient.
+
+Date : 23 février 2022
+
 
 ### 11. US09. **En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en cours d’examen dans service **Dans le but** évaluer ma quantité de travail et d’anticiper son retour en chambre.
 
+Date : 23 février 2022
+
+
 ### 12. US10. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** spécifier sous quelle modalité de transport je souhaite que le patient soit amener **Dans le but** de pouvoir réaliser son examen.
 
-US11. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** spécifier des indications pour le patient nécéssaire à l'examen **Dans le but** que le brancardier s'assure qu'elles soient respectées avant de m'amener le patient.
+Date : 23 février 2022
 
-US12. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** écrire un commentaire qui sera ajouté au dossier du patient **Dans le but** d'avertir quiconque d'une information (ex: patient violent).
-
-US13. **En tant que** brancardier d’un hôpital **Je souhaite** écrire un commentaire qui sera ajouté au dossier du patient **Dans le but** d'avertir quiconque d'une information (ex: patient violent)
-
-
-
-### User stories partiellement implémentée
-
-
-
-### User stories à implémenter
 
 ## Historique de conception
 
@@ -76,7 +92,7 @@ US13. **En tant que** brancardier d’un hôpital **Je souhaite** écrire un com
 
 ## Bugs résiduels / dette technique
 
-* Demande de changement dans la DB (requête POST) non fonctionnelle au niveau de l'API.
+Le chronomètre dépend du fuseau horaire du serveur, ici UTC +3, nous avons donc patcher ce problème avec une formule mathématique, mais cette solution n'est que temporaire et n'est fonctionnelle que dans notre cas particulier ou l'end-user se trouve a UTC +1 et le serveur a UTC +3.
 
 # Bilan des implémentations individuelles d'US
 
