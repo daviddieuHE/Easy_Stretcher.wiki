@@ -1,10 +1,19 @@
 # Qualité du code
 
+## Normes de codage 
+
 * CamelCase pour la déclaration de variable
 * PascalCase pour la déclaration de fonction
 * respect de l'indentation
 * nom des variables et des classes explicites et en anglais
 * rédaction de commentaire pour chaque fonction
+
+## Organisation du code
+
+* les requêtes à l'API se trouvent dans le fichier **server.js**
+* toutes ressource concernant le front-end se trouve dans un emplacement dédié dans le dossier **frontend**
+* les composant sont organisé de manière indépendante dans des sous dossiers de **frontend/srccomponents** le concernant, ils comportent chacun leur code react ainsi qu'un css dédié
+* les pages sont organisé de manière indépendante dans des sous dossiers de **frontend/src/pages** le concernant, ils comportent chacun leur code react ainsi qu'un css dédié
 
 # Bilan global de la réalisation
 
