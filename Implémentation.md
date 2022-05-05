@@ -42,27 +42,27 @@ Nous avons continué à implémenter l'interface infirmier de manière a travail
 
 ### 5. US08. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** demander à un brancardier de venir chercher un patient dans mon service **Dans le but** qu'il soit ramené dans sa chambre.
 
+### 6. US14. **En tant qu** 'infirmier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients
+
+### 7. US15. **En tant que** brancardier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients).
+
+### 8. US03. **En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en attente d'un examen **Dans le but** d'évaluer ma quantité de travail.
+
+### 9. US04. **En tant que** brancardier d’un hôpital **Je souhaite** être notifié quand un infirmier demande qu'un patient lui soit amené **Dans le but** d'aller chercher le patient pour l'emmener à l'infirmier.
+
+### 10. US05. **En tant que** brancardier d’un hôpital **Je souhaite** approuver une demande de brancardage **Dans le but** de notifier l'infirmier que le patient qu'il a demandé va bien lui être amené.
+
+### 11. US09. **En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en cours d’examen dans service **Dans le but** évaluer ma quantité de travail et d’anticiper son retour en chambre.
+
+### 12. US10. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** spécifier sous quelle modalité de transport je souhaite que le patient soit amener **Dans le but** de pouvoir réaliser son examen.
+
+US11. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** spécifier des indications pour le patient nécéssaire à l'examen **Dans le but** que le brancardier s'assure qu'elles soient respectées avant de m'amener le patient.
+
+US12. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** écrire un commentaire qui sera ajouté au dossier du patient **Dans le but** d'avertir quiconque d'une information (ex: patient violent).
+
+US13. **En tant que** brancardier d’un hôpital **Je souhaite** écrire un commentaire qui sera ajouté au dossier du patient **Dans le but** d'avertir quiconque d'une information (ex: patient violent)
 
 
-* US03. **En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en attente d'un examen **Dans le but** d'évaluer ma quantité de travail.
-
-* US04. **En tant que** brancardier d’un hôpital **Je souhaite** être notifié quand un infirmier demande qu'un patient lui soit amené **Dans le but** d'aller chercher le patient pour l'emmener à l'infirmier.
-
-* US05. **En tant que** brancardier d’un hôpital **Je souhaite** approuver une demande de brancardage **Dans le but** de notifier l'infirmier que le patient qu'il a demandé va bien lui être amené.
-
-* US09. **En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en cours d’examen dans service **Dans le but** évaluer ma quantité de travail et d’anticiper son retour en chambre.
-
-* US10. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** spécifier sous quelle modalité de transport je souhaite que le patient soit amener **Dans le but** de pouvoir réaliser son examen.
-
-* US11. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** spécifier des indications pour le patient nécéssaire à l'examen **Dans le but** que le brancardier s'assure qu'elles soient respectées avant de m'amener le patient.
-
-* US12. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** écrire un commentaire qui sera ajouté au dossier du patient **Dans le but** d'avertir quiconque d'une information (ex: patient violent).
-
-* US13. **En tant que** brancardier d’un hôpital **Je souhaite** écrire un commentaire qui sera ajouté au dossier du patient **Dans le but** d'avertir quiconque d'une information (ex: patient violent)
-
-* US14. **En tant qu** 'infirmier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients
-
-* US15. **En tant que** brancardier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients).
 
 ### User stories partiellement implémentée
 
