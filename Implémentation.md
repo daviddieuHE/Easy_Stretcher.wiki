@@ -10,10 +10,11 @@
 
 ## Organisation du code
 
-* les requêtes à l'API se trouvent dans le fichier **server.js**
-* toutes ressource concernant le front-end se trouve dans un emplacement dédié dans le dossier **frontend**
-* les composant sont organisé de manière indépendante dans des sous dossiers de **frontend/srccomponents** le concernant, ils comportent chacun leur code react ainsi qu'un css dédié
-* les pages sont organisé de manière indépendante dans des sous dossiers de **frontend/src/pages** le concernant, ils comportent chacun leur code react ainsi qu'un css dédié
+* la connexion a la db est établie dans le fichier **EASY_STRETCHER/server.js**
+* les requêtes à l'API se trouvent dans le fichier **EASY_STRETCHER/frontend/request**
+* toutes ressource concernant le front-end se trouve dans un emplacement dédié dans le dossier **EASY_STRETCHER/frontend**
+* les composant sont organisé de manière indépendante dans des sous dossiers de **EASY_STRETCHER/frontend/srccomponents** le concernant, ils comportent chacun leur code react ainsi qu'un css dédié
+* les pages sont organisé de manière indépendante dans des sous dossiers de **EASY_STRETCHER/frontend/src/pages** le concernant, ils comportent chacun leur code react ainsi qu'un css dédié
 
 # Bilan global de la réalisation
 
