@@ -1,5 +1,7 @@
 # Description générale du projet
 
+## Story telling et pitch
+
 **1. Contexte**
 
 Un infirmier du service d'imagerie médicale doit faire passer un examen à un patient interne à l'hôpital se trouvant dans le service de soins intensifs. Le patient ne sachant pas se déplacé tout seul, un brancardier est nécessaire afin de faire transiter le patient d'un endroit à l'autre. 
@@ -27,6 +29,11 @@ Une telle application peut également communiquer d'avantage d'informations sur 
 
 L'ergonomie doit être poussée a son paroxysme car chaque minutes comptent dans un hôpital et l'infirmer doit déjà se concentrer sur des tâches plus importantes que l'appel d'un patient.
 L'interface brancardier doit être adaptée à un mobile car ils sont très souvent en déplacement dans l'hôpital. 
+
+## Personas / utilisateurs
+
+to fill
+
 
 # Contacts avec le client
 
