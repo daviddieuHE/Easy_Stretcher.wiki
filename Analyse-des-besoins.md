@@ -72,7 +72,11 @@ Le brancardier d'un hôpital a un rôle crucial dans le parcours de santé d'un 
 
 1. Présentation des principes de conception UI/UX 
 
-[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
+**Interface utilisateur :** Il est primordial que l'UI soit en parfaite symbiose avec l'UX. L'utilisateur étant personnel d'un hôpital et soumis a une grosse charge de travail, l'efficacité de l'UI doit au mieux lui faciliter son travail et non lui rajouter de la complexité dans ses taches.
+Notre site respecte les principes de base de l'UI, a savoir des polices lisibles, l'alignement des blocks et des boutons explicites. Le site est adapté a l'utilisateur afin de garantir une UX optimale a savoir un interface pensé pour bureau pour l'infirmier et pensé pour mobile pour le brancardier.
+
+**Expérience utilisateur :** La simplicité du site apporte du confort a l'utilisateur ne devant pas chercher l'information et n'ayant qu'a cliquer. Le fait que notre application soit one pager sur mobile comme sur poste fixe limite également la complexité du site. L'UX du brancardier est particulièrement importante car cet utilisateur naviguera sur le site tout en étant en déplacement dans un hôpital et doit donc avoir une information rapide et efficace.
+
 
 2. Design 
 
