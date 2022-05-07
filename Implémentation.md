@@ -101,7 +101,17 @@ Nous avons implémenté cette feature en dernier car elle ne fait pas partie du 
 
 ## Historique de conception
 
-[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
+23 février 2022 : première implémentation réalisée, la db n'est pas encore lié au front et l'affichage est plus que douteux. a ce stade du développement, la structure d'une application React n'est pas encore maitrisée.
+1 mars 2022 : le site communique a la db via des requêtes, nous sommes interpellé afin de les remplacer par des méthodes.
+
+17 mars 2022 : nous effectuons un refactoring complet du code en termes de structure de l'app (création de dossiers, de pages, de composant, de css dédiés).
+
+1 avril 2022 : les méthodes sont implémentées afin de communiquer avec la db de manière plus rapide et sécurisée.
+
+15 avril 2022 : implémentation de l'interface brancardier, ce qui a conduis a la gestion de pages et de token de login. A ce stade du développement le login n'est pas fonctionnel.
+
+27 avril 2022 : la page login est enfin débuguée et l'interface brancardier implémentée.
+
 
 ## Bugs résiduels / dette technique
 
