@@ -108,7 +108,7 @@ Nous avons implémenté cette feature en dernier car elle ne fait pas partie du 
 
 **1 avril 2022 :** les méthodes sont implémentées afin de communiquer avec la db de manière plus rapide et sécurisée.
 
-**15 avril 2022 **: implémentation de l'interface brancardier, ce qui a conduis a la gestion de pages et de token de login. A ce stade du développement le login n'est pas fonctionnel.
+**15 avril 2022 :** implémentation de l'interface brancardier, ce qui a conduis a la gestion de pages et de token de login. A ce stade du développement le login n'est pas fonctionnel.
 
 **27 avril 2022 :** la page login est enfin débuguée et l'interface brancardier implémentée.
 
