@@ -26,3 +26,11 @@
 10. Dubey, R., 2022. React Native vs React | Top 8 Differences to Learn & Infographics. [online] EDUCBA. Available at: <https://www.educba.com/react-native-vs-react/?source=leftnav> [Accessed 17 April 2022].
 
 11. Pedamkar, P., 2022. Vue.JS vs React.JS | Top 6 Best Differences (With Infographics). [online] EDUCBA. Available at: <https://www.educba.com/vue-js-vs-react-js/?source=leftnav> [Accessed 17 April 2022].
+
+## Immplémentation
+### Backend
+
+Bhavsar, G. and NodeJS, G., 2022. Getting Started with Node JS | Pluralsight | Pluralsight. [online] Pluralsight.com. Available at: <https://www.pluralsight.com/guides/getting-started-with-nodejs> [Accessed 7 May 2022].
+
+### Frontend 
+
