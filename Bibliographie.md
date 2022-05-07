@@ -32,5 +32,20 @@
 
 Bhavsar, G. and NodeJS, G., 2022. Getting Started with Node JS | Pluralsight | Pluralsight. [online] Pluralsight.com. Available at: <https://www.pluralsight.com/guides/getting-started-with-nodejs> [Accessed 7 May 2022].
 
+Developer.mozilla.org. 2022. Setting up a Node development environment - Learn web development | MDN. [online] Available at: <https://developer.mozilla.org/en-US/docs/Learn/Server-side/Express_Nodejs/development_environment> [Accessed 7 May 2022].
+
+W3schools.com. 2022. Node.js MySQL. [online] Available at: <https://www.w3schools.com/nodejs/nodejs_mysql.asp> [Accessed 7 May 2022].
+
 ### Frontend 
 
+Tutorialspoint.com. 2022. ReactJS - Environment Setup. [online] Available at: <https://www.tutorialspoint.com/reactjs/reactjs_environment_setup.htm> [Accessed 7 May 2022].
+
+Fr.reactjs.org. 2022. Gérer les événements – React. [online] Available at: <https://fr.reactjs.org/docs/handling-events.html> [Accessed 7 May 2022].
+
+React.school. 2022. React Button Examples | React.school. [online] Available at: <https://react.school/ui/button> [Accessed 7 May 2022].
+
+Developer.mozilla.org. 2022. border - CSS : Feuilles de style en cascade | MDN. [online] Available at: <https://developer.mozilla.org/fr/docs/Web/CSS/border> [Accessed 7 May 2022].
+
+W3schools.com. 2022. How To Create a Login Form. [online] Available at: <https://www.w3schools.com/howto/howto_css_login_form.asp> [Accessed 7 May 2022].
+
+WanadevDigital 2022. React.js #2 : Comment gérer le routing et la sécurité sur une application React ? - Wanadev. [online] Available at: <https://www.wanadev.fr/204-react-js-2-comment-gerer-le-routing-et-la-securite-sur-une-application-react/> [Accessed 7 May 2022].
