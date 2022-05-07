@@ -49,3 +49,5 @@ Developer.mozilla.org. 2022. border - CSS : Feuilles de style en cascade | MDN. 
 W3schools.com. 2022. How To Create a Login Form. [online] Available at: <https://www.w3schools.com/howto/howto_css_login_form.asp> [Accessed 7 May 2022].
 
 WanadevDigital 2022. React.js #2 : Comment gérer le routing et la sécurité sur une application React ? - Wanadev. [online] Available at: <https://www.wanadev.fr/204-react-js-2-comment-gerer-le-routing-et-la-securite-sur-une-application-react/> [Accessed 7 May 2022].
+
+Fr.reactjs.org. 2022. Utiliser un Hook d’effet – React. [online] Available at: <https://fr.reactjs.org/docs/hooks-effect.html> [Accessed 7 May 2022].
