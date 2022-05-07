@@ -32,8 +32,16 @@ L'interface brancardier doit être adaptée à un mobile car ils sont très souv
 
 ## Personas / utilisateurs
 
-to fill
+### infirmier 
 
+Cet utilisateur est un personnel soignant de l'hôpital, devant se concentrer pleinement sur les soins administrés aux patient. Un grands nombres de facteurs peuvent rendre cette tache compliquée, comme notamment le transports des patients nécessitant a être soignés. Il est primordial pour cet utilisateur de pouvoir communiquer des informations efficacement afin de ne pas perdre de temps dans des taches futiles pour pouvoir se concentrer à 100% sur son travail de soin de santé.
+L'infirmier a en permanence accès a un poste de travail comprenant un ordinateur fixe. Il dispose d'accès informatique et de connaissances suffisantes d'outils informatique pour s'adapter a l'utilisation de nouveau logiciel.
+ 
+
+### brancardier
+
+Le brancardier d'un hôpital a un rôle crucial dans le parcours de santé d'un patient. Ce membre du personnel permet en effet qu'un patient présent dans un service puisse recevoir des soins ou passer un examen dans un autre service de l'hôpital. Le brancardier est en permanence en déplacement dans l'hôpital, il a souvent les mains prisent par la tache qu'il est en train d'effectuer, a savoir déplacer un patient en lit ou en chaise. Il est donc difficile pour lui de répondre au téléphone lors d'un transport, et d'autant plus de prendre note des informations.
+ 
 
 # Contacts avec le client
 
