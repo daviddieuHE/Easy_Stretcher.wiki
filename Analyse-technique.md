@@ -43,6 +43,7 @@ Cette partie de l'API sert à récupérer la liste des patients du jour.
 
 Fonctionnement : 
 * Une requête GET est envoyée au endpoint suivant : https://easystretcher.herokuapp.com/api/patients/Lundi
+* La requête prend le jour sélectionné en paramètre 
 * Le header de la réponse (200/304 -> OK) est renvoyée
 * La réponse en elle-même contient la liste du jour (lundi, mardi, mercredi etc) sous forme d'un tableau d'objets JSON
 * Exemple : 
