@@ -7,6 +7,7 @@
 * respect de l'indentation
 * nom des variables et des classes explicites et en anglais
 * rédaction de commentaire pour chaque fonction
+* utiliser visual studio code
 
 ## Organisation du code
 
