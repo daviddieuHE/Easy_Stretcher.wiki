@@ -103,7 +103,8 @@ Nous avons implémenté cette feature en dernier car elle ne fait pas partie du 
 ## Historique de conception
 
 **23 février 2022 :** première implémentation réalisée, la db n'est pas encore lié au front et l'affichage est plus que douteux. a ce stade du développement, la structure d'une application React n'est pas encore maitrisée.
-1 mars 2022 : le site communique a la db via des requêtes, nous sommes interpellé afin de les remplacer par des méthodes.
+
+*1 mars 2022 : le site communique a la db via des requêtes, nous sommes interpellé afin de les remplacer par des méthodes.
 
 **17 mars 2022 :** nous effectuons un refactoring complet du code en termes de structure de l'app (création de dossiers, de pages, de composant, de css dédiés).
 
