@@ -13,6 +13,7 @@ Injection XSS | OUI| Aucune| 100%
 Session Hijacking | OUI | Aucune | 100%
 Brute force attack | OUI | Aucune | 100%
 Drive-by Attacks | OUI | Aucune  | 100%
+MITM | OUI | Aucune | 100%
 
 ## Contre-mesures
 
