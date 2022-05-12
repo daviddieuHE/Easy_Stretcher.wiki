@@ -11,10 +11,7 @@
 
 Type de failles | Vulnérable ? | Contre-mesures en place ? | Probabilité
 --- | ------------- | ---------- | -------------- 
-DIEU David | daviddieuHE | [US01](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US01) | [US03](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US03)
-GODEFROID Mehdi | HE201931 | [US04](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US04)| [US02](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US02)
-LACROIX Harold | HE202028 | [US02](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US02) | [US01](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US01)
-MOYEN Firmin | HE201856 | [US03](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US03) | [Lien US] 
+Injection SQL | OUI| Aucune| 100%
 
 ## Contre-mesures
 
