@@ -10,6 +10,10 @@ Type de failles | Vulnérable ? | Contre-mesures en place ? | Probabilité
 --- | ------------- | ---------- | -------------- 
 Injection SQL | OUI| Aucune| 100%
 Injection XSS | OUI| Aucune| 100%
+Session Hijacking | OUI | Aucune | 100%
+Brute force attack | OUI | Aucune | 100%
+Drive-by Attacks | OUI | Aucune  | 100%
+
 ## Contre-mesures
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
