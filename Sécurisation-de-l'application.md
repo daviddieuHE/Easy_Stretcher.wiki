@@ -38,4 +38,7 @@ Injection XSS | OUI| Aucune| 100%
 
 ## Sources 
 
-[]()
+* Consulté le 12-05-2022 :[fortinet](https://www.fortinet.com/resources/cyberglossary/types-of-cyber-attacks)
+* Consulté le 12-05-2022 :[fortinet](https://www.oodrive.com/fr/blog/securite/top-10-differents-types-cyberattaques/)
+* Livre : ```Titre Sécurité informatique
+Ethical Hacking : Apprendre l'attaque pour mieux se défendre (6e édition)```
