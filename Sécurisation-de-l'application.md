@@ -17,6 +17,7 @@ MITM | OUI | Aucune | 100%
 Vulnerable and outdated components | OUI | Aucune | 100%
 Monitoring | OUI | Aucune | 100%
 Broken access control | Oui | Aucune | 100%
+Backup server + DB | OUI | Aucune | 100%
 ## Contre-mesures
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
