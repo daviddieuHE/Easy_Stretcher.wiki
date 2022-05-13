@@ -18,6 +18,12 @@ Vulnerable and outdated components | OUI | Aucune | 100%
 Monitoring | OUI | Aucune | 100%
 Broken access control | Oui | Aucune | 100%
 Backup server + DB | OUI | Aucune | 100%
+
+## Scan 
+
+![Scan](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Security/Scan.png?raw=true)
+
+
 ## Contre-mesures
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
