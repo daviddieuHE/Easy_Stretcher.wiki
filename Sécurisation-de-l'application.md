@@ -33,6 +33,11 @@ Backup server + DB | OUI | Aucune | 100%
 ![Password](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Security/SQLPassword.png?raw=true)
 ![PasswordResponse](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Security/SQLPasswordResponse.png?raw=true)
 
+### SQL Injection 3
+
+![Patients](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Security/SQLPatients.png?raw=true)
+![PatientsResponse](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Security/SQLPatientsResponse.png?raw=true)
+
 ## Contre-mesures
 
 [Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
