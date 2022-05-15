@@ -53,9 +53,6 @@ Request URL: https://easystretcher.herokuapp.com/api/patients/Lundi
 Request Method: GET
 Status Code: 304 OK
 Remote Address: 54.78.134.111:443
-```
-blabla
-```
 Referrer Policy: strict-origin-when-cross-origin
 Access-Control-Allow-Headers: Origin, X-Requested-With, Content, Accept, Content-Type, Authorization
 Access-Control-Allow-Methods: GET, POST, PUT, DELETE, PATCH, OPTIONS
