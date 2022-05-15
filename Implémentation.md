@@ -125,9 +125,8 @@ Le chronomètre dépend du fuseau horaire du serveur, ici UTC +3, nous avons don
 
 US03. [**En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en attente d'un examen peu importe le service **Dans le but** d'évaluer ma quantité de travail](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US03)
 
-[Bilan individuel](https://github.com/daviddieuHE/Easy_Stretcher/wiki/bilandieu)
+* [Bilan individuel](https://github.com/daviddieuHE/Easy_Stretcher/wiki/bilandieu)
 
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
 
 ## Bilan 2 GODEFROID Mehdi
 
@@ -139,7 +138,8 @@ US02. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** 
 
 US01. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** voir la liste des patients interne en attente d’un examen dans mon service **Dans le but** de d’organiser mon temps de travail](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US01)
 
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+* [Bilan individuel](https://github.com/daviddieuHE/Easy_Stretcher/wiki/bilanlacroix)
+
 
 ## Bilan 4 MOYEN Firmin
 
