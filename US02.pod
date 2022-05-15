@@ -18,6 +18,7 @@ Via un bouton "demander" cliquable dans la section d'un patient dans la liste de
 **taches techniques :**
 * Conception de l'architecture HTML des différentes sections/colonnes côté infirmier et brancardier (REACT JS)
 * Changement de section côté brancardier (requête SQL)
+* Requête API de modification de statut patient dans la DB.
 
 ***
 **maquette :**
