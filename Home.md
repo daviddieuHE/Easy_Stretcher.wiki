@@ -41,11 +41,17 @@ Nous nous réunissons deux fois par semaine, le lundi lors des cours de dev3 que
 
 ## Git 
 
-Nous utilisons l'outil Github Desktop sur un serveur distant accessible par chaque membre du groupe.
+Nous utilisons l'outil Github Desktop pour faciliter les changements fait sur notre repository Github. Cela nous permet un meilleure environnement de travail et nous facilite grandement la tâche. 
 
 ## Gestionnaire de tâches
 
 Le gestionnaire de tache actuellement utilisé est Github project, cela nous permet de réduire le nombre d'endroit d'échange en centralisant un maximum sur github. 
+
+## Visual Studio Code
+
+Nous utilisons aussi une extension de l'éditeur de code Visual Studio Code: Live Share.
+Celle-ci nous permet de créer une session sur VScode même pour pouvoir travailler sur les mêmes fichiers/dossiers en même temps.
+Cela nous permet de voir les changements qui sont fait sur notre projet en temps réel.
 
 ## Autres outils
 
