@@ -125,7 +125,7 @@ Le chronomètre dépend du fuseau horaire du serveur, ici UTC +3, nous avons don
 
 US03. [**En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en attente d'un examen peu importe le service **Dans le but** d'évaluer ma quantité de travail](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US03)
 
-* [Bilan individuel](https://github.com/daviddieuHE/Easy_Stretcher/wiki/bilandieu)
+* [Bilan individuel](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Bilan-personnel---David-Dieu)
 
 
 ## Bilan 2 GODEFROID Mehdi
