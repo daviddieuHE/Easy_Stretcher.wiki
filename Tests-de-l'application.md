@@ -1,14 +1,12 @@
 # Présentation globale des tests
 
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
+Pour les tests unitaires, nous avons décidé d'utiliser la "react test library" car elle est comprise de base dans chaque projet cré avec "create-react-app", de ce fait il est possible de trouver une documentation assez extensive sur le sujet.
 
-## Tests unitaires : Bilan
+Pour les tests "end to end" nous avons décidé d'utiliser Cypress, un framework JS dédié a ce sujet. Nous avons décidé d'apprendre cet outil car il est assez flexible, il n'est pas exclusivement dédié a React mais il est egalement compatible avec la majorité des framework JS, de plus il repond parfaitement a nos besoins dans le cadre de ce projet.
 
-[A indiquer : 
-- le nombre de test, 
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
+## Tests unitaires : 
+
+nombre de tests : 18
 - Le lien vers le code des tests en question
 ]
 
