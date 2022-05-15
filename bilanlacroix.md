@@ -15,9 +15,9 @@
 
 | Tache | avancement | compétence acquise | 
 |---------------|------------|-----------------|
-| Mettre en place la base de donnée et la remplir avec des données patients | oui | Contrainte du point d'arriver |
-| Récupérer les informations de la DB grâce a l'API | oui | Requête GET |
-| Afficher la liste des patients renvoyé par le back au front avec du React | oui | // |
+| Mettre en place la base de donnée et la remplir avec des données patients | oui | Mise en place d'une base de donné fonctionnel |
+| Récupérer les informations de la DB grâce a l'API | oui | Je suis capable de créer des requêtes GET |
+| Afficher la liste des patients renvoyé par le back au front avec du React | oui | Manipulation de donnés renvoyées par une API |
 
 
 ## Difficultés rencontrées 
