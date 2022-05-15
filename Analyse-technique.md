@@ -186,6 +186,8 @@ tb_patients : contient les informations propre a chaque patient.
 
 tb_login : contient les information de login brancardier et infirmier.
 
+L'état présent dans la table tb_patients permet de suivre l'évolution du patient à travers son parcours de soin afin de l'organiser dans la colonne adéquate en y appliquant un filtre.
+![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/parcourstatus.png)
 
 # Frontend 
 
