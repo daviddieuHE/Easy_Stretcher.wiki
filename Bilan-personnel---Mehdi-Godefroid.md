@@ -2,13 +2,12 @@
 
 | Critère | avancement | commentaire | 
 |---------------|------------|-----------------|
-| Une liste a l'affichage simple et clair au premier coup d'oeil |      oui | sample | 
-| Avoir accès aux informations suivantes : nom, prénom, point de départ, point d'arriver, n° de patient, date de naisance |      oui | sample| 
-| Les informations doivent être en adéquation avec la date du jour |      oui | sample| 
+| Boutons explicitement cliquable |      oui | sample | 
+| Communication de la demande de transport de l'infirmier au brancardier : nom, prénom, point de départ, point d'arriver, n° de patient, date de naisance |      oui | sample| 
+| Changement de section/colonne du patient lorsque le bouton est clické |      oui | sample| 
 | L'interface doit être adapté a un ordinateur |      oui | sample| 
-| Les différentes listes doivent être distinguable en un coup d'œil |      oui | sample| 
-| Les différents patients sont présentés sous formes de cases comprenant l'ensemble des informations |      oui | sample| 
-| Les cases patients sont affichés de manières distinctes |      oui | sample| 
+| Changement d'état du status du patient |      oui | sample| 
+| Le bouton doit être aligné dans la case patient |      oui | sample| 
 
 ## Bilan sur base des taches techniques 
 
