@@ -12,9 +12,9 @@
 
 | Tache | avancement | compétence acquise | 
 |---------------|------------|-----------------|
-| Mettre en place la base de donnée et la remplir avec des données patients | oui | sample |
-| Récupérer les informations de la DB grace a l'API | oui | sample |
-| Afficher la liste des patients renvoyé par le back au front avec du React | oui | sample |
+| Conception de l'architecture HTML des différentes sections/colonnes côté infirmier et brancardier (REACT JS) | oui | sample |
+| Changement de section côté brancardier (requête SQL) | oui | sample |
+| Requête API de modification de statut patient dans la DB | oui | sample |
 
 
 ## Difficultés rencontrées 
