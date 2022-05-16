@@ -17,10 +17,26 @@ nombre de tests : 27
 
 les tests sont organisés sur base des différentes pages, ils s'assurent que les fonctionalités de la pages soient toutes fonctionnelles
 
-# Tests individuels
+### la page login : 
 
-## Etudiant 1
+les tests de cette page s'assurent que tous les utilisateurs de l'aplication peuvent se connecter correctement et que le message d'erreur est affiché si les informations sont manquantes ou incorrectes.
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
-[Lien vers le code de test produit par l'étudiant]
+![login_test](https://user-images.githubusercontent.com/64018210/168582660-5c0d6880-b5e4-471e-abca-acf20e70bcda.png)
 
+[Tests pour cette page](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/login_test.js)
+
+### la page infirmier : 
+
+les tests de cette page permettent de verifier que l'infirmier peurt choisir la date et appeler les patients dont il a besoin. 
+
+![Infi_test](https://user-images.githubusercontent.com/64018210/168582894-a677d0e2-09e2-4a7d-b562-18c240a76f92.png)
+
+[Tests pour cette page](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/infirmier_test.js)
+
+### la page brancardier : 
+
+les tests de cette page s'assurent que le brancardier puisse choisir la date, accepter et depauser un patient. 
+
+![Bran_test](https://user-images.githubusercontent.com/64018210/168583562-0d32ab67-1584-4cdc-b767-4f3cd4429bff.png)
+
+[Tests pour cette page](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/brancardier_test.js)
