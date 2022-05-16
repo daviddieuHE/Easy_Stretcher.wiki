@@ -12,9 +12,9 @@
 
 | Tache | avancement | compétence acquise | 
 |---------------|------------|-----------------|
-| Conception de l'architecture HTML des différentes sections/colonnes côté infirmier et brancardier (REACT JS) | FINI | sample |
-| Changement de section côté brancardier (requête SQL) | FINI | sample |
-| Requête API de modification de statut patient dans la DB | FINI | sample |
+| Conception de l'architecture HTML des différentes sections/colonnes côté infirmier et brancardier (REACT JS) | FINI | Initiation au react |
+| Changement de section côté brancardier (requête SQL) | FINI | AUCUNE |
+| Requête API de modification de statut patient dans la DB | FINI | AUCUNE |
 
 
 ## Difficultés rencontrées 
