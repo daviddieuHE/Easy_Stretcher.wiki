@@ -143,6 +143,6 @@ US01. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** 
 
 ## Bilan 4 MOYEN Firmin
 
-[Lien vers la description de l'US implémentée]
+US04. [**En tant que** brancardier d’un hôpital **Je souhaite** être notifié quand un infirmier demande qu'un patient lui soit amené **Dans le but** d'aller chercher le patient pour l'emmener à l'infirmier](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US04)
 
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+* [Bilan individuel](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Bilan-personnel---Firmin-Moyen)
