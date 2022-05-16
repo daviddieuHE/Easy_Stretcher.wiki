@@ -40,3 +40,29 @@ les tests de cette page s'assurent que le brancardier puisse choisir la date, ac
 ![Bran_test](https://user-images.githubusercontent.com/64018210/168583562-0d32ab67-1584-4cdc-b767-4f3cd4429bff.png)
 
 [Tests pour cette page](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/brancardier_test.js)
+
+# Tests Individuels : 
+
+## David Dieu : US03
+
+Voir la liste des patients en tant que brancardier. 
+
+[Link](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/brancardier_test.js)
+
+## Harold Lacroix : US01
+
+Voir la liste des patients en tant qu'infirmier.
+
+[Link](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/infirmier_test.js)
+
+## Godefroid Mehdi : US02
+
+Demander d'aller chercher un aptient en tant qu'infirmier. 
+
+[Link](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/infirmier_test.js)
+
+## Moyen Firmin : US04
+
+Voir la liste des patients demandés en tant que brancardier. 
+
+[Link](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/brancardier_test.js)
