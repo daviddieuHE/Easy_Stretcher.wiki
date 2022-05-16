@@ -132,7 +132,7 @@ US03. [**En tant que** brancardier d’un hôpital **Je souhaite** voir la liste
 
 US02. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** demander à un brancardier d'aller chercher un patient **Dans le but** qu'il soit amené dans mon service pour lui faire passer un examen](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US02)
 
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+* [Bilan individuel](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Bilan-personnel---Mehdi-Godefroid)
 
 ## Bilan 3 LACROIX Harold
 
