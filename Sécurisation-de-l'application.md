@@ -19,6 +19,8 @@ Monitoring | OUI | Aucune | 100%
 Broken access control | Oui | Aucune | 100%
 Backup server + DB | OUI | Aucune | 100%
 
+Outils utilisés : Burpsuite
+
 ## Scan 
 
 ![Scan](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/Security/Scan.png?raw=true)
