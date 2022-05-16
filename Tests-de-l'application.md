@@ -1,31 +1,21 @@
 # Présentation globale des tests
 
-### tests unitaires
+### technologie utilisée : 
 
-nous avons décidé d'utiliser la "react test library" car elle est comprise de base dans chaque projet cré avec "create-react-app", de ce fait il est possible de trouver une documentation assez extensive sur le sujet.
+Pour tous nos types de tests, nous avons decidé d'utiliser Cypress, il s'agit d'un framework open source dédié aux tests en tout genre et qui est compatible avec la grande majorité des frameworks JS. 
 
-### end to end" 
+### les differents types de tests : 
 
-nous avons décidé d'utiliser Cypress, un framework JS dédié a ce sujet. Nous avons décidé d'apprendre cet outil car il est assez flexible, il n'est pas exclusivement dédié a React mais il est egalement compatible avec la majorité des framework JS, de plus il repond parfaitement a nos besoins dans le cadre de ce projet.
-
-## Tests unitaires : Bilan
-
-nombre de tests : 18
-- Le lien vers le code des tests en question
-]
-
-## Tests d'intégration : Bilan 
-
-[Idem]
+Dans notre aplication, toutes nos fonctions sont des composents react, de ce fait la seule facon de les tester est de vérifier si ils s'affichent correctements. Ce qui est fait dans les scenarions de tests avec cypress, il n'y a donc pas de séparation claire entre les differnts types de tests dans les fichiers néanmoins, la majeure partie de l'aplications est bel et bien testée.
 
 
-## Tests end-to-end : Bilan 
+## Bilan General des tests : 
 
-[Idem] 
+nombre de tests : 27
 
-## Bilan général des tests
+[Dossier des tests](https://github.com/daviddieuHE/Easy_Stretcher/tree/main/cypress/integration) 
 
-[Analyse de la qualité de la validation du projet]
+les tests sont organisés sur base des différentes pages, ils s'assurent que les fonctionalités de la pages soient toutes fonctionnelles
 
 # Tests individuels
 
@@ -33,5 +23,4 @@ nombre de tests : 18
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ]
 [Lien vers le code de test produit par l'étudiant]
-[Tableau de valeurs input/output utilisés pour chaque test]
 
