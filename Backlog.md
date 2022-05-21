@@ -39,7 +39,7 @@ US10. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** 
 
 US11. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** spécifier des indications pour le patient nécéssaire à l'examen **Dans le but** que le brancardier s'assure qu'elles soient respectées avant de m'amener le patient](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US11)
 
-US12. [**En tant qu** 'infirmier d’un hôpital **Je souhaite** annuler une demande de transport **Dans le but** de ne pas faire déplacer un patient si je me suis trompé au moment du click)](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US16)
+US12. [**En tant qu** 'infirmier d’un hôpital **Je souhaite** annuler une demande de transport **Dans le but** de ne pas faire déplacer un patient si je me suis trompé au moment du click)](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US12)
 
 US13. [**En tant que** brancardier d’un hôpital **Je souhaite** annuler un transport si le patient ne respecte pas l'indication du commentaire de l'infirmier **Dans le but** d'avertir l'infirmier que son patient n'est pas disponnible actuellement et qu'il faut le rappeler plus tard](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US13)
 
