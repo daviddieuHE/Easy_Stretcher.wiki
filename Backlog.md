@@ -46,3 +46,5 @@ US13. [**En tant que** brancardier d’un hôpital **Je souhaite** écrire un co
 US14. [**En tant qu** 'infirmier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US14)
 
 US15. [**En tant que** brancardier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients)](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US15)
+
+US16. [**En tant qu** 'infirmier d’un hôpital **Je souhaite** annuler une demande de transport **Dans le but** de ne pas faire déplacer un patient si je me suis trompé au moment du click)](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US16)
