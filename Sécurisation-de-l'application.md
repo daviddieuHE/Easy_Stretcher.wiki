@@ -44,23 +44,23 @@ Outils utilisés : Burpsuite
 
 SQL Injection : 
 * Vérifier les caractères dans les formulaires
+* Vérifier tous les x secondes/minutes si la base de données ne contient pas de code javascript inséré à l'aide d'une injection SQL (forme de XSS)
 
 ## Suivi de la sécurisation
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
 * Vérifier par ping que le site est actif toutes les x secondes/minutes
 * Vérifier de manière régulière la base de données et faire un backup toutes les 24h
 
 # Validation de la sécurité
 
 * Burpsuite
-* NMap
 
 # Cadre légal
 
 ## Contraintes légales
 
-* Données médicales à chiffrer
+* Données médicales à chiffrer 
+* Données médicales à anonymiser
 
 ## Mise en oeuvre de ces contraintes
 
