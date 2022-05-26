@@ -27,29 +27,34 @@ les tests sont organisés sur base des différentes pages, ils s'assurent que le
 
 Nombre de tests End to End : 4 scenarios et un total de 23 tests se basant sur une utilisation logique du site pour chacun des utilisateurs.
 
-### la page login : 
+[Dossier des tests](https://github.com/daviddieuHE/Easy_Stretcher/tree/main/cypress/integration) 
+
+### La page login : 
 
 les tests de cette page s'assurent que tous les utilisateurs de l'aplication peuvent se connecter correctement et que le message d'erreur est affiché si les informations sont manquantes ou incorrectes.
 
-![login_test](https://user-images.githubusercontent.com/64018210/168582660-5c0d6880-b5e4-471e-abca-acf20e70bcda.png)
+[Tests pour cette page](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/1_login_test.js)
 
-[Tests pour cette page](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/login_test.js)
+### La page radio : 
 
-### la page infirmier : 
+les tests de cette page permettent de verifier que l'infirmier encharge de la radio peurt choisir la date et appeler les patients dont il a besoin. 
 
-les tests de cette page permettent de verifier que l'infirmier peurt choisir la date et appeler les patients dont il a besoin. 
+[Tests pour cette page](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/2_radio_test.js)
 
-![Infi_test](https://user-images.githubusercontent.com/64018210/168582894-a677d0e2-09e2-4a7d-b562-18c240a76f92.png)
+### La page scanner : 
 
-[Tests pour cette page](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/infirmier_test.js)
+les tests de cette page permettent de verifier que l'infirmier encharge du scanner peurt choisir la date et appeler les patients dont il a besoin. 
+
+[Tests pour cette page](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/3_scanner_test.js)
 
 ### la page brancardier : 
 
 les tests de cette page s'assurent que le brancardier puisse choisir la date, accepter et depauser un patient. 
 
-![Bran_test](https://user-images.githubusercontent.com/64018210/168583562-0d32ab67-1584-4cdc-b767-4f3cd4429bff.png)
+[Tests pour cette page](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/4_brancardier_test.js)
 
-[Tests pour cette page](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/brancardier_test.js)
+![E2E](https://user-images.githubusercontent.com/64018210/170563765-3176228d-2242-4015-b841-eee9bbd1ea7b.png)
+
 
 ### L'API :
 
@@ -62,24 +67,35 @@ Pour tester nos requêtes nous utilisons Postman, ce site nous permet de saisir 
 
 ## David Dieu : US03
 
-Voir la liste des patients en tant que brancardier. 
+Voir la liste des patients en tant que brancardier : 
 
-[Link](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/brancardier_test.js)
+La fonctionalité est testée dans les tests unitaires ainsi que End to End dans les fichiers suivants : 
+
+[Test End to End](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/4_brancardier_test.js)
+[Test Unitaires](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/frontend/src/__tests__/brancardier.test.js)
 
 ## Harold Lacroix : US01
 
-Voir la liste des patients en tant qu'infirmier.
+Voir la liste des patients en tant qu'infirmier : 
 
-[Link](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/infirmier_test.js)
+La fonctionalité est testée dans les tests unitaires ainsi que End to End dans les fichiers suivants : 
+
+[Test End to End](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/2_radio_test.js)
+[Test Unitaires](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/frontend/src/__tests__/infirmier.test.js)
 
 ## Godefroid Mehdi : US02
 
-Demander d'aller chercher un aptient en tant qu'infirmier. 
+Demander d'aller chercher un patient en tant qu'infirmier : 
 
-[Link](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/infirmier_test.js)
+La fonctionalité est testée dans les tests End to End dans le fichiers suivants :
+
+[Link](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/2_radio_test.js)
 
 ## Moyen Firmin : US04
 
-Voir la liste des patients demandés en tant que brancardier. 
+Voir la liste des patients demandés en tant que brancardier : 
 
-[Link](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/brancardier_test.js)
+La fonctionalité est testée dans les tests unitaires ainsi que End to End dans les fichiers suivants : 
+
+[Test End to End](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/4_brancardier_test.js)
+[Test Unitaires](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/frontend/src/__tests__/brancardier.test.js)
