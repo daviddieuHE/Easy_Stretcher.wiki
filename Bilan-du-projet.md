@@ -1,10 +1,15 @@
 # Bilan de la web app réalisée
 
-[Etes-vous arrivés au bout du projet?  Chacune des phases a-t'elle été correctement menée à bien?  Le client est-il content?  Et vous?]
+Nous somme fier d'avoir pu réaliser le projet dans son ensemble. L'application est fonctionnelle et apporterait un réel bénéfice une fois implémentée dans un hôpital.
+Ce projet a été grandement bénéfique pour nous du point de vue technique, nous avons du apprendre à maitriser un grand nombre d'outils et de technologies nouvelles pour mener ce projet à bien.
+
+Vis-a-vis de la satisfaction client, il nous a lui même écrit :
+ 
 
 ## Points fort du projet
 
-[Eléments que vous souhaitez mettre en avant pour l'évaluation : réalisation particulièrement qualitative, dépassements, bonus originaux, ... ]
+L'ergonomie du projet est nettement supérieur à ce que le marché actuel connait.
+Nous avons pu écrire et implémenter de nouvelles user stories au cours du projet pour pouvoir aller plus loins que prévu initialement.
 
 
 
@@ -82,11 +87,14 @@ Ayant prit conscience de cette lacune lors de la rédaction de cette section du 
 |---------------|------------|-----------------|----------------|--------------|
 | Apprentissage |      20h   | 10h             |    20h         | 25h          |
 | Rédaction US  |      20h   | 4 h             |    4h          | 2h           |
-| Implem US     |      26h    | 20 h            |    30h         | 2h           |
+| Implem US     |      46h    | 20 h            |    30h         | 2h           |
 | Tâche techn.  |      3h    | 15 h            |    20h         | 2h           |
 | Wiki          |      21h   | 2h              |    2h          | 2h           |
 | Coaching      |      12h   | 12h             |    12h         | 12h          |
-| **Total**     |   **92h**  |**63h**          |**88h**         | **45h**      |
+| testing      |      1h   | 1h             |    5h         | 22h          |
+| sécurisation      |      1h   | 10h             |    1h         | 1h          |
+
+| **Total**     |   **124h**  |**74h**          |**94h**         | **68h**      |
 
 
 Le temps planifié pour la mise en place du site à clairement été sous-estimé de part la nouveauté pour l'équipe et complexité de sites en ReactJs. En effet, l'apprentissage de ce language ainsi que la mise en place du point de vue technique représentes  à elles seules 115h pour le groupe. 
