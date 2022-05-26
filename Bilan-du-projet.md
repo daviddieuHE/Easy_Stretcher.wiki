@@ -148,3 +148,14 @@ Pour ma part j'ai trouvé ce projet très instructif, il m'a permis de me former
 Néanmoins j'ai su m'adapter et m'organiser avec les autres membres du groupe afin qu'on puisse se répartir les tâches de manières efficace.
 Ce projet m'a aider à comprendre un peu mieux ce que c'est d'être un développeur devant travailler avec d'autres personnes sur une même application.
 Il m'a permis aussi de réaliser l'importance d'un gestionnaire de tâches pour s'organiser ainsi qu'a reconnaître mes faiblesses dans quelques domaines notamment la sécurité. 
+
+## Moyen Firmin
+
+Personnellement, j’ai toujours préféré travailler tout seul plutôt qu’en groupe et le dev n’as jamais été mon fort non plus, ce projet ne s'annonçait donc pas comme une partie de plaisir pour moi. Cependant, malgré un parcours loin d'être de tout repos, j’en ai quand même tiré bon nombre d’enseignements.
+
+ Tout d’abord, j'ai découvert que le fait de mener à bien un projet de notre choix et qui nous tient à cœur et bien plus motivant que des sujets imposés dans lesquels il est moins facile de s’impliquer.
+Ensuite, malgré les nombreuses frustrations venant du côté technique du développement web, surmonter des challenges et résoudre des problèmes que l’on ne se croyait pas capable de résoudre par sois même au départ est assez gratifiant et m’as donné envie de mieux maîtriser des technologies tels que React ou Node.
+ Enfin, ce projet m'a aidé à réaliser l’importance de travailler en équipe, ou chaque membre peut combler les éventuelles lacunes des autres, ce qui demande tout de même une organisation assez poussée bien que nous n'étions qu’une équipe de 4.
+
+Si ce projet était à refaire, la piste d’amélioration personnelle la plus évidente de mon côté serait l’organisation et l'implication dans l'apprentissage des technologies nécessaires qui devrait être bien moins tardive. Ce projet m’as vraiment fait prendre conscience des responsabilités attendues dans le cadre d’une équipe de développement la plus proche possible de la réalité. 
+
