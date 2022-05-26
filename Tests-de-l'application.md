@@ -55,7 +55,7 @@ les tests de cette page s'assurent que le brancardier puisse choisir la date, ac
 
 Pour tester nos requêtes nous utilisons Postman, ce site nous permet de saisir l'URL de la requête et de voir la réponse quelle renvoi ainsi que son statut. Notre API étant privée nous devons aussi saisir le token d'autorisation pour le bon fonctionnement de la requête. 
 
-![Api_test](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Postman.PNG)
+![Api_test](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Postman3.PNG)
 
 
 # Tests Individuels : 
