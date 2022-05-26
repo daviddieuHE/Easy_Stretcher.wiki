@@ -36,7 +36,7 @@ Automatiser la gestion du brancardage via un site internet interne à un hôpita
 # Organisation du groupe
 
 ## Réunions
-Nous nous réunissons deux fois par semaine, le lundi lors des cours de dev3 que nous mettons à profit pour faire le point sur l'avancée et planifier le travail, et le mercredi après midi pour exécuter le travail planifié.
+Nous nous réunissons deux fois par semaine, le lundi lors des cours de dev3 que nous mettons à profit pour faire le point sur l'avancée et planifier le travail, et le mercredi après-midi pour exécuter le travail planifié.
 
 ## Spécialités
 Chaque membre du groupe s'est spécialisé dans un domaine bien défini, cela afin de mieux répartir la quantité de travail et de toujours avoir une personne qui peut répondre aux éventuelles questions tout au long du projet.
@@ -50,49 +50,49 @@ Chaque membre du groupe s'est spécialisé dans un domaine bien défini, cela af
 
 ## Git 
 
-Nous utilisons l'outil Github Desktop pour faciliter les changements fait sur notre repository Github. Cela nous permet un meilleure environnement de travail et nous facilite grandement la tâche. La fonction "merge" de github desktop est particulièrement utile car nous sommes 4 à travailler sur le code.
+Nous utilisons l'outil Github Desktop pour faciliter les changements faits sur notre repository Github. Cela nous permet un meilleur environnement de travail et nous facilite grandement la tâche. La fonction "merge" de github desktop est particulièrement utile car nous sommes 4 à travailler sur le code.
 
 Nous utilisons 2 branches pour ce projet : 
-* Main qui contient le code et l'application en elle même
-* testing qui servait lors de la premiere phase de test qui avait lieu en parallèle de l'implémentation des dernières user stories. 
+* main qui contient le code et l'application en elle-même
+* testing qui servait lors de la première phase de test qui avait lieu en parallèle de l'implémentation des dernières user stories
 
 ## Gestionnaire de tâches
 
-Le gestionnaire de tache actuellement utilisé est Github project, cela nous permet de réduire le nombre d'endroit d'échange en centralisant un maximum sur github. 
+Le gestionnaire de tâches actuellement utilisé est Github project, cela nous permet de réduire le nombre d'endroits d'échange en centralisant un maximum sur github. 
 
-Le gestionnaire de tache dispose de 4 colonnes : 
-* to do, pour les US pas encore commencée 
-* in progress, pour les us en cours de réalisation
-* done, pour les US terminée en attene de validation
+Le gestionnaire de tâches dispose de 4 colonnes : 
+* to do, pour les US pas encore commencées 
+* in progress, pour les US en cours de réalisation
+* done, pour les US terminées en attente de validation
 * validate, pour les US validées 
 
-Chaque user story dispose de sa case dédié avec la structure qui suit : 
+Chaque user story dispose de sa case dédiée avec la structure qui suit : 
 * numéro de la US
 * titre de la US
 * responsable implémentation
 * responsable validation
 * technical tasks
-* éventuels bug résiduels
+* éventuels bugs résiduels
 
 
 ## Visual Studio Code
 
 Nous utilisons aussi une extension de l'éditeur de code Visual Studio Code: Live Share.
-Celle-ci nous permet de créer une session sur VScode même pour pouvoir travailler sur les mêmes fichiers/dossiers en même temps.
-Cela nous permet de voir les changements qui sont fait sur notre projet en temps réel.
+Celle-ci nous permet de créer une session sur VScode pour pouvoir travailler sur les mêmes fichiers/dossiers en même temps.
+Cela nous permet de voir les changements qui sont faits sur notre projet en temps réel.
 
-Nous utilisons également le terminal de Visiaul Studio code pour lancer le serveur Node ainsi que l'application réact (via 2 terminaux distincts donc).
+Nous utilisons également le terminal de Visual Studio code pour lancer le serveur Node ainsi que l'application réact (via 2 terminaux distincts donc).
 
 ## Autres outils
 
 ### communication 
-* messenger : planification des réunions
-* discord : réunions en distantiel
+* Messenger : planification des réunions
+* Discord : réunions en distanciel
 
 ### visuels  
 * Figma : réalisation de la maquette et des visuels
-* Photoshop : réalisation de logo et icones
-* final cut pro : réalisation de la vidéo
+* Photoshop : réalisation de logos et icônes
+* Final cut pro : réalisation de la vidéo
 
 ### testing
 * Jest/React Testing Library pour les tests unitaires
