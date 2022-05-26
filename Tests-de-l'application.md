@@ -21,6 +21,10 @@ Postman nous permet de tester chacune de nos requêtes avec leurs paramètres s'
 Pour tous les tests unitaires et End to End nous utilisons la date du 26 Mai ce qui nous permet d'obtenir des valeurs consistantes tout au long des tests.
 Pour les tests d'API nous utilisons différents paramètres pour s'assurer du bon fonctionnement des requêtes. 
 
+## code coverage : 
+
+Malheureusement, et en depit du fait que le code ait été "instrumenté", le code coverage refuse toujours de se génerer avec les outils "Istanboul" pour les tests unitaires et avec le plugin de code coverage de Cypress.
+
 ## Bilan General des tests : 
 
 nombre de tests unitaires : 3 suites de test et 10 tests au total.
