@@ -160,3 +160,19 @@ Ensuite, malgré les nombreuses frustrations venant du côté technique du déve
 
 Si ce projet était à refaire, la piste d’amélioration personnelle la plus évidente de mon côté serait l’organisation et l'implication dans l'apprentissage des technologies nécessaires qui devrait être bien moins tardive. Ce projet m’as vraiment fait prendre conscience des responsabilités attendues dans le cadre d’une équipe de développement la plus proche possible de la réalité. 
 
+## David Dieu 
+
+### D'un point de vue technique 
+
+Ne m'étant jamais considéré comme quelqu'un bon au niveau technique, je n'avais jamais réellement essayer de programmer de tel site par le passé. Je n'avais d'ailleurs jamais appris de langage de programmation en dehors de ceux enseigner a l'Ephec.
+L'apprentissage du React.js fut dans un premier temps très pénible, n'ayant pas de bases très solides en programmation et devant donc partir de presque rien.
+
+Au fil des bugs, heures de tutoriels YouTube et articles de blogs, le langage s'éclaircis petit à petit pour donner place a l'implémentation des User Stories, dans un premier temps très rudimentaire, mais par la suite étoffées.
+
+Au niveau de la DB, je n'avais jamais utilisé de procédures avant ce projet, je dois avouer que c'est un outils très puissant du langage SQL qui permet non seulement de la simplicité mais également de la sécurité dans le code.
+
+### En termes de gestion de projet 
+
+
+
+### En termes de gestion d'équipe 
