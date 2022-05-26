@@ -2,7 +2,7 @@
 
 ## Biens à protéger
 
-- La base de donnée : il y réside des informations confidentielles relatives au patient et le bon fonctionnement du site via les procédures.
+- La base de données : il y réside des informations confidentielles relatives aux patients et le bon fonctionnement du site via les procédures.
 - Le serveur : communique avec la base de donnée et fait transiter les informations.
 ## Risques
 
