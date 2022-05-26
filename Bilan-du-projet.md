@@ -136,10 +136,15 @@ Ayant prit conscience de cette lacune lors de la rédaction de cette section du 
 | **Total**     |   **124h**  |**74h**          |**94h**         | **68h**      |
 
 
-Le temps planifié pour la mise en place du site à clairement été sous-estimé de part la nouveauté pour l'équipe et complexité de sites en ReactJs. En effet, l'apprentissage de ce language ainsi que la mise en place du point de vue technique représentes  à elles seules 115h pour le groupe. 
+Le temps planifié pour la mise en place du site à clairement été sous-estimé de part la nouveauté pour l'équipe et complexité de sites en ReactJs. En effet, l'apprentissage de ce langage ainsi que la mise en place du point de vue technique représentes  à elles seules 115h pour le groupe. 
 
-Certains membres ayant moins d'affinités ou de facilités avec le language de programmation utilisé, il y a clairement eu des inégalités dans la répartition du travail de ce point de vue là.
+Certains membres ayant moins d'affinités ou de facilités avec le langage de programmation utilisé, il y a clairement eu des inégalités dans la répartition du travail de ce point de vue là.
 
 # Bilans individuels
 
-Les bilans individuels sont à soumettre sur le devoir correspondant sur le Moodle du cours. 
+## Lacroix Harold
+
+Pour ma part j'ai trouvé ce projet très instructif, il m'a permis de me former de manière autodidacte dans un langage que je ne connaissais pas, le React JS. Cependant je pense avoir mal évalué la quantité de travail à fournir pour un si gros projet, je ne pensais pas que ça allait prendre autant de temps. 
+Néanmoins j'ai su m'adapter et m'organiser avec les autres membres du groupe afin qu'on puisse se répartir les tâches de manières efficace.
+Ce projet m'a aider à comprendre un peu mieux ce que c'est d'être un développeur devant travailler avec d'autres personnes sur une même application.
+Il m'a permis aussi de réaliser l'importance d'un gestionnaire de tâches pour s'organiser ainsi qu'a reconnaître mes faiblesses dans quelques domaines notamment la sécurité. 
