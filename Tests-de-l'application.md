@@ -71,8 +71,8 @@ Voir la liste des patients en tant que brancardier :
 
 La fonctionalité est testée dans les tests unitaires ainsi que End to End dans les fichiers suivants : 
 
-[Test End to End](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/4_brancardier_test.js)
-[Test Unitaires](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/frontend/src/__tests__/brancardier.test.js)
+[Tests End to End](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/4_brancardier_test.js)<br/>
+[Tests Unitaires](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/frontend/src/__tests__/brancardier.test.js)
 
 ## Harold Lacroix : US01
 
@@ -80,8 +80,8 @@ Voir la liste des patients en tant qu'infirmier :
 
 La fonctionalité est testée dans les tests unitaires ainsi que End to End dans les fichiers suivants : 
 
-[Test End to End](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/2_radio_test.js)
-[Test Unitaires](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/frontend/src/__tests__/infirmier.test.js)
+[Tests End to End](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/2_radio_test.js)<br/>
+[Tests Unitaires](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/frontend/src/__tests__/infirmier.test.js)
 
 ## Godefroid Mehdi : US02
 
@@ -97,5 +97,5 @@ Voir la liste des patients demandés en tant que brancardier :
 
 La fonctionalité est testée dans les tests unitaires ainsi que End to End dans les fichiers suivants : 
 
-[Test End to End](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/4_brancardier_test.js)
-[Test Unitaires](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/frontend/src/__tests__/brancardier.test.js)
+[Tests End to End](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/4_brancardier_test.js) <br/>
+[Tests Unitaires](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/frontend/src/__tests__/brancardier.test.js)
