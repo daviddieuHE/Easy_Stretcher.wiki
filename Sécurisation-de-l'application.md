@@ -42,7 +42,8 @@ Outils utilisés : Burpsuite
 
 ## Contre-mesures
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+SQL Injection : 
+* Vérifier les caractères dans les formulaires
 
 ## Suivi de la sécurisation
 
