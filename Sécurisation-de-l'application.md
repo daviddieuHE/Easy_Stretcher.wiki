@@ -8,7 +8,7 @@
 
 Type de failles | Vulnérable ? | Contre-mesures en place ? | Probabilité
 --- | ------------- | ---------- | -------------- 
-Injection SQL | OUI| Pour le moment aucune | 100%
+Injection SQL | OUI| Pour le moment aucune | 50%
 Injection XSS | OUI/NON | Peut être effectuée à l'aide d'une injection SQL| 50%
 Session Hijacking | OUI| Aucune | 100%
 Brute force attack | OUI | Aucune | 100%
