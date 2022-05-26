@@ -14,7 +14,7 @@ Dans notre application, toutes nos fonctions sont des composants React, de ce fa
 
 Des Scenarios de tests ont aussi été élaborés grâce a Cypress pour reproduire les comportement et le "Flow" des utilisateurs.
 
-Postman nous permet de tester chacune de nos requêtes avec leurs paramètres s'il y en a affin de vérifier si les données renvoyées sont correctes. 
+Postman nous permet de tester chacune de nos requêtes d'API avec leurs paramètres s'il y en a affin de vérifier si les données renvoyées sont correctes. 
 
 ## Valeurs pour les tests : 
 
