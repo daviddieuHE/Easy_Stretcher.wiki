@@ -16,6 +16,9 @@ Des Scenarios de tests ont aussi été élaborrés grace a Cypress pour reprodui
 
 Postman nous permet de tester chacune de nos requêtes avec leurs paramètres s'il y en a affin de vérifier si les données renvoyées sont correctes. 
 
+## Valeus pour les tests : 
+
+Pourtous les tests nous utilisons la date du 
 
 ## Bilan General des tests : 
 
