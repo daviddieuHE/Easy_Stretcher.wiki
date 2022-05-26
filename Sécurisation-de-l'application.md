@@ -45,6 +45,11 @@ Outils utilisés : Burpsuite
 SQL Injection : 
 * Vérifier les caractères dans les formulaires
 * Vérifier tous les x secondes/minutes si la base de données ne contient pas de code javascript inséré à l'aide d'une injection SQL (forme de XSS)
+'''
+  if (req.body.email.includes('\"')){
+    return("erreur")
+  }
+'''
 
 ## Suivi de la sécurisation
 
