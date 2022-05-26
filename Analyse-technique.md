@@ -41,25 +41,77 @@ Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l
 
 | Enpoint| utilité |  
 |---------------|------------|
-| /patients/${date} | Récupération des patients pour le jour choisi |
+| /patientsbrancardier/:date | Récupération des patients pour le jour choisi côté brancardier |
+| /patientsinfirmier/:date/:service | Récupération des patients pour le jour choisi côté infirmier |
 | /requestPatient/${id_patient}/${isBed} | Changer dans la DB le statu et la colonne "bed" d'un patient spécifique |
 | /reset | Permet de remettre les status de tous les patients à 0 |
 | /login | Récupérer le rôle de l'utilisateur encodé (infirmier ou brancardier) |
+| /inserpatient | Permet de rajouter un patient dans la DB |
+| /comment | Permet d'ajouter un commentaire pour un patient spécifique |
 
 
-## API Patients, "/patients/${date}"
+## API Patients, "/patientsbrancardier/:date"
 
-Cette partie de l'API sert à récupérer la liste des patients du jour sélectionné.
+Cette partie de l'API sert à récupérer la liste des patients du jour sélectionné pour le côté brancardier.
 
 Fonctionnement : 
-* Une requête GET est envoyée à l'URL suivant : https://easystretcher.herokuapp.com/api/patients/2022-05-10
+* Une requête GET est envoyée à l'URL suivant : https://easystretcher.herokuapp.com/api/patientsbrancardier/2022-05-10
 * La requête prend le jour sélectionné en paramètre (exemple: 2022-05-10, le 10 mai 2022)
 * Le header de la réponse (200/304 -> OK) est renvoyée
 * La réponse en elle-même contient la liste des patients du jour sous forme d'un tableau d'objets JSON
 * Exemple : 
 
 ```
-Request URL: https://easystretcher.herokuapp.com/api/patients/2022-05-10
+Request URL: https://easystretcher.herokuapp.com/api/patientsbrancardier/2022-05-10
+Request Method: GET
+Status Code: 304 OK
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content, Accept, Content-Type, Authorization
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, PATCH, OPTIONS
+Access-Control-Allow-Origin: *
+X-Powered-By: Express
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoxfQ.La1ifpJMnmo89NBNSfDzm5xqQRRx7PfV2oTNCpgybZw
+Connection: keep-alive
+Host: easystretcher.herokuapp.com
+```
+* Exemple de réponse: 
+
+```
+[
+    {
+        "id_patient":20220001,
+        "nom":"Van Keer",
+        "prenom":"Kristina",
+        "status":0,
+        "last_changed_status":1651491041000,
+        "bed":1,"chambre":"G001"
+        ,"date_naiss":"1967-01-12T00:00:00.000Z"
+    },
+    {
+        "id_patient":20220002,
+        "nom":"Dupont",
+        "prenom":"Michelle",
+        "status":0,
+        "last_changed_status":1651489904000,
+        "bed":0,
+        "chambre":"J001",
+        "date_naiss":"1937-11-21T00:00:00.000Z"
+    }
+]
+```
+
+## API Patients, "/patientsinfirmier/:date/:service"
+
+Cette partie de l'API sert à récupérer la liste des patients du jour sélectionné pour le côté infirmier
+
+Fonctionnement : 
+* Une requête GET est envoyée à l'URL suivant : https://easystretcher.herokuapp.com/api/patientsinfirmier/2022-05-10
+* La requête prend le jour sélectionné en paramètre (exemple: 2022-05-10, le 10 mai 2022), ainsi que le service dans lequel l'infirmer travail
+* Le header de la réponse (200/304 -> OK) est renvoyée
+* La réponse en elle-même contient la liste des patients du jour sous forme d'un tableau d'objets JSON
+* Exemple : 
+
+```
+Request URL: https://easystretcher.herokuapp.com/api/patientsinfirmier/2022-05-10
 Request Method: GET
 Status Code: 304 OK
 Access-Control-Allow-Headers: Origin, X-Requested-With, Content, Accept, Content-Type, Authorization
@@ -152,6 +204,43 @@ OK
 ## API reset, "/reset"
 
 Cette partie de l'API sert à remettre le status de tous les patients à 0 (cfr: diagramme status), Elle n'est utilisée que par souci de praticité pour du débogage.
+
+## API ajout patient, "/insertpatient"
+
+Cette partie de l'API sert à ajouter un patient dans la DB et donc dans la liste de travail.
+
+## API reset, "/comment"
+
+Cette partie de l'API sert à ajouter un commentaire dans la section d'un patient spécifique.
+
+Fonctionnement : 
+* Une requête POST est envoyée à l'URL suivant : https://easystretcher.herokuapp.com/api/patientsinfirmier/2022-05-10
+* Le header de la réponse (200/304 -> OK) est renvoyée
+* La requête contient un payload avec un objet (id de l'examen et le commentaire)
+* Exemple :
+
+Résponse header : 
+```
+Request URL: https://easystretcher.herokuapp.com/api/comment
+Request Method: POST
+Status Code: 200 OK
+Access-Control-Allow-Headers: Origin, X-Requested-With, Content, Accept, Content-Type, Authorization
+Access-Control-Allow-Methods: GET, POST, PUT, DELETE, PATCH, OPTIONS
+Access-Control-Allow-Origin: *
+Connection: keep-alive
+Content-Length: 2
+Content-Type: text/html; charset=utf-8
+Date: Thu, 26 May 2022 15:18:24 GMT
+X-Powered-By: Express
+```
+Request payload : 
+
+```
+{id_examen: 3, comment: "ne sait pas marcher"}
+comment: "ne sait pas marcher"
+id_examen: 3
+
+```
 
 # Base de données
 **MySQL**
