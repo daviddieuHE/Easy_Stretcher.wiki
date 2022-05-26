@@ -48,10 +48,12 @@ SQL Injection :
 ## Suivi de la sécurisation
 
 [Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
+* Vérifier par ping que le site est actif toutes les x secondes/minutes
 
 # Validation de la sécurité
 
-[Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+* Burpsuite
+* NMap
 
 # Cadre légal
 
