@@ -51,11 +51,11 @@ Le brancardier d'un hôpital a un rôle crucial dans le parcours de santé d'un 
 
 2. [Compte-rendu du deuxième contact client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Compte-rendu-N%C2%B02)
 
-3. [Compte-rendu du troisième contact client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Compte-rendu-N%C2%B02)
+3. [Compte-rendu du troisième contact client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Compte-rendu-N%C2%B03)
 
-4. [Compte-rendu du quatrième contact client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Compte-rendu-N%C2%B02)
+4. [Compte-rendu du quatrième contact client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Compte-rendu-N%C2%B04)
 
-4. [Compte-rendu du quatrième contact client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Compte-rendu-N%C2%B02)
+4. [Compte-rendu du cinquième contact client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Compte-rendu-N%C2%B05)
 
 
 
