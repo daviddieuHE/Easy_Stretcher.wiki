@@ -173,6 +173,9 @@ Au niveau de la DB, je n'avais jamais utilisé de procédures avant ce projet, j
 
 ### En termes de gestion de projet 
 
+Je n'imaginais pas la multitudes d'aspects à prendre en considérations pour la réalisation d'un projet IT. UserStories, gestionnaire de tache, gestionnaire de temps, comptes rendus et j'en passes; tant d'administratifs que j'ai eu l'opportunité de découvrir à travers ce projet et qui me seront familier le jour ou je devrai les utiliser en entreprise.
+J'avoue cependant avoir eu des difficultés à m'adapter a cette méthodologie, ne voyant pas vraiment l'intérêt pour un si petit projet au début, il m'a fallut quelques semaines pour comprendre la réelle puissance de cette manière de travailler. 
 
+### De manière plus personnelle 
 
-### En termes de gestion d'équipe 
+Etant à la fois un grand fervent d'entreprenariat et également professionnel dans le milieu hospitalier, la réalisation d'un projet pareil m'apporte une quantité d'expérience non négligeable à mettre à profit de mes futurs projets. J'ai pu tout en poursuivant mon cursus scolaire, apprendre des réelles leçons à directement appliquer dans le monde professionnel. 
