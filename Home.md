@@ -16,7 +16,8 @@ Automatiser la gestion du brancardage via un site internet interne à un hôpita
 
 ## Technologies choisies
 
-* Backend : SQL Lite, Node JS
+* SGBDR : MySql
+* Backend : Node JS
 * Frontend : React JS 
 
 ## Site du projet
