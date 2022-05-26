@@ -9,11 +9,11 @@
 Type de failles | Vulnérable ? | Contre-mesures en place ? | Probabilité
 --- | ------------- | ---------- | -------------- 
 Injection SQL | OUI| Pour le moment aucune | 100%
-Injection XSS | OUI OR NON | Peut être effectuée à l'aide d'une injection SQL| 50%
+Injection XSS | OUI/NON | Peut être effectuée à l'aide d'une injection SQL| 50%
 Session Hijacking | OUI| Aucune | 100%
 Brute force attack | OUI | Aucune | 100%
 Drive-by Attacks | OUI | Aucune  | 100%
-MITM | Non | Mise en place de HTTPS | 25%
+MITM | Oui/Non| Mise en place de HTTPS mais pas de redirection forcée | 25%
 Vulnerable and outdated components | Non | Garder à jour les dépendances | 0%
 Monitoring | NaN | Aucun système de monitoring a été mis en place | NaN
 Broken access control | Oui | Certains utilisateurs DB ont des privilèges qu'ils ne devraient pas avoir| 100%
