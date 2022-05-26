@@ -9,15 +9,15 @@
 Type de failles | Vulnérable ? | Contre-mesures en place ? | Probabilité
 --- | ------------- | ---------- | -------------- 
 Injection SQL | OUI| Pour le moment aucune | 100%
-Injection XSS | OUI OR NON | Peut être effectuée à l'aide d'une injection SQL| 100%
+Injection XSS | OUI OR NON | Peut être effectuée à l'aide d'une injection SQL| 50%
 Session Hijacking | OUI| Aucune | 100%
 Brute force attack | OUI | Aucune | 100%
 Drive-by Attacks | OUI | Aucune  | 100%
 MITM | Non | Mise en place de HTTPS | 25%
-Vulnerable and outdated components | Non | Garder à jour les dépendances | 100%
-Monitoring | NaN | Aucun système de monitoring a été mis en place | 100%
+Vulnerable and outdated components | Non | Garder à jour les dépendances | 0%
+Monitoring | NaN | Aucun système de monitoring a été mis en place | %%%
 Broken access control | Oui | Certains utilisateurs DB ont des privilèges qu'ils ne devraient pas avoir| 100%
-Backup server + DB | OUI OR NON | Effectué à la main| 100%
+Backup server + DB | OUI OR NON | Effectué à la main| 50%
 
 Outils utilisés : Burpsuite
 
