@@ -15,7 +15,7 @@ Brute force attack | OUI | Aucune | 100%
 Drive-by Attacks | OUI | Aucune  | 100%
 MITM | Non | Mise en place de HTTPS | 25%
 Vulnerable and outdated components | Non | Garder à jour les dépendances | 0%
-Monitoring | NaN | Aucun système de monitoring a été mis en place | %%%
+Monitoring | NaN | Aucun système de monitoring a été mis en place | NaN
 Broken access control | Oui | Certains utilisateurs DB ont des privilèges qu'ils ne devraient pas avoir| 100%
 Backup server + DB | OUI OR NON | Effectué à la main| 50%
 
