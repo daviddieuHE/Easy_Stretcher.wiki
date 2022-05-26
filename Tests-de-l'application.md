@@ -70,6 +70,10 @@ Pour tester nos requêtes nous utilisons Postman, ce site nous permet de saisir 
 
 ![Api_test](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Postman3.PNG)
 
+Nous avons fait des petits scripts pour s'assurer que les requêtes fonctionnent bien: 
+
+![Api_test2](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Patient-Branc.PNG)
+
 
 # Tests Individuels : 
 
