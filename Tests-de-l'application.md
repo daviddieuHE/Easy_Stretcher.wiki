@@ -1,18 +1,18 @@
 # Présentation globale des tests
 
-### technologie utilisées et justificatifs  : 
+### technologies utilisées et justificatifs  : 
 
-Pour les tests unitaires, nous avons decidé d'utiliser le combo "jest/React Testing Library", il s'agit d'un outil present par defaut dans toutes les aplications crées avec la commande "npx create-react-app". Cela rend donc cet outil tres populaire et par consequent sa documentation assez extensive. 
+Pour les tests unitaires, nous avons décidé d'utiliser le combo "jest/React Testing Library", il s'agit d'un outil présent par défaut dans toutes les applications crées avec la commande "npx create-react-app". Cela rend donc cet outil très populaire et par conséquent sa documentation assez extensive. 
 
-Au niveau des tests End to end, nous avons decidé d'utilister Cypress qui est un framework de tests end to end compatible non seulement avec React mais aussi avet la garande majorité des framework JS ce qui rend cet outil tres polyvalent et interresant a apprendre.
+Au niveau des tests End to end, nous avons décidé d'utiliser Cypress qui est un framework de tests end to end compatible non seulement avec React mais aussi avec la grande majorité des framework JS ce qui rend cet outil très polyvalent et intéressant a apprendre.
 
 Pour tester notre API nous avons aussi utilisé Postman.
 
 ### les différents types de tests : 
 
-Dans notre application, toutes nos fonctions sont des composants react, de ce fait la seule façon de les tester est de vérifier s'ils s'affichent correctement. Ce qui est fait grace à la React Testing Library. 
+Dans notre application, toutes nos fonctions sont des composants React, de ce fait la seule façon de les tester est de vérifier s'ils s'affichent correctement. Ce qui est fait grâce à la React Testing Library. 
 
-Des Scenarios de tests ont aussi été élaborrés grace a Cypress pour reproduire les comportement et le "Flow" des utilisateurs.
+Des Scenarios de tests ont aussi été élaborés grâce a Cypress pour reproduire les comportement et le "Flow" des utilisateurs.
 
 Postman nous permet de tester chacune de nos requêtes avec leurs paramètres s'il y en a affin de vérifier si les données renvoyées sont correctes. 
 
@@ -23,7 +23,7 @@ Pour les tests d'API nous utilisons différents paramètres pour s'assurer du bo
 
 ## code coverage : 
 
-Malheureusement, et en depit du fait que le code ait été "instrumenté", le code coverage refuse toujours de se génerer avec les outils "Istanboul" pour les tests unitaires et avec le plugin de code coverage de Cypress.
+Malheureusement, et en dépit du fait que le code ait été "instrumenté", le code coverage refuse toujours de se générer avec les outils "Istanboul" pour les tests unitaires et avec le plugin de code coverage de Cypress.
 
 ## Bilan General des tests : 
 
@@ -39,25 +39,25 @@ Nombre de tests End to End : 4 scenarios et un total de 23 tests se basant sur u
 
 ### La page login : 
 
-les tests de cette page s'assurent que tous les utilisateurs de l'aplication peuvent se connecter correctement et que le message d'erreur est affiché si les informations sont manquantes ou incorrectes.
+les tests de cette page s'assurent que tous les utilisateurs de l'application peuvent se connecter correctement et que le message d'erreur est affiché si les informations sont manquantes ou incorrectes.
 
 [Tests pour cette page](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/1_login_test.js)
 
 ### La page radio : 
 
-les tests de cette page permettent de verifier que l'infirmier encharge de la radio peurt choisir la date et appeler les patients dont il a besoin. 
+les tests de cette page permettent de vérifier que l'infirmier en charge de la radio peut choisir la date et appeler les patients dont il a besoin. 
 
 [Tests pour cette page](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/2_radio_test.js)
 
 ### La page scanner : 
 
-les tests de cette page permettent de verifier que l'infirmier encharge du scanner peurt choisir la date et appeler les patients dont il a besoin. 
+les tests de cette page permettent de vérifier que l'infirmier en charge du scanner peut choisir la date et appeler les patients dont il a besoin. 
 
 [Tests pour cette page](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/3_scanner_test.js)
 
 ### la page brancardier : 
 
-les tests de cette page s'assurent que le brancardier puisse choisir la date, accepter et depauser un patient. 
+les tests de cette page s'assurent que le brancardier puisse choisir la date, accepter et déposer un patient. 
 
 [Tests pour cette page](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/4_brancardier_test.js)
 
@@ -81,7 +81,7 @@ Nous avons fait des petits scripts pour s'assurer que les requêtes fonctionnent
 
 Voir la liste des patients en tant que brancardier : 
 
-La fonctionalité est testée dans les tests unitaires ainsi que End to End dans les fichiers suivants : 
+La fonctionnalité est testée dans les tests unitaires ainsi que End to End dans les fichiers suivants : 
 
 [Tests End to End](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/4_brancardier_test.js)<br/>
 [Tests Unitaires](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/frontend/src/__tests__/brancardier.test.js)
@@ -90,7 +90,7 @@ La fonctionalité est testée dans les tests unitaires ainsi que End to End dans
 
 Voir la liste des patients en tant qu'infirmier : 
 
-La fonctionalité est testée dans les tests unitaires ainsi que End to End dans les fichiers suivants : 
+La fonctionnalité est testée dans les tests unitaires ainsi que End to End dans les fichiers suivants : 
 
 [Tests End to End](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/2_radio_test.js)<br/>
 [Tests Unitaires](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/frontend/src/__tests__/infirmier.test.js)
@@ -99,7 +99,7 @@ La fonctionalité est testée dans les tests unitaires ainsi que End to End dans
 
 Demander d'aller chercher un patient en tant qu'infirmier : 
 
-La fonctionalité est testée dans les tests End to End dans le fichiers suivants :
+La fonctionnalité est testée dans les tests End to End dans le fichiers suivants :
 
 [Link](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/2_radio_test.js)
 
@@ -107,7 +107,7 @@ La fonctionalité est testée dans les tests End to End dans le fichiers suivant
 
 Voir la liste des patients demandés en tant que brancardier : 
 
-La fonctionalité est testée dans les tests unitaires ainsi que End to End dans les fichiers suivants : 
+La fonctionnalité est testée dans les tests unitaires ainsi que End to End dans les fichiers suivants : 
 
 [Tests End to End](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/cypress/integration/4_brancardier_test.js) <br/>
 [Tests Unitaires](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/frontend/src/__tests__/brancardier.test.js)
