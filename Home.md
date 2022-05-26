@@ -34,7 +34,12 @@ Automatiser la gestion du brancardage via un site internet interne à un hôpita
 
 # Organisation du groupe
 
+## Réunions
 Nous nous réunissons deux fois par semaine, le lundi lors des cours de dev3 que nous mettons à profit pour faire le point sur l'avancée et planifier le travail, et le mercredi après midi pour exécuter le travail planifié.
+
+## Spécialités
+
+## Expertise
 
 
 # Outils utilisés
