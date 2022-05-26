@@ -2,42 +2,42 @@
 
 ## Normes de codage 
 
-* CamelCase pour la déclaration de variable
-* PascalCase pour la déclaration de fonction
-* respect de l'indentation
-* nom des variables et des classes explicites et en anglais
-* rédaction de commentaire pour chaque fonction
-* utiliser visual studio code
+* CamelCase pour la déclaration de variables
+* PascalCase pour la déclaration de fonctions
+* Respect de l'indentation
+* Nom des variables et des classes explicites et en anglais
+* Rédaction de commentaires pour chaque fonction
+* Utiliser visual studio code
 
 ## Organisation du code
 
-* la connexion a la db est établie dans le fichier **EASY_STRETCHER/server.js**
-* les requêtes à l'API se trouvent dans le fichier **EASY_STRETCHER/frontend/request**
-* toutes ressource concernant le front-end se trouve dans un emplacement dédié dans le dossier **EASY_STRETCHER/frontend**
-* les composant sont organisé de manière indépendante dans des sous dossiers de **EASY_STRETCHER/frontend/srccomponents** le concernant, ils comportent chacun leur code react ainsi qu'un css dédié
-* les pages sont organisé de manière indépendante dans des sous dossiers de **EASY_STRETCHER/frontend/src/pages** le concernant, ils comportent chacun leur code react ainsi qu'un css dédié
+* La connexion a la db est établie dans le fichier **EASY_STRETCHER/server.js**
+* Les requêtes à l'API se trouvent dans le fichier **EASY_STRETCHER/frontend/request**
+* Toute ressource concernant le front-end se trouve dans un emplacement dédié dans le dossier **EASY_STRETCHER/frontend**
+* Les composant sont organisés de manière indépendante dans des sous-dossiers de **EASY_STRETCHER/frontend/srccomponents** le concernant, ils comportent chacun leur code react ainsi qu'un css dédié
+* Les pages sont organisées de manière indépendante dans des sous-dossiers de **EASY_STRETCHER/frontend/src/pages** le concernant, ils comportent chacun leur code react ainsi qu'un css dédié
 
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
 
-### 1. US01. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** voir la liste des patients interne en attente d’un examen dans mon service **Dans le but** de d’organiser mon temps de travail.
+### 1. US01. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** voir la liste des patients internes en attente d’un examen dans mon service **Dans le but** de d’organiser mon temps de travail.
 
 Date : 23 février 2022
 
-Cette user story fût la premiere implémentée au projet car elle est le fondement du site sur lequel viennent se greffer la majorité des US suivante coté infirmier. 
+Cette user story fût la première implémentée au projet car elle est le fondement du site sur lequel viennent se greffer la majorité des US suivantes coté infirmier. 
 
 ### 2. US02. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** demander à un brancardier d'aller chercher un patient **Dans le but** qu'il soit amené dans mon service pour lui faire passer un examen.
 
 Date : 23 février 2022
 
-Etant la fonctionnalité primaire de l'application, nous avons décidé d'en faire la première fonctionnalité venant se greffer a la US01 afin de pouvoir commencer nos premières requêtes à la DB. 
+Etant la fonctionnalité primaire de l'application, nous avons décidé de l'implémenter en premier pour que ça se greffe a la US01 afin de pouvoir commencer nos premières requêtes à la DB. 
 
-### 3. US06. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** être notifié que le patient que j’ai demandé va bien être amené dans mon service et depuis combien de temps le brancardier à accepter la demande **Dans le but** d'organiser mon temps de travail.
+### 3. US06. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** être notifié que le patient que j’ai demandé va bien être amené dans mon service et depuis combien de temps le brancardier à accepté la demande **Dans le but** d'organiser mon temps de travail.
 
 Date : 23 février 2022
 
-Nous avons continué à implémenter l'interface infirmier de manière a travailler la structure du code ainsi que poser les bases du MVP le plus tot possible. A ce stade du développement, l'interface brancardier n'existe pas encore et est simulé par des changements de données manuels dans la base de donnée. En d'autres termes, au lieu d'approuver la demande coté brancardier pour en notifier l'infirmier, nous changeons manuellement le status du patient dans la base de donnée pour vérifié que l'infirmier traite bien cette informations et l'affiche sur sa page.
+Nous avons continué à implémenter l'interface infirmier de manière à travailler la structure du code ainsi que poser les bases du MVP le plus tôt possible. A ce stade du développement, l'interface brancardier n'existe pas encore et est simulé par des changements de données manuels dans la base de données. En d'autres termes, au lieu d'approuver la demande coté brancardier pour en notifier l'infirmier, nous changeons manuellement le statut du patient dans la base de donnée pour vérifier que l'infirmier traite bien cette information et l'affiche sur sa page.
 
 
 ### 4. US08. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** demander à un brancardier de venir chercher un patient dans mon service **Dans le but** qu'il soit ramené dans sa chambre.
@@ -60,7 +60,7 @@ Date : 23 février 2022
 
 Même explication que pour la US14 sus-mentionnée.
 
-### 7. US03. **En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en attente d'un examen **Dans le but** d'évaluer ma quantité de travail.
+### 7. US03. **En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients internes en attente d'un examen **Dans le but** d'évaluer ma quantité de travail.
 
 Date : 23 février 2022
 
