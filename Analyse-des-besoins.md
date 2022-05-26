@@ -45,7 +45,7 @@ Le brancardier d'un hôpital a un rôle crucial dans le parcours de santé d'un 
 
 # Contacts avec le client
 
-#### Organisation des interactions## Organisation des interactions
+#### Organisation des interactions
 
 1. [Compte-rendu du premier contact client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Compte-rendu-N%C2%B01)
 
