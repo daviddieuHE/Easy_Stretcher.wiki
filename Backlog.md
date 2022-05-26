@@ -37,7 +37,7 @@ US09. [**En tant que** brancardier d’un hôpital **Je souhaite** voir la liste
 
 US10. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** spécifier sous quelle modalité de transport je souhaite que le patient soit amener **Dans le but** de pouvoir réaliser son examen](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US10)
 
-US11. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** spécifier des indications pour le patient nécéssaire à l'examen **Dans le but** que le brancardier s'assure qu'elles soient respectées avant de m'amener le patient](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US11)
+US11. [**En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** écrire un commentaire pour spécifier des indications pour le patient nécéssaire à l'examen **Dans le but** que le brancardier s'assure qu'elles soient respectées avant de m'amener le patient](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US11)
 
 US12. [**En tant qu** 'infirmier d’un hôpital **Je souhaite** annuler une demande de transport **Dans le but** de ne pas faire déplacer un patient si je me suis trompé au moment du click)](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US12)
 
@@ -46,4 +46,6 @@ US13. [**En tant que** brancardier d’un hôpital **Je souhaite** annuler un tr
 US14. [**En tant qu** 'infirmier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US14)
 
 US15. [**En tant que** brancardier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients)](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US15)
+
+US16. [**En tant que** brancardier d’un hôpital **Je souhaite** lire le commentaire écrit par l'infirmier **Dans le but** de m'assurer que la patient respecte ce qui est demandé avant de l'amener)](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US16)
 
