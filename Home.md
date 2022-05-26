@@ -55,11 +55,28 @@ Nous utilisons l'outil Github Desktop pour faciliter les changements fait sur no
 
 Le gestionnaire de tache actuellement utilisé est Github project, cela nous permet de réduire le nombre d'endroit d'échange en centralisant un maximum sur github. 
 
+Le gestionnaire de tache dispose de 4 colonnes : 
+* to do, pour les US pas encore commencée 
+* in progress, pour les us en cours de réalisation
+* done, pour les US terminée en attene de validation
+* validate, pour les US validées 
+
+Chaque user story dispose de sa case dédié avec la structure qui suit : 
+* numéro de la US
+* titre de la US
+* responsable implémentation
+* responsable validation
+* technical tasks
+* éventuels bug résiduels
+
+
 ## Visual Studio Code
 
 Nous utilisons aussi une extension de l'éditeur de code Visual Studio Code: Live Share.
 Celle-ci nous permet de créer une session sur VScode même pour pouvoir travailler sur les mêmes fichiers/dossiers en même temps.
 Cela nous permet de voir les changements qui sont fait sur notre projet en temps réel.
+
+Nous utilisons également le terminal de Visiaul Studio code pour lancer le serveur Node ainsi que l'application réact (via 2 terminaux distincts donc).
 
 ## Autres outils
 
