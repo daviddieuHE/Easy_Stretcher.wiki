@@ -59,15 +59,15 @@ SQL Injection :
 
 ## Contraintes légales
 
-[Présentation des contraintes légales s'appliquant à votre application]
+???
 
 ## Mise en oeuvre de ces contraintes
 
-[Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+???
 
 # Bilan
 
-[D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi?]
+Pas de sécurisation mise en place.
 
 ## Sources 
 
