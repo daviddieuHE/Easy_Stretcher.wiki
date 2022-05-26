@@ -144,7 +144,8 @@ Certains membres ayant moins d'affinités ou de facilités avec le langage de pr
 
 ## Lacroix Harold
 
-Pour ma part j'ai trouvé ce projet très instructif, il m'a permis de me former de manière autodidacte dans un langage que je ne connaissais pas, le React JS. Cependant je pense avoir mal évalué la quantité de travail à fournir pour un si gros projet, je ne pensais pas que ça allait prendre autant de temps. 
+Pour ma part j'ai trouvé ce projet très instructif, il m'a permis de me former de manière autodidacte dans un langage que je ne connaissais pas, le React JS.
+Cependant je pense avoir mal évalué la quantité de travail à fournir pour un si gros projet, je ne pensais pas que ça allait prendre autant de temps.
 Néanmoins j'ai su m'adapter et m'organiser avec les autres membres du groupe afin qu'on puisse se répartir les tâches de manières efficace.
 Ce projet m'a aider à comprendre un peu mieux ce que c'est d'être un développeur devant travailler avec d'autres personnes sur une même application.
 Il m'a permis aussi de réaliser l'importance d'un gestionnaire de tâches pour s'organiser ainsi qu'a reconnaître mes faiblesses dans quelques domaines notamment la sécurité. 
