@@ -95,9 +95,9 @@ Nous utilisons également le terminal de Visiaul Studio code pour lancer le serv
 * final cut pro : réalisation de la vidéo
 
 ### testing
-* Jest/React Testing Library
-* Cypress
-* Postman
+* Jest/React Testing Library pour les tests unitaires
+* Cypress pour les tests End to End
+* Postman pour les tests API
 
 ### sécurité 
 * sample
