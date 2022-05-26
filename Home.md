@@ -38,9 +38,12 @@ Automatiser la gestion du brancardage via un site internet interne à un hôpita
 Nous nous réunissons deux fois par semaine, le lundi lors des cours de dev3 que nous mettons à profit pour faire le point sur l'avancée et planifier le travail, et le mercredi après midi pour exécuter le travail planifié.
 
 ## Spécialités
+Chaque membre du groupe s'est spécialisé dans un domaine bien défini, cela afin de mieux répartir la quantité de travail et de toujours avoir une personne qui peut répondre aux éventuelles question tout au long du projet.
 
-## Expertise
-
+* David Dieu: programmation langage React JS
+* Harold Lacroix: programmation langage React JS
+* Mehdi Godefroid: sécurité de l'application
+* Firmin Moyen: testing de l'application
 
 # Outils utilisés
 
