@@ -3,7 +3,7 @@
 ## Biens à protéger
 
 - La base de données : il y réside des informations confidentielles relatives aux patients et le bon fonctionnement du site via les procédures.
-- Le serveur : communique avec la base de donnée et fait transiter les informations.
+- Le serveur : communique avec la base de données et fait transiter les informations.
 ## Risques
 
 Type de failles | Vulnérable ? | Contre-mesures en place ? | Probabilité
