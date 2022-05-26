@@ -66,6 +66,8 @@ Le brancardier d'un hôpital a un rôle crucial dans le parcours de santé d'un 
 |         09/03/2022     |   partage de la maquette finale du MVP                    |  client satisfait de la maquette                  |
 |         25/04/2022     |   Démo du projet                    |  client satisfait coté infirmier, demande une notification sonore coté brancardier                  |
 |         28/04/2022     |   Démo de la notification brancardier                   |  client satisfait               |
+|         22/05/2022     |   Version finale                  |  client très content des dernières features et du rendu final               |
+
 
 
 
