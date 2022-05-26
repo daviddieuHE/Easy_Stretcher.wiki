@@ -271,9 +271,28 @@ id_examen: 3
 
 ![](https://raw.githubusercontent.com/daviddieuHE/Easy_Stretcher/ea11d37034828bfcdce71c59dabf4ac9043a3b55/IMG/dbfinalefinale.png) 
 
-tb_patients : contient les informations propre a chaque patient.
+* tb_login : contient les information de login brancardier et infirmier.
 
-tb_login : contient les information de login brancardier et infirmier.
+![](https://raw.githubusercontent.com/daviddieuHE/Easy_Stretcher/e66feb571d468f7be2e6fec66909b89de959e4fb/IMG/tp_login.PNG)
+
+* tb_services : cette table attribue a un infirmier le poste de travail qui lui correspond, elle est également utilisée pour appliques le filtre.
+
+![](https://raw.githubusercontent.com/daviddieuHE/Easy_Stretcher/e66feb571d468f7be2e6fec66909b89de959e4fb/IMG/tb_services.PNG)
+
+* tb_patients : contient les informations propre a chaque patient.
+
+![](https://raw.githubusercontent.com/daviddieuHE/Easy_Stretcher/e66feb571d468f7be2e6fec66909b89de959e4fb/IMG/tb_patients.PNG)
+
+
+* tb_examens : contient les informations relatives a l'examen que doit passer le patient. C'est a cet endroit qu'on peut trouver l'endroit où a lieu l'examen (radio ou scanner), l'heure de l'examen et surtout pour quel patient il est demandé, via l'ID patient de la tb_patient.
+
+![](https://raw.githubusercontent.com/daviddieuHE/Easy_Stretcher/e66feb571d468f7be2e6fec66909b89de959e4fb/IMG/tb_examen.PNG)
+
+
+* tb_comments : cette table permet de stocker les commentaires relatifs aux patients grâce a leur ID.
+
+![](https://raw.githubusercontent.com/daviddieuHE/Easy_Stretcher/e66feb571d468f7be2e6fec66909b89de959e4fb/IMG/tp_comments.PNG)
+
 
 L'état présent dans la table tb_patients permet de suivre l'évolution du patient à travers son parcours de soin afin de l'organiser dans la colonne adéquate en y appliquant un filtre.
 ![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/parcourstatus.png)
