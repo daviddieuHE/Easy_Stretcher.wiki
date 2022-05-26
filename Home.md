@@ -97,7 +97,7 @@ Nous utilisons également le terminal de Visiaul Studio code pour lancer le serv
 ### testing
 * sample
 * sample
-*sample
+* sample
 
 ### sécurité 
 * sample
