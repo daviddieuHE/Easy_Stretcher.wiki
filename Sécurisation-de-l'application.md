@@ -48,6 +48,7 @@ SQL Injection :
 
 ## Suivi de la sécurisation
 
+* Vérifier si les utilisateurs en base de données ont les bons privilèges (pas de GRANT ALL Privileges, un utilisateur pour READ (select), un utilisateur pour la création/mise à jour dans la base de données)
 * Vérifier par ping que le site est actif toutes les x secondes/minutes
 * Vérifier de manière régulière la base de données et faire un backup toutes les 24h
 
