@@ -44,17 +44,17 @@ Nous avons continué à implémenter l'interface infirmier de manière à travai
 
 Date : 23 février 2022
 
-De la même manière que dans la US02, le but est ici d'étoffer l'interface infirmier afin de le rendre utilisable le plus tot possible. Cette US repose sur les mêmes principes que la US02 en termes de code et de requête à savoir un POST qui modifie le statut du patient dans la DB afin d'être affiché à l'endroit prévus à cet effet. 
+De la même manière que dans la US02, le but est ici d'étoffer l'interface infirmier afin de le rendre utilisable le plus tôt possible. Cette US repose sur les mêmes principes que la US02 en termes de codes et de requêtes à savoir un POST qui modifie le statut du patient dans la DB afin d'être affiché à l'endroit prévu à cet effet. 
 
 
-### 5. US14. **En tant qu** 'infirmier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients
+### 5. US14. **En tant qu** 'infirmier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer une confidentialité des données des patients
 
 Date : 23 février 2022
 
 Nous pensions dans un premier temps considérer cette US comme secondaire et l'implémenter à la fin, mais nous avons préféré l'implémenter avant de développer l'interface brancardier afin d'utiliser cette page de login comme pont pour nous permettre de jongler entre les 2 interfaces brancardier et infirmier. 
 
 
-### 6. US15. **En tant que** brancardier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer un confidentialité des données des patients).
+### 6. US15. **En tant que** brancardier d’un hôpital **Je souhaite** m'identifier avant d'accéder à mon panel **Dans le but** d'assurer une confidentialité des données des patients).
 
 Date : 23 février 2022
 
@@ -64,20 +64,20 @@ Même explication que pour la US14 sus-mentionnée.
 
 Date : 23 février 2022
 
-L'avantage d'avoir d'abord développer le coter infirmier est que nous avions déjà la structure du code que nous avons donc principalement adapté à un interface mobile. Les requêtes sont fondamentalement similaire et le principe de fonctionnement en terme d'affichage ou de bouton est le même.
+L'avantage d'avoir d'abord développé le côté infirmier est que nous avions déjà la structure du code que nous avons donc principalement adapté à un interface mobile. Les requêtes sont fondamentalement similaires et le principe de fonctionnement en terme d'affichage ou de bouton est le même.
 
 ### 8. US04. **En tant que** brancardier d’un hôpital **Je souhaite** être notifié quand un infirmier demande qu'un patient lui soit amené **Dans le but** d'aller chercher le patient pour l'emmener à l'infirmier.
 
 Date : 23 février 2022
 
-Afin d'aller plus loin dans cette user story, nous avons décidé d'implémenter également une notification snore, ce qui ajoute une feature exclusive au brancardier et apporter une certaine richesse au code.
+Afin d'aller plus loin dans cette user story, nous avons décidé d'implémenter également une notification sonore, ce qui ajoute une feature exclusive au brancardier et apporte une certaine richesse au code.
 
 
 ### 9. US05. **En tant que** brancardier d’un hôpital **Je souhaite** approuver une demande de brancardage **Dans le but** de notifier l'infirmier que le patient qu'il a demandé va bien lui être amené.
 
 Date : 23 février 2022
 
-Cette user story se base sur le même principe que la US02 a savoir une requête POST a la DB qui modifie le statut du patient. Ceci permet d'assurer le suivi dans la progression de celui ci a travers les différentes étapes de brancardage.
+Cette user story se base sur le même principe que la US02 à savoir une requête POST à la DB qui modifie le statut du patient. Ceci permet d'assurer le suivi dans la progression de celui-ci à travers les différentes étapes de brancardage.
 
 ### 10. US07. **En tant que** brancardier d’un service d’un hôpital **Je souhaite** notifier que le patient est bien arrivé dans le service **Dans le but** d'assurer le suivi du patient.
 
@@ -86,33 +86,33 @@ Date : 23 février 2022
 Même explication que pour la US05 sus-mentionnée.
 
 
-### 11. US09. **En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients interne en cours d’examen dans service **Dans le but** évaluer ma quantité de travail et d’anticiper son retour en chambre.
+### 11. US09. **En tant que** brancardier d’un hôpital **Je souhaite** voir la liste des patients internes en cours d’examen dans service **Dans le but** d'évaluer ma quantité de travail et d’anticiper son retour en chambre.
 
 Date : 23 février 2022
 
-Pour cette user story, nous avons trouver une méthode très simple afin de générer une nouvelle case transport pour le brancardier quand le patient est chez l'infirmier. Il nous suffit d'attribuer un numéro au statut de prise en charge par l'infirmier et d'afficher les patient étant soit en demande de transport, soit chez l'infirmier, dans la liste de travail du brancardier.
+Pour cette user story, nous avons trouvé une méthode très simple afin de générer une nouvelle case transport pour le brancardier quand le patient est chez l'infirmier. Il nous suffit d'attribuer un numéro au statut de prise en charge par l'infirmier et d'afficher les patients étant soit en demande de transport, soit chez l'infirmier dans la liste de travail du brancardier.
 
 
-### 12. US10. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** spécifier sous quelle modalité de transport je souhaite que le patient soit amener **Dans le but** de pouvoir réaliser son examen.
+### 12. US10. **En tant qu**’infirmer d’un service d’un hôpital **Je souhaite** spécifier sous quelle modalité de transport je souhaite que le patient soit ameneé **Dans le but** de pouvoir réaliser son examen.
 
 Date : 23 février 2022
 
-Nous avons implémenté cette feature en dernier car elle ne fait pas partie du MVP. Il n'a pas été très compliqué de l'implémenter ca nous avions déjà tous les outils en main pour la réaliser a ce stade du développement. Cette feature possède sa propre requête à l'API.
+Nous avons implémenté cette feature en dernier car elle ne fait pas partie du MVP. Il n'a pas été très compliqué de l'implémenter car nous avions déjà tous les outils en main pour la réaliser à ce stade du développement. Cette feature possède sa propre requête à l'API.
 
 
 ## Historique de conception
 
-**23 février 2022 :** première implémentation réalisée, la db n'est pas encore lié au front et l'affichage est plus que douteux. a ce stade du développement, la structure d'une application React n'est pas encore maitrisée.
+**23 février 2022 :** première implémentation réalisée, la db n'est pas encore liée au front et l'affichage est plus que douteux. A ce stade du développement, la structure d'une application React n'est pas encore maitrisée.
 
-*1 mars 2022 : le site communique a la db via des requêtes, nous sommes interpellé afin de les remplacer par des méthodes.
+*1 mars 2022 : le site communique a la db via des requêtes, nous sommes interpellés afin de les remplacer par des méthodes.
 
-**17 mars 2022 :** nous effectuons un refactoring complet du code en termes de structure de l'app (création de dossiers, de pages, de composant, de css dédiés).
+**17 mars 2022 :** nous effectuons un refactoring complet du code en termes de structure de l'app (création de dossiers, de pages, de composants, de css dédiés).
 
 **1 avril 2022 :** les méthodes sont implémentées afin de communiquer avec la db de manière plus rapide et sécurisée.
 
-**15 avril 2022 :** implémentation de l'interface brancardier, ce qui a conduis a la gestion de pages et de token de login. A ce stade du développement le login n'est pas fonctionnel.
+**15 avril 2022 :** implémentation de l'interface brancardier, ce qui a conduit à la gestion de pages et de token de login. A ce stade du développement, le login n'est pas fonctionnel.
 
-**27 avril 2022 :** la page login est enfin débuguée et l'interface brancardier implémentée.
+**27 avril 2022 :** la page login est enfin débuguée et l'interface brancardier implémenté.
 
 
 ## Bugs résiduels / dette technique
