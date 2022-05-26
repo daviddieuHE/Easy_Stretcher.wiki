@@ -133,7 +133,6 @@ Ayant prit conscience de cette lacune lors de la rédaction de cette section du 
 | Coaching      |      12h   | 12h             |    12h         | 12h          |
 | testing      |      1h   | 1h             |    5h         | 22h          |
 | sécurisation      |      1h   | 10h             |    1h         | 1h          |
-
 | **Total**     |   **124h**  |**74h**          |**94h**         | **68h**      |
 
 
