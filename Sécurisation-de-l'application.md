@@ -65,11 +65,11 @@ SQL Injection :
 
 ## Mise en oeuvre de ces contraintes
 
-* ????
+* Sha256 utilisé pour la signature des mots de passe
 
 # Bilan
 
-* Sha256 utilisé pour la signature des mots de passe
+La sécurité n'ayant pas été prise en compte au démarrage du projet, nous avons dû l'implémenter par la suite de manière incomplète.
 
 ## Sources 
 
