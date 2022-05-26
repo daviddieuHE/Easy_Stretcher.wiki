@@ -207,7 +207,7 @@ Cette partie de l'API sert à remettre le status de tous les patients à 0 (cfr:
 
 ## API ajout patient, "/insertpatient"
 
-Cette partie de l'API sert à ajouter un patient dans la DB et donc dans la liste de travail.
+Cette partie de l'API sert à ajouter un patient dans la DB et donc dans la liste de travail. Cependant elle n'est pas utile à l'utilisateur (infirmier ou brancardier) car ce n'est pas à lui de rajouter des patients.
 
 ## API reset, "/comment"
 
