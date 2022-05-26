@@ -11,15 +11,15 @@ L'utilisateur interagit à partir d'une interface produite avec ReactJS. Les req
 1. Justification du choix 
 * Syntaxe similaire à d'autres langages (C, C++, C#, D) (comparé à du Django)
 * Plus facilement modulable (comparé à du Django)
-* Moins complexe à mettre en place et en fonctionnalités dans le cadre de ce projet (comparé à du Django)
+* Moins complexe à mettre en place et avec plus de fonctionnalités dans le cadre de ce projet (comparé à du Django)
 <a href = "https://www.educba.com/django-vs-node-js/?source=leftnav">1</a>
 
-* Cross-plateformes => portabilité(comparé à ASP.NET)
+* Cross-plateformes => portabilité (comparé à ASP.NET)
 <a href = "https://www.educba.com/node-js-vs-asp-net/?source=leftnav">2</a>
 
 * CallBack (comparé à du PHP)
 * Gestion des erreurs (comparé à du PHP)
-* Gestion des requêtes de manière asynchrone et sous forme d'événements plus facile à mettre en place
+* Gestion des requêtes de manière asynchrone et sous forme d'événements plus faciles à mettre en place
 <a href = "https://www.educba.com/node-js-vs-php-performance/?source=leftnav">3</a>
 
 2. Organisation du code
@@ -43,8 +43,8 @@ Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l
 |---------------|------------|
 | /patientsbrancardier/:date | Récupération des patients pour le jour choisi côté brancardier |
 | /patientsinfirmier/:date/:service | Récupération des patients pour le jour choisi côté infirmier |
-| /requestPatient/${id_patient}/${isBed} | Changer dans la DB le statu et la colonne "bed" d'un patient spécifique |
-| /reset | Permet de remettre les status de tous les patients à 0 |
+| /requestPatient/${id_patient}/${isBed} | Changer dans la DB le statut et la colonne "bed" d'un patient spécifique |
+| /reset | Permet de remettre les statut de tous les patients à 0 |
 | /login | Récupérer le rôle de l'utilisateur encodé (infirmier ou brancardier) |
 | /inserpatient | Permet de rajouter un patient dans la DB |
 | /comment | Permet d'ajouter un commentaire pour un patient spécifique |
@@ -52,7 +52,7 @@ Les requêtes seront faites sous forme POST ou GET en fonction de la nature de l
 
 ## API Patients, "/patientsbrancardier/:date"
 
-Cette partie de l'API sert à récupérer la liste des patients du jour sélectionné pour le côté brancardier.
+Cette partie de l'API sert à récupérer la liste des patients du jour sélectionnés pour le côté brancardier.
 
 Fonctionnement : 
 * Une requête GET est envoyée à l'URL suivant : https://easystretcher.herokuapp.com/api/patientsbrancardier/2022-05-10
@@ -101,7 +101,7 @@ Host: easystretcher.herokuapp.com
 
 ## API Patients, "/patientsinfirmier/:date/:service"
 
-Cette partie de l'API sert à récupérer la liste des patients du jour sélectionné pour le côté infirmier
+Cette partie de l'API sert à récupérer la liste des patients du jour sélectionnés pour le côté infirmier
 
 Fonctionnement : 
 * Une requête GET est envoyée à l'URL suivant : https://easystretcher.herokuapp.com/api/patientsinfirmier/2022-05-10
@@ -150,7 +150,7 @@ Host: easystretcher.herokuapp.com
 
 ## API du login des brancardiers/infirmiers, "/login"
 
-Cette partie de l'API sert à se connecter à l'interface permettant d'avoir accès aux patients (liste, changement status etc).
+Cette partie de l'API sert à se connecter à l'interface permettant d'avoir accès aux patients (liste, changement statut etc).
 
 Fonctionnement : 
 * Une requête POST est envoyée à l'URL suivant : https://easystretcher.herokuapp.com/api/login
@@ -176,13 +176,13 @@ eyJhbGciOiJIUzI1NiJ9.eyJyb2xlIjoxfQ.La1ifpJMnmo89NBNSfDzm5xqQRRx7PfV2oTNCpgybZw
 ```
 ## API changement status, "/requestPatient/${id_patient}/${isBed}"
 
-Cette partie de l'API sert à savoir si le patient doit être amener en chaise roulante ou sur un brancard et à changer le status d'un patient dans la base de données.
+Cette partie de l'API sert à savoir si le patient doit être amené en chaise roulante ou sur un brancard et à changer le statut d'un patient dans la base de données.
 
 Fonctionnement : 
 * Une requête POST est envoyée à l'URL suivant :https://easystretcher.herokuapp.com/api/requestPatient/2022001/false
 * 2 paramètres requis: l'ID du patient et un Booléen pour savoir s'il faut une chaise roulante.
 * Le header de la réponse (200/304 -> OK) est renvoyée
-* La réponse en elle-même contient un 'OK' pour confirmer le changement de status
+* La réponse en elle-même contient un 'OK' pour confirmer le changement de statut
 * Exemple : 
 Résponse header : 
 ```
@@ -203,11 +203,11 @@ OK
 ```
 ## API reset, "/reset"
 
-Cette partie de l'API sert à remettre le status de tous les patients à 0 (cfr: diagramme status), Elle n'est utilisée que par souci de praticité pour du débogage.
+Cette partie de l'API sert à remettre le statut de tous les patients à 0 (cfr: diagramme statut), Elle n'est utilisée que par souci de praticité pour du débogage.
 
 ## API ajout patient, "/insertpatient"
 
-Cette partie de l'API sert à ajouter un patient dans la DB et donc dans la liste de travail. Cependant elle n'est pas utile à l'utilisateur (infirmier ou brancardier) car ce n'est pas à lui de rajouter des patients.
+Cette partie de l'API sert à ajouter un patient dans la DB et donc dans la liste de travail. Cependant, elle n'est pas utile à l'utilisateur (infirmier ou brancardier) car ce n'est pas à lui de rajouter des patients.
 
 ## API reset, "/comment"
 
@@ -271,7 +271,7 @@ id_examen: 3
 
 ![](https://raw.githubusercontent.com/daviddieuHE/Easy_Stretcher/ea11d37034828bfcdce71c59dabf4ac9043a3b55/IMG/dbfinalefinale.png) 
 
-* tb_login : contient les information de login brancardier et infirmier.
+* tb_login : contient les informations de login brancardier et infirmier.
 
 ![](https://raw.githubusercontent.com/daviddieuHE/Easy_Stretcher/e66feb571d468f7be2e6fec66909b89de959e4fb/IMG/tp_login.PNG)
 
@@ -279,12 +279,12 @@ id_examen: 3
 
 ![](https://raw.githubusercontent.com/daviddieuHE/Easy_Stretcher/e66feb571d468f7be2e6fec66909b89de959e4fb/IMG/tb_services.PNG)
 
-* tb_patients : contient les informations propre a chaque patient.
+* tb_patients : contient les informations propre à chaque patient.
 
 ![](https://raw.githubusercontent.com/daviddieuHE/Easy_Stretcher/e66feb571d468f7be2e6fec66909b89de959e4fb/IMG/tb_patients.PNG)
 
 
-* tb_examens : contient les informations relatives a l'examen que doit passer le patient. C'est a cet endroit qu'on peut trouver l'endroit où a lieu l'examen (radio ou scanner), l'heure de l'examen et surtout pour quel patient il est demandé, via l'ID patient de la tb_patient.
+* tb_examens : contient les informations relatives à l'examen que doit passer le patient. C'est à cet endroit qu'on peut trouver l'endroit où a lieu l'examen (radio ou scanner), l'heure de l'examen et surtout pour quel patient il est demandé, via l'ID patient de la tb_patient.
 
 ![](https://raw.githubusercontent.com/daviddieuHE/Easy_Stretcher/e66feb571d468f7be2e6fec66909b89de959e4fb/IMG/tb_examen.PNG)
 
@@ -313,7 +313,7 @@ L'état présent dans la table tb_patients permet de suivre l'évolution du pati
 <a href = "https://www.educba.com/react-native-vs-react/?source=leftnav">Source</a>
 
 * Utilise le format JSX (comparé à du Vue.JS)
-* Développé par FaceBook et une communauté => plus de doc et de correction de bugs
+* Développé par Facebook et une communauté => plus de doc et de correction de bugs
 <a href = "https://www.educba.com/vue-js-vs-react-js/?source=leftnav">Source</a>
 
 2. Justification du choix pour la mise en œuvre du CSS (Framework?)
