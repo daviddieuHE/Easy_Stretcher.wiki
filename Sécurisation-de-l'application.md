@@ -17,7 +17,7 @@ MITM | Oui/Non| Mise en place de HTTPS mais pas de redirection forcée | 25%
 Vulnerable and outdated components | Non | Garder à jour les dépendances | 0%
 Monitoring | NaN | Aucun système de monitoring a été mis en place | NaN
 Broken access control | Oui | Certains utilisateurs DB ont des privilèges qu'ils ne devraient pas avoir| 100%
-Backup server + DB | OUI OR NON | Effectué à la main| 50%
+Backup server + DB | OUI/NON | Effectué à la main| 50%
 
 Outils utilisés : Burpsuite
 
