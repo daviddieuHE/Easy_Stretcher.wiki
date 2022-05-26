@@ -16,9 +16,10 @@ Des Scenarios de tests ont aussi été élaborrés grace a Cypress pour reprodui
 
 Postman nous permet de tester chacune de nos requêtes avec leurs paramètres s'il y en a affin de vérifier si les données renvoyées sont correctes. 
 
-## Valeus pour les tests : 
+## Valeurs pour les tests : 
 
-Pourtous les tests unitaires et End to End nous utilisons la date du 26 Mai ce qui nous permet d'obtenir des valeurs consistantes tout au long des tests.
+Pour tous les tests unitaires et End to End nous utilisons la date du 26 Mai ce qui nous permet d'obtenir des valeurs consistantes tout au long des tests.
+Pour les tests d'API nous utilisons différents paramètres pour s'assurer du bon fonctionnement des requêtes. 
 
 ## Bilan General des tests : 
 
@@ -26,7 +27,7 @@ nombre de tests unitaires : 3 suites de test et 10 tests au total.
 
 [Dossier des tests](https://github.com/daviddieuHE/Easy_Stretcher/tree/main/frontend/src/__tests__) 
 
-les tests sont organisés sur base des différentes pages, ils s'assurent que les elements critiques de la page se chargent correctement. 
+les tests sont organisés sur base des différentes pages, ils s'assurent que les éléments critiques de la page se chargent correctement. 
 
 Nombre de tests End to End : 4 scenarios et un total de 23 tests se basant sur une utilisation logique du site pour chacun des utilisateurs.
 
