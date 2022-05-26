@@ -63,7 +63,7 @@ SQL Injection :
 * Données médicales à chiffrer 
 * Données médicales à anonymiser
 
-## Mise en oeuvre de ces contraintes
+## Mise en œuvre de ces contraintes
 
 * Sha256 utilisé pour la signature des mots de passe
 
