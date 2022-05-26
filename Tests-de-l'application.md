@@ -18,7 +18,7 @@ Postman nous permet de tester chacune de nos requêtes avec leurs paramètres s'
 
 ## Valeus pour les tests : 
 
-Pourtous les tests nous utilisons la date du 
+Pourtous les tests unitaires et End to End nous utilisons la date du 26 Mai ce qui nous permet d'obtenir des valeurs consistantes tout au long des tests.
 
 ## Bilan General des tests : 
 
