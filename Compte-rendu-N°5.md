@@ -4,7 +4,7 @@
 
 **voici les mots du client :** 
 
-```
+
 Concernant le projet EasyStretch
 
 En tant qu'infirmier en imagerie médicale, responsable du bon deroulement des examens dans un service de radiologie, le transport des patients hospilasées représente une logistique considerable.
@@ -41,5 +41,3 @@ Le prototype Easystretcher a facilité la vie a la fois du Technologue et du bra
 (dangerosité lié au transport, priorité du patient sur un autre). Il serait une bonne idée que cela soit implanté ulterieurement afin de completer le partage d'information.
 
 Debucquois Jérémie
-
-```
