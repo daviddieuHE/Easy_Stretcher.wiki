@@ -1,6 +1,6 @@
 # Architecture 
 
-![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/schema.png)
+![](https://raw.githubusercontent.com/daviddieuHE/Easy_Stretcher/85da4e4d5909e1cfa5c4bc6f1edbfdbfaa4fd952/IMG/users.png)
 
 L'utilisateur interagit à partir d'une interface produite avec ReactJS. Les requêtes de l'utilisateur seront effectuées sur une base de données faites avec MySQL [PHPMyAdmin]. Ensuite, les réponses à ses requêtes seront renvoyées à l'utilisateur par l'intermédiaire d'un serveur NodeJS.
 
