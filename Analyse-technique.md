@@ -269,7 +269,7 @@ id_examen: 3
 
 2. Diagrammes
 
-![](https://github.com/daviddieuHE/Easy_Stretcher/blob/main/IMG/Capture%20d%E2%80%99e%CC%81cran%202022-05-02%20a%CC%80%2015.18.32.png) 
+![](https://raw.githubusercontent.com/daviddieuHE/Easy_Stretcher/ea11d37034828bfcdce71c59dabf4ac9043a3b55/IMG/dbfinalefinale.png) 
 
 tb_patients : contient les informations propre a chaque patient.
 
