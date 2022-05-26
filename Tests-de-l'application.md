@@ -1,25 +1,31 @@
 # Présentation globale des tests
 
-### technologie utilisée : 
+### technologie utilisées et justificatifs  : 
 
-Pour tous nos types de tests, nous avons decidé d'utiliser Cypress, il s'agit d'un framework open source dédié aux tests en tout genre et qui est compatible avec la grande majorité des frameworks JS. 
+Pour les tests unitaires, nous avons decidé d'utiliser le combo "jest/React Testing Library", il s'agit d'un outil present par defaut dans toutes les aplications crées avec la commande "npx create-react-app". Cela rend donc cet outil tres populaire et par consequent sa documentation assez extensive. 
+
+Au niveau des tests End to end, nous avons decidé d'utilister Cypress qui est un framework de tests end to end compatible non seulement avec React mais aussi avet la garande majorité des framework JS ce qui rend cet outil tres polyvalent et interresant a apprendre.
 
 Pour tester notre API nous avons aussi utilisé Postman.
 
 ### les différents types de tests : 
 
-Dans notre application, toutes nos fonctions sont des composants react, de ce fait la seule façon de les tester est de vérifier s'ils s'affichent correctement. Ce qui est fait dans les scenarios de tests avec cypress, il n'y a donc pas de séparation claire entre les différents types de tests dans les fichiers néanmoins, la majeure partie de l'applications est bel et bien testée.
+Dans notre application, toutes nos fonctions sont des composants react, de ce fait la seule façon de les tester est de vérifier s'ils s'affichent correctement. Ce qui est fait grace à la React Testing Library. 
 
-Postman nous permet de tester chacune de nos requêtes avec leurs paramètres s'il y en a afin de vérifier si les données renvoyées sont correctes. 
+Des Scenarios de tests ont aussi été élaborrés grace a Cypress pour reproduire les comportement et le "Flow" des utilisateurs.
+
+Postman nous permet de tester chacune de nos requêtes avec leurs paramètres s'il y en a affin de vérifier si les données renvoyées sont correctes. 
 
 
 ## Bilan General des tests : 
 
-nombre de tests : 27
+nombre de tests unitaires : 3 suites de test et 10 tests au total.
 
-[Dossier des tests](https://github.com/daviddieuHE/Easy_Stretcher/tree/main/cypress/integration) 
+[Dossier des tests](https://github.com/daviddieuHE/Easy_Stretcher/tree/main/frontend/src/__tests__) 
 
-les tests sont organisés sur base des différentes pages, ils s'assurent que les fonctionalités de la pages soient toutes fonctionnelles
+les tests sont organisés sur base des différentes pages, ils s'assurent que les elements critiques de la page se chargent correctement. 
+
+Nombre de tests End to End : 4 scenarios et un total de 23 tests se basant sur une utilisation logique du site pour chacun des utilisateurs.
 
 ### la page login : 
 
