@@ -49,6 +49,7 @@ SQL Injection :
 
 [Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? ]
 * Vérifier par ping que le site est actif toutes les x secondes/minutes
+* Vérifier de manière régulière la base de données et faire un backup toutes les 24h
 
 # Validation de la sécurité
 
@@ -59,15 +60,15 @@ SQL Injection :
 
 ## Contraintes légales
 
-???
+* Données médicales à chiffrer
 
 ## Mise en oeuvre de ces contraintes
 
-???
+* ????
 
 # Bilan
 
-Pas de sécurisation mise en place.
+* Sha256 utilisé pour la signature des mots de passe
 
 ## Sources 
 
