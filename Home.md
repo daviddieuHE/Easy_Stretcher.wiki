@@ -49,7 +49,11 @@ Chaque membre du groupe s'est spécialisé dans un domaine bien défini, cela af
 
 ## Git 
 
-Nous utilisons l'outil Github Desktop pour faciliter les changements fait sur notre repository Github. Cela nous permet un meilleure environnement de travail et nous facilite grandement la tâche. 
+Nous utilisons l'outil Github Desktop pour faciliter les changements fait sur notre repository Github. Cela nous permet un meilleure environnement de travail et nous facilite grandement la tâche. La fonction "merge" de github desktop est particulièrement utile car nous sommes 4 à travailler sur le code.
+
+Nous utilisons 2 branches pour ce projet : 
+* Main qui contient le code et l'application en elle même
+* testing qui servait lors de la premiere phase de test qui avait lieu en parallèle de l'implémentation des dernières user stories. 
 
 ## Gestionnaire de tâches
 
@@ -85,4 +89,16 @@ Nous utilisons également le terminal de Visiaul Studio code pour lancer le serv
 * discord : réunions en distantiel
 
 ### visuels  
-* figma : réalisation de la maquette et des visuels
+* Figma : réalisation de la maquette et des visuels
+* Photoshop : réalisation de logo et icones
+* final cut pro : réalisation de la vidéo
+
+### testing
+* sample
+* sample
+*sample
+
+### sécurité 
+* sample
+* sample
+* sample
