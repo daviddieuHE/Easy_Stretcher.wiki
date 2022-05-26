@@ -49,3 +49,4 @@ US15. [**En tant que** brancardier d’un hôpital **Je souhaite** m'identifier 
 
 US16. [**En tant que** brancardier d’un hôpital **Je souhaite** lire le commentaire écrit par l'infirmier **Dans le but** de m'assurer que la patient respecte ce qui est demandé avant de l'amener)](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US16)
 
+US17. [**En tant que** brancardier d’un hôpital **Je souhaite** voir sous quelle modalité de transport le patient a été demandé par l'infirmier **Dans le but** de l'amener avec le moyen de transport demandé (chaise ou lit))](https://github.com/daviddieuHE/Easy_Stretcher/wiki/US17)
