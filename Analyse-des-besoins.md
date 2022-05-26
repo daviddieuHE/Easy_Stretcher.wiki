@@ -55,6 +55,9 @@ Le brancardier d'un hôpital a un rôle crucial dans le parcours de santé d'un 
 
 4. [Compte-rendu du quatrième contact client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Compte-rendu-N%C2%B02)
 
+4. [Compte-rendu du quatrième contact client](https://github.com/daviddieuHE/Easy_Stretcher/wiki/Compte-rendu-N%C2%B02)
+
+
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
