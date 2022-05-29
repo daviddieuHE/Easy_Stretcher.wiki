@@ -28,7 +28,7 @@ Automatiser la gestion du brancardage via un site internet interne à un hôpita
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://github.com/daviddieuHE/Easy_Stretcher/projects/1)
+* [Gestionnaire de tâches](https://github.com/daviddieuHE/Easy_Stretcher/projects/3)
 * [Gestionnaire de temps](https://app.clockify.me/projects/6220bb1420234b7257ec57b5/edit#status)
 * [Vidéo de présentation du projet final](https://youtu.be/QeBBQEFE4FA)
 
